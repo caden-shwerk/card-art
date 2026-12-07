@@ -203,15 +203,15 @@ def links_rtf(groups: list[tuple[str, list[dict]]]) -> str:
          r"{\fonttbl\f0\fswiss\fcharset0 Helvetica;\f1\fswiss\fcharset0 Helvetica-Bold;}",
          r"{\colortbl;\red0\green0\blue0;\red0\green82\blue204;\red110\green110\blue110;}",
          r"\margl1080\margr1080\margt1080\margb1080\vieww14000\viewh16000",
-         r"\pard\sa120\f1\fs40\cf1 My Card Links\par",
+         r"\pard\sa120\f1\fs40\cf0 My Card Links\par",
          r"\pard\sa360\f0\fs22\cf3 Click a link to see the card, or copy it into TCG Arena. Made by Sync Cards; don't edit this file.\par"]
     for deck, cards in groups:
-        r.append(r"\pard\sb240\sa200\f1\fs32\cf1 " + rtf_text(deck) + r"\par")
+        r.append(r"\pard\sb240\sa200\f1\fs32\cf0 " + rtf_text(deck) + r"\par")
         for e in cards:
             url = f"{RAW}/{e['path']}"
-            r.append(r"\pard\sa40\f1\fs26\cf1\ul " + rtf_text(e["name"]) + r"\ulnone\par")
+            r.append(r"\pard\sa40\f1\fs26\cf0\ul " + rtf_text(e["name"]) + r"\ulnone\par")
             r.append(r"\pard\sa280\f0\fs22{\field{\*\fldinst{HYPERLINK \"" + url + r"\"}}{\fldrslt \cf2\ul "
-                     + rtf_text(url) + r"\ulnone\cf1}}\par")
+                     + rtf_text(url) + r"\ulnone\cf0}}\par")
     r.append("}")
     return "\n".join(r) + "\n"
 
