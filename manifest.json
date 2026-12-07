@@ -93,5 +93,10 @@
     "path": "Bello-Brambles/Kodama-of-the-East-Tree.png",
     "name": "Kodama of the East Tree",
     "deck": "Bello Brambles"
+  },
+  "Wildsear, Scouring Maw.png": {
+    "path": "Bello-Brambles/Wildsear-Scouring-Maw.png",
+    "name": "Wildsear, Scouring Maw",
+    "deck": "Bello Brambles"
   }
 }
