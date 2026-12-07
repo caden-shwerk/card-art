@@ -1,28 +1,51 @@
 # Atarka
+
 Atarka, World Render: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Atarka/Atarka-World-Render.png
 
+
 # Bello Brambles
+
 Advice from a Caterpillar: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Advice-from-a-Caterpillar.png
+
 Gaea's Cradle: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Gaeas-Cradle.png
+
 Kodama of the East Tree: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Kodama-of-the-East-Tree.png
+
 Roaming Throne: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Roaming-Throne.png
+
 Roaming Throne (2): https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Roaming-Throne-2.png
+
 Sol Ring: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Sol-Ring.png
+
 Three Visits: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Three-Visits.png
+
 Wooded Foothills: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Wooded-Foothills.png
+
 wordly tutor: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/wordly-tutor.png
 
+
 # Borg
+
 Ancient Tomb: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Ancient-Tomb.png
+
 Anointed Procession: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Anointed-Procession.png
+
 Anointed Procession (2): https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Anointed-Procession-2.png
+
 Demonic Tutor: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Demonic-Tutor.png
+
 Pilot in Cockpit: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Pilot-in-Cockpit.png
+
 Swamp: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Swamp.png
+
 Teferi's Protection: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Teferis-Protection.png
 
+
 # Zoraline
+
 Zoraline, Cosmos Caller: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Zoraline/Zoraline-Cosmos-Caller.png
 
+
 # Other cards
+
 Ancient Tomb: https://raw.githubusercontent.com/caden-shwerk/card-art/main/cards/Ancient-Tomb.png

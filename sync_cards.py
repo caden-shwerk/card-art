@@ -28,7 +28,8 @@ REPO = Path(__file__).resolve().parent
 HOME = Path.home()
 SOURCE = HOME / "Downloads" / "ART" / "Completed Cards"
 CARDWRIGHT_CARDS = HOME / "Documents" / "Cardwright Cards"   # deck folders live here
-DESKTOP_LINKS = HOME / "Desktop" / "card-links.txt"
+DESKTOP_LINKS = HOME / "Desktop" / "card-links.rtf"     # formatted copy for reading
+OLD_DESKTOP_TXT = HOME / "Desktop" / "card-links.txt"
 USER = "caden-shwerk"
 REPO_NAME = "card-art"
 BRANCH = "main"
@@ -183,22 +184,58 @@ def plan() -> dict:
     return {"cards": cards, "skipped": skipped, "manifest": manifest}
 
 
+def rtf_text(t: str) -> str:
+    out = []
+    for ch in t:
+        if ch in "\\{}":
+            out.append("\\" + ch)
+        elif ord(ch) > 126:
+            n = ord(ch)
+            out.append(f"\\u{n if n < 32768 else n - 65536}?")
+        else:
+            out.append(ch)
+    return "".join(out)
+
+
+def links_rtf(groups: list[tuple[str, list[dict]]]) -> str:
+    """Easy-to-read version: deck headings, underlined card names, blue clickable links, space between."""
+    r = [r"{\rtf1\ansi\ansicpg1252\cocoartf2761",
+         r"{\fonttbl\f0\fswiss\fcharset0 Helvetica;\f1\fswiss\fcharset0 Helvetica-Bold;}",
+         r"{\colortbl;\red0\green0\blue0;\red0\green82\blue204;\red110\green110\blue110;}",
+         r"\margl1080\margr1080\margt1080\margb1080\vieww14000\viewh16000",
+         r"\pard\sa120\f1\fs40\cf1 My Card Links\par",
+         r"\pard\sa360\f0\fs22\cf3 Click a link to see the card, or copy it into TCG Arena. Made by Sync Cards; don't edit this file.\par"]
+    for deck, cards in groups:
+        r.append(r"\pard\sb240\sa200\f1\fs32\cf1 " + rtf_text(deck) + r"\par")
+        for e in cards:
+            url = f"{RAW}/{e['path']}"
+            r.append(r"\pard\sa40\f1\fs26\cf1\ul " + rtf_text(e["name"]) + r"\ulnone\par")
+            r.append(r"\pard\sa280\f0\fs22{\field{\*\fldinst{HYPERLINK \"" + url + r"\"}}{\fldrslt \cf2\ul "
+                     + rtf_text(url) + r"\ulnone\cf1}}\par")
+    r.append("}")
+    return "\n".join(r) + "\n"
+
+
 def write_links(entries: list[dict]) -> str:
-    lines = []
     by_deck: dict[str, list[dict]] = {}
     for e in entries:
         by_deck.setdefault(e["deck"] or "Other cards", []).append(e)
-    for deck in sorted(by_deck, key=lambda d: (d == "Other cards", d.lower())):
-        lines.append(f"# {deck}")
-        for e in sorted(by_deck[deck], key=lambda e: e["name"].lower()):
-            lines.append(f"{e['name']}: {RAW}/{e['path']}")
+    groups = [(d, sorted(by_deck[d], key=lambda e: e["name"].lower()))
+              for d in sorted(by_deck, key=lambda d: (d == "Other cards", d.lower()))]
+    lines = []
+    for deck, cards in groups:
+        lines += [f"# {deck}", ""]
+        for e in cards:
+            lines += [f"{e['name']}: {RAW}/{e['path']}", ""]
         lines.append("")
     text = "\n".join(lines).rstrip() + "\n"
     LINKS.write_text(text, encoding="utf-8")
     try:
-        DESKTOP_LINKS.write_text(text, encoding="utf-8")
+        DESKTOP_LINKS.write_text(links_rtf(groups), encoding="ascii")
+        if OLD_DESKTOP_TXT.exists():          # replaced by the formatted .rtf copy
+            OLD_DESKTOP_TXT.unlink()
     except OSError:
-        say("(Couldn't write card-links.txt to the Desktop.)")
+        say("(Couldn't write card-links.rtf to the Desktop.)")
     return text
 
 
@@ -272,7 +309,7 @@ def main() -> int:
             say("Check your internet connection, then run sync-cards again.")
             return 2
         say("Uploaded to GitHub.")
-    say(f"Links: {LINKS}  (also on your Desktop)")
+    say(f"Links: {DESKTOP_LINKS}  (plain copy: {LINKS})")
     say("New images can take a minute or two to appear at their links.")
     return 0
 
