@@ -88,5 +88,10 @@
     "path": "Borg/Teferis-Protection.png",
     "name": "Teferi's Protection",
     "deck": "Borg"
+  },
+  "Kodama of the East Tree.bello.png": {
+    "path": "Bello-Brambles/Kodama-of-the-East-Tree.png",
+    "name": "Kodama of the East Tree",
+    "deck": "Bello Brambles"
   }
 }
