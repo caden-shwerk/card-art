@@ -1,0 +1,281 @@
+#!/usr/bin/env python3
+"""sync-cards: put my finished Cardwright card images on GitHub for TCG Arena.
+
+  - reads the finished card PNGs from SOURCE (Cardwright's export folder)
+  - skips every file listed in exclude.txt
+  - copies new or changed cards into this folder, one sub-folder per deck,
+    with clean web-safe names ("Atarka-World-Render.png", "-2" for a second version)
+  - removes cards from GitHub that were added to exclude.txt later
+  - commits and pushes, then writes card-links.txt here and on the Desktop
+
+Run:  ./sync-cards            (or double-click "Sync Cards.command" on the Desktop)
+      ./sync-cards --dry-run  (show what would happen, change nothing)
+Only the Python standard library is used.
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+import shutil
+import struct
+import subprocess
+import sys
+import unicodedata
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parent
+HOME = Path.home()
+SOURCE = HOME / "Downloads" / "ART" / "Completed Cards"
+CARDWRIGHT_CARDS = HOME / "Documents" / "Cardwright Cards"   # deck folders live here
+DESKTOP_LINKS = HOME / "Desktop" / "card-links.txt"
+USER = "caden-shwerk"
+REPO_NAME = "card-art"
+BRANCH = "main"
+RAW = f"https://raw.githubusercontent.com/{USER}/{REPO_NAME}/{BRANCH}"
+GIT = "/usr/bin/git"
+MANIFEST = REPO / "manifest.json"      # source file -> path in the repo (keeps names stable)
+EXCLUDE = REPO / "exclude.txt"
+LINKS = REPO / "card-links.txt"
+CARD_SIZE = (900, 1260)
+SKIP_FOLDERS = {"for sheets", "tests"}   # library folders that aren't decks
+
+
+def say(msg: str = "") -> None:
+    print(msg, flush=True)
+
+
+def png_size(p: Path) -> tuple[int, int] | None:
+    try:
+        with open(p, "rb") as f:
+            head = f.read(24)
+        if head[:8] != b"\x89PNG\r\n\x1a\n":
+            return None
+        return struct.unpack(">II", head[16:24])
+    except OSError:
+        return None
+
+
+def sha(p: Path) -> str:
+    h = hashlib.sha256()
+    with open(p, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def web_safe(text: str) -> str:
+    """'Gaea's Cradle' -> 'Gaeas-Cradle', 'Atarka, World Render' -> 'Atarka-World-Render'."""
+    t = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
+    t = t.replace("'", "").replace("’", "")
+    t = re.sub(r"[^A-Za-z0-9]+", "-", t)
+    return re.sub(r"-{2,}", "-", t).strip("-") or "card"
+
+
+# ---------------------------------------------------------------- decks
+def deck_folders() -> list[str]:
+    try:
+        return sorted(p.name for p in CARDWRIGHT_CARDS.iterdir()
+                      if p.is_dir() and not p.name.startswith(".") and p.name.lower() not in SKIP_FOLDERS)
+    except OSError:
+        return []
+
+
+def deck_for_key(key: str, decks: list[str]) -> str | None:
+    """'borg' -> 'Borg', 'bello' -> 'Bello Brambles' (a deck folder starting with the word)."""
+    k = key.strip().lower()
+    if len(k) < 3:
+        return None
+    for d in decks:
+        if d.lower() == k:
+            return d
+    for d in decks:
+        if d.lower().split()[0] == k or d.lower().startswith(k):
+            return d
+    return None
+
+
+def split_name(stem: str, decks: list[str]) -> tuple[str, str | None]:
+    """'Ancient Tomb.borg' -> ('Ancient Tomb', 'Borg'); 'Anointed Procession - BORG' -> (.., 'Borg');
+    'wordly tutor bello' -> ('wordly tutor', 'Bello Brambles'). Unknown suffixes stay in the name."""
+    for pat in (r"^(.*\S)\.([A-Za-z][\w ]*)$", r"^(.*\S)\s+-\s+([A-Za-z][\w ]*)$", r"^(.*\S)\s+(\S+)$"):
+        m = re.match(pat, stem)
+        if m:
+            d = deck_for_key(m.group(2), decks)
+            if d:
+                return m.group(1).strip(), d
+    return stem.strip(), None
+
+
+def library_index(decks: list[str]) -> dict[str, str]:
+    """Card name -> deck folder, from the saved .cardwright files in each deck folder."""
+    out: dict[str, str] = {}
+    for d in decks:
+        for c in (CARDWRIGHT_CARDS / d).glob("*.cardwright"):
+            name, _ = split_name(c.stem, decks)
+            out.setdefault(name.lower(), d)
+    return out
+
+
+def card_name_without_unknown_suffix(name: str, decks: list[str]) -> tuple[str, str | None]:
+    """'Ancient Tomb.scorn' (no deck called scorn): name 'Ancient Tomb', tag 'scorn'."""
+    m = re.match(r"^(.*\S)\.([A-Za-z]\w*)$", name)
+    if m:
+        return m.group(1), m.group(2)
+    return name, None
+
+
+# ---------------------------------------------------------------- exclude.txt
+def read_excludes() -> set[str]:
+    if not EXCLUDE.exists():
+        return set()
+    out = set()
+    for line in EXCLUDE.read_text(encoding="utf-8").splitlines():
+        line = line.split("#", 1)[0].strip()
+        if line:
+            out.add(line.lower())
+    return out
+
+
+def is_excluded(src: Path, ex: set[str]) -> bool:
+    return src.name.lower() in ex or src.stem.lower() in ex
+
+
+# ---------------------------------------------------------------- git
+def git(*args: str, check: bool = True) -> subprocess.CompletedProcess:
+    return subprocess.run([GIT, *args], cwd=REPO, capture_output=True, text=True, check=check)
+
+
+# ---------------------------------------------------------------- main
+def plan() -> dict:
+    """Work out where every source card goes. Names already given stay the same."""
+    manifest = json.loads(MANIFEST.read_text()) if MANIFEST.exists() else {}
+    decks = deck_folders()
+    index = library_index(decks)
+    ex = read_excludes()
+    sources = sorted((p for p in SOURCE.glob("*") if p.is_file()), key=lambda p: (p.stat().st_mtime, p.name))
+    skipped, cards = [], []
+    taken = {v["path"] for v in manifest.values()}
+    for src in sources:
+        if src.suffix.lower() != ".png":
+            skipped.append((src.name, "not a PNG"))
+            continue
+        if png_size(src) != CARD_SIZE:
+            skipped.append((src.name, "not a 900 × 1260 card"))
+            continue
+        excluded = is_excluded(src, ex)
+        if src.name in manifest:
+            entry = dict(manifest[src.name])
+        else:
+            name, deck = split_name(src.stem, decks)
+            name, tag = card_name_without_unknown_suffix(name, decks) if not deck else (name, None)
+            if not deck and not tag:                  # unknown tags (".scorn") -> "cards"
+                deck = index.get(name.lower())
+            folder = web_safe(deck) if deck else "cards"
+            base = web_safe(name)
+            n, path = 1, f"{folder}/{base}.png"
+            while path in taken:
+                n += 1
+                path = f"{folder}/{base}-{n}.png"
+            taken.add(path)
+            entry = {"path": path, "name": name if n == 1 else f"{name} ({n})", "deck": deck or ""}
+        cards.append({"src": src, "excluded": excluded, **entry})
+    return {"cards": cards, "skipped": skipped, "manifest": manifest}
+
+
+def write_links(entries: list[dict]) -> str:
+    lines = []
+    by_deck: dict[str, list[dict]] = {}
+    for e in entries:
+        by_deck.setdefault(e["deck"] or "Other cards", []).append(e)
+    for deck in sorted(by_deck, key=lambda d: (d == "Other cards", d.lower())):
+        lines.append(f"# {deck}")
+        for e in sorted(by_deck[deck], key=lambda e: e["name"].lower()):
+            lines.append(f"{e['name']}: {RAW}/{e['path']}")
+        lines.append("")
+    text = "\n".join(lines).rstrip() + "\n"
+    LINKS.write_text(text, encoding="utf-8")
+    try:
+        DESKTOP_LINKS.write_text(text, encoding="utf-8")
+    except OSError:
+        say("(Couldn't write card-links.txt to the Desktop.)")
+    return text
+
+
+def main() -> int:
+    dry = "--dry-run" in sys.argv
+    if not SOURCE.is_dir():
+        say(f"Can't find the card folder: {SOURCE}")
+        return 1
+    p = plan()
+    manifest = p["manifest"]
+    added, updated, removed, unchanged = [], [], [], 0
+    keep = []
+    for c in p["cards"]:
+        dest = REPO / c["path"]
+        if c["excluded"]:
+            if dest.exists():
+                removed.append(c)
+                if not dry:
+                    git("rm", "-q", "--cached", "--ignore-unmatch", c["path"], check=False)
+                    dest.unlink(missing_ok=True)
+            continue
+        keep.append(c)
+        if not dest.exists():
+            added.append(c)
+        elif sha(dest) != sha(c["src"]):
+            updated.append(c)
+        else:
+            unchanged += 1
+            continue
+        if not dry:
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(c["src"], dest)
+    # cards whose source file is gone stay online (their links keep working)
+    gone = [v for k, v in manifest.items() if not (SOURCE / k).exists() and (REPO / v["path"]).exists()]
+
+    say(f"Cards folder: {SOURCE}")
+    for name, why in p["skipped"]:
+        say(f"  skipped {name} ({why})")
+    for title, lst in (("New", added), ("Changed", updated), ("Taken off GitHub (in exclude.txt)", removed)):
+        if lst:
+            say(f"{title}:")
+            for c in lst:
+                say(f"  {c['src'].name}  ->  {c['path']}")
+    ex_count = sum(1 for c in p["cards"] if c["excluded"])
+    say(f"{len(keep)} cards online, {unchanged} unchanged, {ex_count} excluded.")
+    if dry:
+        say("Dry run: nothing was changed.")
+        return 0
+
+    new_manifest = {c["src"].name: {"path": c["path"], "name": c["name"], "deck": c["deck"]} for c in p["cards"]}
+    for k, v in manifest.items():                     # remember cards whose source was deleted
+        if k not in new_manifest and (REPO / v["path"]).exists():
+            new_manifest[k] = v
+    MANIFEST.write_text(json.dumps(new_manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    online = [c for c in keep] + gone
+    write_links(online)
+    if not EXCLUDE.exists():
+        EXCLUDE.write_text("# One file name per line. These cards are never put on GitHub.\n", encoding="utf-8")
+
+    git("add", "-A")
+    if git("diff", "--cached", "--quiet", check=False).returncode == 0:
+        say("Everything was already up to date on GitHub.")
+    else:
+        parts = [f"{len(added)} new" if added else "", f"{len(updated)} changed" if updated else "",
+                 f"{len(removed)} removed" if removed else ""]
+        msg = "Sync cards: " + (", ".join(x for x in parts if x) or "update links")
+        git("commit", "-q", "-m", msg)
+        r = git("push", "-q", "origin", BRANCH, check=False)
+        if r.returncode != 0:
+            say("Couldn't upload to GitHub:\n" + (r.stderr or r.stdout).strip())
+            say("Check your internet connection, then run sync-cards again.")
+            return 2
+        say("Uploaded to GitHub.")
+    say(f"Links: {LINKS}  (also on your Desktop)")
+    say("New images can take a minute or two to appear at their links.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,3 @@
+#!/bin/zsh
+# Put new or changed finished cards on GitHub and refresh card-links.txt
+cd "$(dirname "$0")" && /usr/bin/python3 sync_cards.py "$@"
