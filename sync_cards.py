@@ -2,7 +2,8 @@
 """sync-cards: put my finished Cardwright card images on GitHub for TCG Arena.
 
   - reads the finished card PNGs from SOURCE (Cardwright's export folder)
-  - skips every file listed in exclude.txt
+  - skips every file listed in exclude.txt, and every card Cardwright marked
+    as using a "copyrighted / personal only" clipping
   - copies new or changed cards into this folder, one sub-folder per deck,
     with clean web-safe names ("Atarka-World-Render.png", "-2" for a second version)
   - removes cards from GitHub that were added to exclude.txt later
@@ -55,6 +56,29 @@ def png_size(p: Path) -> tuple[int, int] | None:
         return struct.unpack(">II", head[16:24])
     except OSError:
         return None
+
+
+def is_personal(p: Path) -> bool:
+    """Cardwright marks exported cards that use a clipping flagged
+    "copyrighted / personal only" (PNG text chunk Cardwright-Personal).
+    Those never go to GitHub."""
+    try:
+        with open(p, "rb") as f:
+            if f.read(8) != b"\x89PNG\r\n\x1a\n":
+                return False
+            while True:
+                head = f.read(8)
+                if len(head) < 8:
+                    return False
+                n, kind = struct.unpack(">I4s", head)
+                if kind in (b"IDAT", b"IEND"):
+                    return False
+                body = f.read(n)
+                f.read(4)
+                if kind in (b"tEXt", b"iTXt") and body.split(b"\0", 1)[0] == b"Cardwright-Personal":
+                    return True
+    except OSError:
+        return False
 
 
 def sha(p: Path) -> str:
@@ -164,7 +188,7 @@ def plan() -> dict:
         if png_size(src) != CARD_SIZE:
             skipped.append((src.name, "not a 900 × 1260 card"))
             continue
-        excluded = is_excluded(src, ex)
+        excluded = is_excluded(src, ex) or is_personal(src)
         if src.name in manifest:
             entry = dict(manifest[src.name])
         else:

@@ -1,7 +1,112 @@
 {
+  "Advice from a Caterpillar.png": {
+    "path": "Bello-Brambles/Advice-from-a-Caterpillar.png",
+    "name": "Advice from a Caterpillar",
+    "deck": "Bello Brambles"
+  },
+  "Ancient Tomb.F.Marinus.png": {
+    "path": "cards/Ancient-Tomb-F.png",
+    "name": "Ancient Tomb.F",
+    "deck": ""
+  },
+  "Ancient Tomb.scorn.png": {
+    "path": "cards/Ancient-Tomb.png",
+    "name": "Ancient Tomb",
+    "deck": ""
+  },
+  "Anointed Procession.giger.png": {
+    "path": "cards/Anointed-Procession.png",
+    "name": "Anointed Procession",
+    "deck": ""
+  },
+  "Atarka, World Render.ripley.png": {
+    "path": "cards/Atarka-World-Render.png",
+    "name": "Atarka, World Render",
+    "deck": ""
+  },
+  "Captain N'ghathrod.png": {
+    "path": "Commission-Singles/Captain-Nghathrod.png",
+    "name": "Captain N'ghathrod",
+    "deck": "Commission Singles"
+  },
+  "Captain N'ghathrod.nero.png": {
+    "path": "cards/Captain-Nghathrod.png",
+    "name": "Captain N'ghathrod",
+    "deck": ""
+  },
+  "Cultivate.Rakham.png": {
+    "path": "cards/Cultivate.png",
+    "name": "Cultivate",
+    "deck": ""
+  },
+  "Fanatic of Rhonas.baur.png": {
+    "path": "cards/Fanatic-of-Rhonas.png",
+    "name": "Fanatic of Rhonas",
+    "deck": ""
+  },
+  "Gaea's Cradle.Rakham.png": {
+    "path": "cards/Gaeas-Cradle.png",
+    "name": "Gaea's Cradle",
+    "deck": ""
+  },
   "Pilot in Cockpit.png": {
     "path": "Borg/Pilot-in-Cockpit.png",
     "name": "Pilot in Cockpit",
+    "deck": "Borg"
+  },
+  "Roaming Throne.rakham.png": {
+    "path": "cards/Roaming-Throne.png",
+    "name": "Roaming Throne",
+    "deck": ""
+  },
+  "Swamp.giger.png": {
+    "path": "cards/Swamp.png",
+    "name": "Swamp",
+    "deck": ""
+  },
+  "Teferi's Protection.giger.png": {
+    "path": "cards/Teferis-Protection.png",
+    "name": "Teferi's Protection",
+    "deck": ""
+  },
+  "Wooded Foothills.rakham.png": {
+    "path": "cards/Wooded-Foothills.png",
+    "name": "Wooded Foothills",
+    "deck": ""
+  },
+  "Cultivate.arkham.png": {
+    "path": "cards/Cultivate-2.png",
+    "name": "Cultivate (2)",
+    "deck": ""
+  },
+  "Kodama of the East Tree.rakham.png": {
+    "path": "cards/Kodama-of-the-East-Tree.png",
+    "name": "Kodama of the East Tree",
+    "deck": ""
+  },
+  "Wildsear, Scouring Maw.png": {
+    "path": "Bello-Brambles/Wildsear-Scouring-Maw.png",
+    "name": "Wildsear, Scouring Maw",
+    "deck": "Bello Brambles"
+  },
+  "Bello, Bard of the Brambles.storybook.png": {
+    "path": "cards/Bello-Bard-of-the-Brambles.png",
+    "name": "Bello, Bard of the Brambles",
+    "deck": ""
+  },
+  "krishna cow blank.png": {
+    "path": "cards/krishna-cow-blank.png",
+    "name": "krishna cow blank",
+    "deck": ""
+  },
+  "Sol Ring.rakham.png": {
+    "path": "cards/Sol-Ring.png",
+    "name": "Sol Ring",
+    "deck": ""
+  },
+  "Retrofitter Foundry.png": {
+    "path": "Borg/Retrofitter-Foundry.png",
+    "name": "Retrofitter Foundry",
     "deck": "Borg"
   },
   "Anointed Procession - BORG.png": {
@@ -13,11 +118,6 @@
     "path": "Bello-Brambles/Roaming-Throne.png",
     "name": "Roaming Throne",
     "deck": "Bello Brambles"
-  },
-  "Ancient Tomb.scorn.png": {
-    "path": "cards/Ancient-Tomb.png",
-    "name": "Ancient Tomb",
-    "deck": ""
   },
   "Zoraline, Cosmos Caller.png": {
     "path": "Zoraline/Zoraline-Cosmos-Caller.png",
@@ -32,11 +132,6 @@
   "wordly tutor bello.png": {
     "path": "Bello-Brambles/wordly-tutor.png",
     "name": "wordly tutor",
-    "deck": "Bello Brambles"
-  },
-  "Advice from a Caterpillar.png": {
-    "path": "Bello-Brambles/Advice-from-a-Caterpillar.png",
-    "name": "Advice from a Caterpillar",
     "deck": "Bello Brambles"
   },
   "Gaea's Cradle.png": {
@@ -92,11 +187,6 @@
   "Kodama of the East Tree.bello.png": {
     "path": "Bello-Brambles/Kodama-of-the-East-Tree.png",
     "name": "Kodama of the East Tree",
-    "deck": "Bello Brambles"
-  },
-  "Wildsear, Scouring Maw.png": {
-    "path": "Bello-Brambles/Wildsear-Scouring-Maw.png",
-    "name": "Wildsear, Scouring Maw",
     "deck": "Bello Brambles"
   }
 }
