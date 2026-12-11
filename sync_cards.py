@@ -132,14 +132,42 @@ def split_name(stem: str, decks: list[str]) -> tuple[str, str | None]:
     return stem.strip(), None
 
 
+def strip_tags(name: str) -> str:
+    """'Ancient Tomb.F.Marinus' -> 'Ancient Tomb'; style tags after dots are dropped."""
+    while True:
+        m = re.match(r"^(.*\S)\.([A-Za-z]\w*)$", name)
+        if not m:
+            return name.strip()
+        name = m.group(1)
+
+
 def library_index(decks: list[str]) -> dict[str, str]:
     """Card name -> deck folder, from the saved .cardwright files in each deck folder."""
     out: dict[str, str] = {}
     for d in decks:
-        for c in (CARDWRIGHT_CARDS / d).glob("*.cardwright"):
+        for c in sorted((CARDWRIGHT_CARDS / d).glob("*.cardwright")):
             name, _ = split_name(c.stem, decks)
+            name = re.sub(r"\s+copy$", "", strip_tags(name), flags=re.I)
             out.setdefault(name.lower(), d)
     return out
+
+
+def deck_from_library(name: str, index: dict[str, str]) -> str | None:
+    """Exact name first, then a saved card whose name contains this one as whole words
+    ('Sol Ring' -> 'Sol Ring spider and the fly'), then the other way round."""
+    k = name.lower().strip()
+    if k in index:
+        return index[k]
+    if len(k) < 5:
+        return None
+    word = lambda a, b: re.search(r"(^|\W)" + re.escape(a) + r"($|\W)", b) is not None
+    for lib in sorted(index):
+        if word(k, lib):
+            return index[lib]
+    for lib in sorted(index, key=len, reverse=True):
+        if len(lib) >= 5 and word(lib, k):
+            return index[lib]
+    return None
 
 
 def card_name_without_unknown_suffix(name: str, decks: list[str]) -> tuple[str, str | None]:
@@ -180,7 +208,30 @@ def plan() -> dict:
     ex = read_excludes()
     sources = sorted((p for p in SOURCE.glob("*") if p.is_file()), key=lambda p: (p.stat().st_mtime, p.name))
     skipped, cards = [], []
+    def where(src: Path) -> tuple[str, str | None]:
+        name, deck = split_name(src.stem, decks)
+        name = strip_tags(name)                       # style tags (".rakham", ".giger") aren't part of the name
+        if not deck:
+            deck = deck_from_library(name, index)
+        return name, deck
+
+    # Cards placed in "cards" earlier move to their deck once one can be found for them.
+    moved: dict[str, str] = {}                        # source name -> old path to take off GitHub
+    for k, v in list(manifest.items()):
+        if not v.get("deck") and (SOURCE / k).exists() and where(SOURCE / k)[1]:
+            moved[k] = v["path"]
+            del manifest[k]
+    # Older versions whose file was deleted from the cards folder: a new version of the
+    # same card in the same deck takes over that link, so links already in use show the new art.
+    replaceable: dict[tuple[str, str], list[str]] = {}
+    for k, v in manifest.items():
+        if not (SOURCE / k).exists() and v.get("deck"):
+            base = re.sub(r" \(\d+\)$", "", v["name"]).lower()
+            replaceable.setdefault((v["deck"], base), []).append(k)
+    for lst in replaceable.values():
+        lst.sort(key=lambda k: int((re.search(r" \((\d+)\)$", manifest[k]["name"]) or [0, 1])[1]))
     taken = {v["path"] for v in manifest.values()}
+    retired: list[str] = []                           # old manifest keys whose link was taken over
     for src in sources:
         if src.suffix.lower() != ".png":
             skipped.append((src.name, "not a PNG"))
@@ -192,20 +243,27 @@ def plan() -> dict:
         if src.name in manifest:
             entry = dict(manifest[src.name])
         else:
-            name, deck = split_name(src.stem, decks)
-            name, tag = card_name_without_unknown_suffix(name, decks) if not deck else (name, None)
-            if not deck and not tag:                  # unknown tags (".scorn") -> "cards"
-                deck = index.get(name.lower())
-            folder = web_safe(deck) if deck else "cards"
-            base = web_safe(name)
-            n, path = 1, f"{folder}/{base}.png"
-            while path in taken:
-                n += 1
-                path = f"{folder}/{base}-{n}.png"
-            taken.add(path)
-            entry = {"path": path, "name": name if n == 1 else f"{name} ({n})", "deck": deck or ""}
+            name, deck = where(src)
+            old = replaceable.get((deck or "", name.lower())) if deck and not excluded else None
+            if old:
+                k = old.pop(0)
+                entry = dict(manifest[k])
+                retired.append(k)
+            else:
+                folder = web_safe(deck) if deck else "cards"
+                base = web_safe(name)
+                n, path = 1, f"{folder}/{base}.png"
+                while path in taken:
+                    n += 1
+                    path = f"{folder}/{base}-{n}.png"
+                taken.add(path)
+                entry = {"path": path, "name": name if n == 1 else f"{name} ({n})", "deck": deck or ""}
         cards.append({"src": src, "excluded": excluded, **entry})
-    return {"cards": cards, "skipped": skipped, "manifest": manifest}
+    for k in retired:
+        del manifest[k]
+    in_use = {c["path"] for c in cards} | {v["path"] for v in manifest.values()}
+    stale = sorted({p for p in moved.values() if p not in in_use})
+    return {"cards": cards, "skipped": skipped, "manifest": manifest, "stale": stale}
 
 
 def rtf_text(t: str) -> str:
@@ -292,6 +350,10 @@ def main() -> int:
         if not dry:
             dest.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(c["src"], dest)
+    for path in p["stale"]:                           # moved into a deck folder
+        if not dry:
+            git("rm", "-q", "--cached", "--ignore-unmatch", path, check=False)
+            (REPO / path).unlink(missing_ok=True)
     # cards whose source file is gone stay online (their links keep working)
     gone = [v for k, v in manifest.items() if not (SOURCE / k).exists() and (REPO / v["path"]).exists()]
 

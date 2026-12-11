@@ -5,24 +5,24 @@
     "deck": "Bello Brambles"
   },
   "Ancient Tomb.F.Marinus.png": {
-    "path": "cards/Ancient-Tomb-F.png",
-    "name": "Ancient Tomb.F",
-    "deck": ""
+    "path": "Borg/Ancient-Tomb.png",
+    "name": "Ancient Tomb",
+    "deck": "Borg"
   },
   "Ancient Tomb.scorn.png": {
-    "path": "cards/Ancient-Tomb.png",
-    "name": "Ancient Tomb",
-    "deck": ""
+    "path": "Borg/Ancient-Tomb-2.png",
+    "name": "Ancient Tomb (2)",
+    "deck": "Borg"
   },
   "Anointed Procession.giger.png": {
-    "path": "cards/Anointed-Procession.png",
+    "path": "Borg/Anointed-Procession.png",
     "name": "Anointed Procession",
-    "deck": ""
+    "deck": "Borg"
   },
   "Atarka, World Render.ripley.png": {
-    "path": "cards/Atarka-World-Render.png",
+    "path": "Atarka/Atarka-World-Render.png",
     "name": "Atarka, World Render",
-    "deck": ""
+    "deck": "Atarka"
   },
   "Captain N'ghathrod.png": {
     "path": "Commission-Singles/Captain-Nghathrod.png",
@@ -30,24 +30,24 @@
     "deck": "Commission Singles"
   },
   "Captain N'ghathrod.nero.png": {
-    "path": "cards/Captain-Nghathrod.png",
-    "name": "Captain N'ghathrod",
-    "deck": ""
+    "path": "Commission-Singles/Captain-Nghathrod-2.png",
+    "name": "Captain N'ghathrod (2)",
+    "deck": "Commission Singles"
   },
   "Cultivate.Rakham.png": {
-    "path": "cards/Cultivate.png",
+    "path": "Bello-Brambles/Cultivate.png",
     "name": "Cultivate",
-    "deck": ""
+    "deck": "Bello Brambles"
   },
   "Fanatic of Rhonas.baur.png": {
-    "path": "cards/Fanatic-of-Rhonas.png",
+    "path": "Bello-Brambles/Fanatic-of-Rhonas.png",
     "name": "Fanatic of Rhonas",
-    "deck": ""
+    "deck": "Bello Brambles"
   },
   "Gaea's Cradle.Rakham.png": {
-    "path": "cards/Gaeas-Cradle.png",
+    "path": "Bello-Brambles/Gaeas-Cradle.png",
     "name": "Gaea's Cradle",
-    "deck": ""
+    "deck": "Bello Brambles"
   },
   "Pilot in Cockpit.png": {
     "path": "Borg/Pilot-in-Cockpit.png",
@@ -55,34 +55,34 @@
     "deck": "Borg"
   },
   "Roaming Throne.rakham.png": {
-    "path": "cards/Roaming-Throne.png",
+    "path": "Bello-Brambles/Roaming-Throne.png",
     "name": "Roaming Throne",
-    "deck": ""
+    "deck": "Bello Brambles"
   },
   "Swamp.giger.png": {
-    "path": "cards/Swamp.png",
+    "path": "Borg/Swamp.png",
     "name": "Swamp",
-    "deck": ""
+    "deck": "Borg"
   },
   "Teferi's Protection.giger.png": {
-    "path": "cards/Teferis-Protection.png",
+    "path": "Borg/Teferis-Protection.png",
     "name": "Teferi's Protection",
-    "deck": ""
+    "deck": "Borg"
   },
   "Wooded Foothills.rakham.png": {
-    "path": "cards/Wooded-Foothills.png",
+    "path": "Bello-Brambles/Wooded-Foothills.png",
     "name": "Wooded Foothills",
-    "deck": ""
+    "deck": "Bello Brambles"
   },
   "Cultivate.arkham.png": {
-    "path": "cards/Cultivate-2.png",
+    "path": "Bello-Brambles/Cultivate-2.png",
     "name": "Cultivate (2)",
-    "deck": ""
+    "deck": "Bello Brambles"
   },
   "Kodama of the East Tree.rakham.png": {
-    "path": "cards/Kodama-of-the-East-Tree.png",
+    "path": "Bello-Brambles/Kodama-of-the-East-Tree.png",
     "name": "Kodama of the East Tree",
-    "deck": ""
+    "deck": "Bello Brambles"
   },
   "Wildsear, Scouring Maw.png": {
     "path": "Bello-Brambles/Wildsear-Scouring-Maw.png",
@@ -90,53 +90,48 @@
     "deck": "Bello Brambles"
   },
   "Bello, Bard of the Brambles.storybook.png": {
-    "path": "cards/Bello-Bard-of-the-Brambles.png",
+    "path": "Bello-Brambles/Bello-Bard-of-the-Brambles.png",
     "name": "Bello, Bard of the Brambles",
-    "deck": ""
+    "deck": "Bello Brambles"
   },
   "krishna cow blank.png": {
-    "path": "cards/krishna-cow-blank.png",
+    "path": "My-Own-Art/krishna-cow-blank.png",
     "name": "krishna cow blank",
-    "deck": ""
+    "deck": "My Own Art"
   },
   "Sol Ring.rakham.png": {
-    "path": "cards/Sol-Ring.png",
+    "path": "Bello-Brambles/Sol-Ring.png",
     "name": "Sol Ring",
-    "deck": ""
+    "deck": "Bello Brambles"
   },
   "Retrofitter Foundry.png": {
     "path": "Borg/Retrofitter-Foundry.png",
     "name": "Retrofitter Foundry",
     "deck": "Borg"
   },
-  "Anointed Procession - BORG.png": {
-    "path": "Borg/Anointed-Procession.png",
-    "name": "Anointed Procession",
+  "Sai, Master Thopterist.png": {
+    "path": "Borg/Sai-Master-Thopterist.png",
+    "name": "Sai, Master Thopterist",
     "deck": "Borg"
   },
-  "Roaming Throne.png": {
-    "path": "Bello-Brambles/Roaming-Throne.png",
-    "name": "Roaming Throne",
-    "deck": "Bello Brambles"
+  "necro swamp.png": {
+    "path": "Borg/necro-swamp.png",
+    "name": "necro swamp",
+    "deck": "Borg"
+  },
+  "Mondrak, Glory Dominus.png": {
+    "path": "Borg/Mondrak-Glory-Dominus.png",
+    "name": "Mondrak, Glory Dominus",
+    "deck": "Borg"
   },
   "Zoraline, Cosmos Caller.png": {
     "path": "Zoraline/Zoraline-Cosmos-Caller.png",
     "name": "Zoraline, Cosmos Caller",
     "deck": "Zoraline"
   },
-  "Atarka, World Render.png": {
-    "path": "Atarka/Atarka-World-Render.png",
-    "name": "Atarka, World Render",
-    "deck": "Atarka"
-  },
   "wordly tutor bello.png": {
     "path": "Bello-Brambles/wordly-tutor.png",
     "name": "wordly tutor",
-    "deck": "Bello Brambles"
-  },
-  "Gaea's Cradle.png": {
-    "path": "Bello-Brambles/Gaeas-Cradle.png",
-    "name": "Gaea's Cradle",
     "deck": "Bello Brambles"
   },
   "Roaming Throne.bello.png": {
@@ -144,25 +139,10 @@
     "name": "Roaming Throne (2)",
     "deck": "Bello Brambles"
   },
-  "Sol Ring.bello.png": {
-    "path": "Bello-Brambles/Sol-Ring.png",
-    "name": "Sol Ring",
-    "deck": "Bello Brambles"
-  },
   "Three Visits.bello.png": {
     "path": "Bello-Brambles/Three-Visits.png",
     "name": "Three Visits",
     "deck": "Bello Brambles"
-  },
-  "Wooded Foothills.png": {
-    "path": "Bello-Brambles/Wooded-Foothills.png",
-    "name": "Wooded Foothills",
-    "deck": "Bello Brambles"
-  },
-  "Ancient Tomb.borg.png": {
-    "path": "Borg/Ancient-Tomb.png",
-    "name": "Ancient Tomb",
-    "deck": "Borg"
   },
   "Anointed Procession.borg.png": {
     "path": "Borg/Anointed-Procession-2.png",
@@ -173,20 +153,5 @@
     "path": "Borg/Demonic-Tutor.png",
     "name": "Demonic Tutor",
     "deck": "Borg"
-  },
-  "Swamp.borg.png": {
-    "path": "Borg/Swamp.png",
-    "name": "Swamp",
-    "deck": "Borg"
-  },
-  "Teferi's Protection.borg.png": {
-    "path": "Borg/Teferis-Protection.png",
-    "name": "Teferi's Protection",
-    "deck": "Borg"
-  },
-  "Kodama of the East Tree.bello.png": {
-    "path": "Bello-Brambles/Kodama-of-the-East-Tree.png",
-    "name": "Kodama of the East Tree",
-    "deck": "Bello Brambles"
   }
 }
