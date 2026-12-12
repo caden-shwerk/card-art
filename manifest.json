@@ -134,6 +134,16 @@
     "name": "Scrubland",
     "deck": "Borg"
   },
+  "Locutus of Borg.png": {
+    "path": "Borg/Locutus-of.png",
+    "name": "Locutus of",
+    "deck": "Borg"
+  },
+  "Demonic Tutor.gric.png": {
+    "path": "Borg/Demonic-Tutor.png",
+    "name": "Demonic Tutor",
+    "deck": "Borg"
+  },
   "Zoraline, Cosmos Caller.png": {
     "path": "Zoraline/Zoraline-Cosmos-Caller.png",
     "name": "Zoraline, Cosmos Caller",
@@ -157,11 +167,6 @@
   "Anointed Procession.borg.png": {
     "path": "Borg/Anointed-Procession-2.png",
     "name": "Anointed Procession (2)",
-    "deck": "Borg"
-  },
-  "Demonic Tutor.borg.png": {
-    "path": "Borg/Demonic-Tutor.png",
-    "name": "Demonic Tutor",
     "deck": "Borg"
   }
 }
