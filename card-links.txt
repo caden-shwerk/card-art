@@ -76,6 +76,10 @@ The Borg Queen: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bor
 
 Tundra: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Tundra.png
 
+Underground Sea: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Underground-Sea.png
+
+Watery Grave: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Watery-Grave.png
+
 
 # Commission Singles
 

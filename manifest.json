@@ -169,6 +169,16 @@
     "name": "Plains",
     "deck": "Borg"
   },
+  "Watery Grave.Gric.png": {
+    "path": "Borg/Watery-Grave.png",
+    "name": "Watery Grave",
+    "deck": "Borg"
+  },
+  "Underground Sea.killianEng.png": {
+    "path": "Borg/Underground-Sea.png",
+    "name": "Underground Sea",
+    "deck": "Borg"
+  },
   "Zoraline, Cosmos Caller.png": {
     "path": "Zoraline/Zoraline-Cosmos-Caller.png",
     "name": "Zoraline, Cosmos Caller",
