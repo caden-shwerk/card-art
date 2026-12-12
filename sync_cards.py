@@ -298,7 +298,27 @@ def links_rtf(groups: list[tuple[str, list[dict]]]) -> str:
     return "\n".join(r) + "\n"
 
 
+def base_name(name: str) -> str:
+    return re.sub(r" \(\d+\)$", "", name)
+
+
+def with_labels(entries: list[dict]) -> list[dict]:
+    """A card with more than one version in a deck is listed by its file name
+    ("Ancient Tomb.scorn"), so each version can be told apart. Others keep the card name."""
+    count: dict[tuple[str, str], int] = {}
+    for e in entries:
+        k = (e["deck"], base_name(e["name"]).lower())
+        count[k] = count.get(k, 0) + 1
+    out = []
+    for e in entries:
+        shared = count[(e["deck"], base_name(e["name"]).lower())] > 1
+        label = Path(e["file"]).stem if shared and e.get("file") else e["name"]
+        out.append({**e, "name": label})
+    return out
+
+
 def write_links(entries: list[dict]) -> str:
+    entries = with_labels(entries)
     by_deck: dict[str, list[dict]] = {}
     for e in entries:
         by_deck.setdefault(e["deck"] or "Other cards", []).append(e)
@@ -355,7 +375,7 @@ def main() -> int:
             git("rm", "-q", "--cached", "--ignore-unmatch", path, check=False)
             (REPO / path).unlink(missing_ok=True)
     # cards whose source file is gone stay online (their links keep working)
-    gone = [v for k, v in manifest.items() if not (SOURCE / k).exists() and (REPO / v["path"]).exists()]
+    gone = [{**v, "file": k} for k, v in manifest.items() if not (SOURCE / k).exists() and (REPO / v["path"]).exists()]
 
     say(f"Cards folder: {SOURCE}")
     for name, why in p["skipped"]:
@@ -376,7 +396,7 @@ def main() -> int:
         if k not in new_manifest and (REPO / v["path"]).exists():
             new_manifest[k] = v
     MANIFEST.write_text(json.dumps(new_manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    online = [c for c in keep] + gone
+    online = [{**c, "file": c["src"].name} for c in keep] + gone
     write_links(online)
     if not EXCLUDE.exists():
         EXCLUDE.write_text("# One file name per line. These cards are never put on GitHub.\n", encoding="utf-8")

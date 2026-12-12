@@ -159,6 +159,11 @@
     "name": "The Borg Queen",
     "deck": "Borg"
   },
+  "Island.giger.png": {
+    "path": "Borg/Island.png",
+    "name": "Island",
+    "deck": "Borg"
+  },
   "Zoraline, Cosmos Caller.png": {
     "path": "Zoraline/Zoraline-Cosmos-Caller.png",
     "name": "Zoraline, Cosmos Caller",

@@ -9,9 +9,9 @@ Advice from a Caterpillar: https://raw.githubusercontent.com/caden-shwerk/card-a
 
 Bello, Bard of the Brambles: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Bello-Bard-of-the-Brambles.png
 
-Cultivate: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Cultivate.png
+Cultivate.arkham: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Cultivate-2.png
 
-Cultivate (2): https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Cultivate-2.png
+Cultivate.Rakham: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Cultivate.png
 
 Fanatic of Rhonas: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Fanatic-of-Rhonas.png
 
@@ -19,9 +19,9 @@ Gaea's Cradle: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bell
 
 Kodama of the East Tree: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Kodama-of-the-East-Tree.png
 
-Roaming Throne: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Roaming-Throne.png
+Roaming Throne.bello: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Roaming-Throne-2.png
 
-Roaming Throne (2): https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Roaming-Throne-2.png
+Roaming Throne.rakham: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Roaming-Throne.png
 
 Sol Ring: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Sol-Ring.png
 
@@ -38,17 +38,19 @@ wordly tutor: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello
 
 Akroma's Will: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Akromas-Will.png
 
-Ancient Tomb: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Ancient-Tomb.png
+Ancient Tomb.F.Marinus: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Ancient-Tomb.png
 
-Ancient Tomb (2): https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Ancient-Tomb-2.png
+Ancient Tomb.scorn: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Ancient-Tomb-2.png
 
-Anointed Procession: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Anointed-Procession.png
+Anointed Procession.borg: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Anointed-Procession-2.png
 
-Anointed Procession (2): https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Anointed-Procession-2.png
+Anointed Procession.giger: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Anointed-Procession.png
 
 Dark Ritual: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Dark-Ritual.png
 
 Demonic Tutor: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Demonic-Tutor.png
+
+Island: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Island.png
 
 Locutus of: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Locutus-of.png
 
@@ -77,7 +79,7 @@ Tundra: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Tundra
 
 Captain N'ghathrod: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Commission-Singles/Captain-Nghathrod.png
 
-Captain N'ghathrod (2): https://raw.githubusercontent.com/caden-shwerk/card-art/main/Commission-Singles/Captain-Nghathrod-2.png
+Captain N'ghathrod.nero: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Commission-Singles/Captain-Nghathrod-2.png
 
 
 # My Own Art
