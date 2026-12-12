@@ -303,18 +303,8 @@ def base_name(name: str) -> str:
 
 
 def with_labels(entries: list[dict]) -> list[dict]:
-    """A card with more than one version in a deck is listed by its file name
-    ("Ancient Tomb.scorn"), so each version can be told apart. Others keep the card name."""
-    count: dict[tuple[str, str], int] = {}
-    for e in entries:
-        k = (e["deck"], base_name(e["name"]).lower())
-        count[k] = count.get(k, 0) + 1
-    out = []
-    for e in entries:
-        shared = count[(e["deck"], base_name(e["name"]).lower())] > 1
-        label = Path(e["file"]).stem if shared and e.get("file") else e["name"]
-        out.append({**e, "name": label})
-    return out
+    """Every card is listed by its file name ("Plains.giger", "Ancient Tomb.scorn")."""
+    return [{**e, "name": Path(e["file"]).stem if e.get("file") else e["name"]} for e in entries]
 
 
 def write_links(entries: list[dict]) -> str:
