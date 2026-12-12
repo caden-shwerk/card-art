@@ -46,6 +46,8 @@ Anointed Procession: https://raw.githubusercontent.com/caden-shwerk/card-art/mai
 
 Anointed Procession (2): https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Anointed-Procession-2.png
 
+Dark Ritual: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Dark-Ritual.png
+
 Demonic Tutor: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Demonic-Tutor.png
 
 Locutus of: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Locutus-of.png
@@ -65,6 +67,8 @@ Scrubland: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Scr
 Swamp: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Swamp.png
 
 Teferi's Protection: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Teferis-Protection.png
+
+The Borg Queen: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/The-Borg-Queen.png
 
 Tundra: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Tundra.png
 

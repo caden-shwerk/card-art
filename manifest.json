@@ -149,6 +149,16 @@
     "name": "Tundra",
     "deck": "Borg"
   },
+  "Dark Ritual.gric.png": {
+    "path": "Borg/Dark-Ritual.png",
+    "name": "Dark Ritual",
+    "deck": "Borg"
+  },
+  "The Borg Queen.png": {
+    "path": "Borg/The-Borg-Queen.png",
+    "name": "The Borg Queen",
+    "deck": "Borg"
+  },
   "Zoraline, Cosmos Caller.png": {
     "path": "Zoraline/Zoraline-Cosmos-Caller.png",
     "name": "Zoraline, Cosmos Caller",
