@@ -60,6 +60,8 @@ necro swamp: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/n
 
 Pilot in Cockpit: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Pilot-in-Cockpit.png
 
+Plains: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Plains.png
+
 Retrofitter Foundry: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Retrofitter-Foundry.png
 
 Sai, Master Thopterist: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Sai-Master-Thopterist.png

@@ -64,11 +64,6 @@
     "name": "Swamp",
     "deck": "Borg"
   },
-  "Teferi's Protection.giger.png": {
-    "path": "Borg/Teferis-Protection.png",
-    "name": "Teferi's Protection",
-    "deck": "Borg"
-  },
   "Wooded Foothills.rakham.png": {
     "path": "Bello-Brambles/Wooded-Foothills.png",
     "name": "Wooded Foothills",
@@ -114,19 +109,9 @@
     "name": "Sai, Master Thopterist",
     "deck": "Borg"
   },
-  "necro swamp.png": {
-    "path": "Borg/necro-swamp.png",
-    "name": "necro swamp",
-    "deck": "Borg"
-  },
   "Mondrak, Glory Dominus.png": {
     "path": "Borg/Mondrak-Glory-Dominus.png",
     "name": "Mondrak, Glory Dominus",
-    "deck": "Borg"
-  },
-  "Akroma's Will.png": {
-    "path": "Borg/Akromas-Will.png",
-    "name": "Akroma's Will",
     "deck": "Borg"
   },
   "Scrubland.png": {
@@ -144,9 +129,9 @@
     "name": "Demonic Tutor",
     "deck": "Borg"
   },
-  "Tundra.png": {
-    "path": "Borg/Tundra.png",
-    "name": "Tundra",
+  "Island.giger.png": {
+    "path": "Borg/Island.png",
+    "name": "Island",
     "deck": "Borg"
   },
   "Dark Ritual.gric.png": {
@@ -154,14 +139,34 @@
     "name": "Dark Ritual",
     "deck": "Borg"
   },
+  "necro swamp.png": {
+    "path": "Borg/necro-swamp.png",
+    "name": "necro swamp",
+    "deck": "Borg"
+  },
+  "Plains.Giger.png": {
+    "path": "Borg/Plains.png",
+    "name": "Plains",
+    "deck": "Borg"
+  },
+  "Teferi's Protection.giger.png": {
+    "path": "Borg/Teferis-Protection.png",
+    "name": "Teferi's Protection",
+    "deck": "Borg"
+  },
+  "Akroma's Will.png": {
+    "path": "Borg/Akromas-Will.png",
+    "name": "Akroma's Will",
+    "deck": "Borg"
+  },
   "The Borg Queen.png": {
     "path": "Borg/The-Borg-Queen.png",
     "name": "The Borg Queen",
     "deck": "Borg"
   },
-  "Island.giger.png": {
-    "path": "Borg/Island.png",
-    "name": "Island",
+  "Tundra.png": {
+    "path": "Borg/Tundra.png",
+    "name": "Tundra",
     "deck": "Borg"
   },
   "Zoraline, Cosmos Caller.png": {
