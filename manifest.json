@@ -144,6 +144,11 @@
     "name": "Demonic Tutor",
     "deck": "Borg"
   },
+  "Tundra.png": {
+    "path": "Borg/Tundra.png",
+    "name": "Tundra",
+    "deck": "Borg"
+  },
   "Zoraline, Cosmos Caller.png": {
     "path": "Zoraline/Zoraline-Cosmos-Caller.png",
     "name": "Zoraline, Cosmos Caller",
