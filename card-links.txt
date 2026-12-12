@@ -36,6 +36,8 @@ wordly tutor: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello
 
 # Borg
 
+Akroma's Will: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Akromas-Will.png
+
 Ancient Tomb: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Ancient-Tomb.png
 
 Ancient Tomb (2): https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Ancient-Tomb-2.png
@@ -55,6 +57,8 @@ Pilot in Cockpit: https://raw.githubusercontent.com/caden-shwerk/card-art/main/B
 Retrofitter Foundry: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Retrofitter-Foundry.png
 
 Sai, Master Thopterist: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Sai-Master-Thopterist.png
+
+Scrubland: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Scrubland.png
 
 Swamp: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Swamp.png
 

@@ -124,6 +124,16 @@
     "name": "Mondrak, Glory Dominus",
     "deck": "Borg"
   },
+  "Akroma's Will.png": {
+    "path": "Borg/Akromas-Will.png",
+    "name": "Akroma's Will",
+    "deck": "Borg"
+  },
+  "Scrubland.png": {
+    "path": "Borg/Scrubland.png",
+    "name": "Scrubland",
+    "deck": "Borg"
+  },
   "Zoraline, Cosmos Caller.png": {
     "path": "Zoraline/Zoraline-Cosmos-Caller.png",
     "name": "Zoraline, Cosmos Caller",
