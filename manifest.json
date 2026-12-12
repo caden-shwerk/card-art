@@ -144,11 +144,6 @@
     "name": "necro swamp",
     "deck": "Borg"
   },
-  "Plains.Giger.png": {
-    "path": "Borg/Plains.png",
-    "name": "Plains",
-    "deck": "Borg"
-  },
   "Teferi's Protection.giger.png": {
     "path": "Borg/Teferis-Protection.png",
     "name": "Teferi's Protection",
@@ -167,6 +162,11 @@
   "Tundra.png": {
     "path": "Borg/Tundra.png",
     "name": "Tundra",
+    "deck": "Borg"
+  },
+  "Plains.Giger.png": {
+    "path": "Borg/Plains.png",
+    "name": "Plains",
     "deck": "Borg"
   },
   "Zoraline, Cosmos Caller.png": {
