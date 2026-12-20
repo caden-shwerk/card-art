@@ -160,9 +160,9 @@
     "deck": "Borg"
   },
   "Jester Uta 3D white bg.png": {
-    "path": "cards/Jester-Uta-3D-white-bg.png",
+    "path": "My-Own-Art/Jester-Uta-3D-white-bg.png",
     "name": "Jester Uta 3D white bg",
-    "deck": ""
+    "deck": "My Own Art"
   },
   "Kodama of the East Tree.rakham.png": {
     "path": "Bello-Brambles/Kodama-of-the-East-Tree.png",
@@ -189,10 +189,205 @@
     "name": "Bello, Bard of the Brambles",
     "deck": "Bello Brambles"
   },
-  "Zoraline, Cosmos Caller.png": {
+  "/Users/cadenarmiger/Downloads/ART/AWR proxy v1.png": {
+    "path": "Atarka/AWR-proxy-v1.png",
+    "name": "AWR proxy v1",
+    "deck": "Atarka"
+  },
+  "/Users/cadenarmiger/Downloads/ART/AWR proxy v2.png": {
+    "path": "Atarka/AWR-proxy-v2.png",
+    "name": "AWR proxy v2",
+    "deck": "Atarka"
+  },
+  "/Users/cadenarmiger/Downloads/ART/AWR proxy v3.png": {
+    "path": "Atarka/AWR-proxy-v3.png",
+    "name": "AWR proxy v3",
+    "deck": "Atarka"
+  },
+  "/Users/cadenarmiger/Downloads/ART/AWR proxy v4.png": {
+    "path": "Atarka/AWR-proxy-v4.png",
+    "name": "AWR proxy v4",
+    "deck": "Atarka"
+  },
+  "/Users/cadenarmiger/Downloads/ART/AWR proxy v5.png": {
+    "path": "Atarka/AWR-proxy-v5.png",
+    "name": "AWR proxy v5",
+    "deck": "Atarka"
+  },
+  "/Users/cadenarmiger/Downloads/ART/AWR proxy v6.png": {
+    "path": "Atarka/AWR-proxy-v6.png",
+    "name": "AWR proxy v6",
+    "deck": "Atarka"
+  },
+  "/Users/cadenarmiger/Downloads/ART/DLA proxy v1.png": {
+    "path": "Atarka/DLA-proxy-v1.png",
+    "name": "DLA proxy v1",
+    "deck": "Atarka"
+  },
+  "/Users/cadenarmiger/Downloads/ART/DLA proxy v2.png": {
+    "path": "Atarka/DLA-proxy-v2.png",
+    "name": "DLA proxy v2",
+    "deck": "Atarka"
+  },
+  "/Users/cadenarmiger/Downloads/ART/DLA proxy v3.png": {
+    "path": "Atarka/DLA-proxy-v3.png",
+    "name": "DLA proxy v3",
+    "deck": "Atarka"
+  },
+  "/Users/cadenarmiger/Downloads/ART/DLA proxy v4.png": {
+    "path": "Atarka/DLA-proxy-v4.png",
+    "name": "DLA proxy v4",
+    "deck": "Atarka"
+  },
+  "/Users/cadenarmiger/Downloads/ART/DLA proxy v5.png": {
+    "path": "Atarka/DLA-proxy-v5.png",
+    "name": "DLA proxy v5",
+    "deck": "Atarka"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Three Visits.png": {
+    "path": "Bello-Brambles/Three-Visits.png",
+    "name": "Three Visits",
+    "deck": "Bello Brambles"
+  },
+  "/Users/cadenarmiger/Downloads/ART/likkle Bello, Bard of the Brambles copy.png": {
+    "path": "Bello-Brambles/likkle-Bello-Bard-of-the-Brambles-copy.png",
+    "name": "likkle Bello, Bard of the Brambles copy",
+    "deck": "Bello Brambles"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Demonic Tutor.png": {
+    "path": "Borg/Demonic-Tutor-2.png",
+    "name": "Demonic Tutor (2)",
+    "deck": "Borg"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Godless Shrine.borg.png": {
+    "path": "Borg/Godless-Shrine.png",
+    "name": "Godless Shrine",
+    "deck": "Borg"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Organic Extinction.png": {
+    "path": "Borg/Organic-Extinction.png",
+    "name": "Organic Extinction",
+    "deck": "Borg"
+  },
+  "/Users/cadenarmiger/Downloads/ART/eldrazi horror token.png": {
+    "path": "Commission-Singles/eldrazi-horror-token.png",
+    "name": "eldrazi horror token",
+    "deck": "Commission Singles"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Krenko dnd.cardwrigth.png": {
+    "path": "Krenko/Krenko-dnd.png",
+    "name": "Krenko dnd",
+    "deck": "Krenko"
+  },
+  "/Users/cadenarmiger/Downloads/ART/krenko borderless extended.png": {
+    "path": "Krenko/krenko-borderless-extended.png",
+    "name": "krenko borderless extended",
+    "deck": "Krenko"
+  },
+  "/Users/cadenarmiger/Downloads/ART/krenko comic cover.png": {
+    "path": "Krenko/krenko-comic-cover.png",
+    "name": "krenko comic cover",
+    "deck": "Krenko"
+  },
+  "/Users/cadenarmiger/Downloads/ART/krenko fat king.png": {
+    "path": "Krenko/krenko-fat-king.png",
+    "name": "krenko fat king",
+    "deck": "Krenko"
+  },
+  "/Users/cadenarmiger/Downloads/ART/krenko polaroid.png": {
+    "path": "Krenko/krenko-polaroid.png",
+    "name": "krenko polaroid",
+    "deck": "Krenko"
+  },
+  "/Users/cadenarmiger/Downloads/ART/krenko.wizard of barge.png": {
+    "path": "Krenko/krenko-wizard-of-barge.png",
+    "name": "krenko.wizard of barge",
+    "deck": "Krenko"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Mana Crypt.png": {
+    "path": "cards/Mana-Crypt.png",
+    "name": "Mana Crypt",
+    "deck": ""
+  },
+  "/Users/cadenarmiger/Downloads/ART/Jesyer Uta full color no BG copy.png": {
+    "path": "My-Own-Art/Jesyer-Uta-full-color-no-BG-copy.png",
+    "name": "Jesyer Uta full color no BG copy",
+    "deck": "My Own Art"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Kali's Doorbell.png": {
+    "path": "My-Own-Art/Kalis-Doorbell.png",
+    "name": "Kali's Doorbell",
+    "deck": "My Own Art"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Krishna cow dif font.png": {
+    "path": "My-Own-Art/Krishna-cow-dif-font.png",
+    "name": "Krishna cow dif font",
+    "deck": "My Own Art"
+  },
+  "/Users/cadenarmiger/Downloads/ART/OP LOBBY.png": {
+    "path": "My-Own-Art/OP-LOBBY.png",
+    "name": "OP LOBBY",
+    "deck": "My Own Art"
+  },
+  "/Users/cadenarmiger/Downloads/ART/UTA XD.png": {
+    "path": "My-Own-Art/UTA-XD.png",
+    "name": "UTA XD",
+    "deck": "My Own Art"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Uta 3D black BG.png": {
+    "path": "My-Own-Art/Uta-3D-black-BG.png",
+    "name": "Uta 3D black BG",
+    "deck": "My Own Art"
+  },
+  "/Users/cadenarmiger/Downloads/ART/cute bat girl.png": {
+    "path": "My-Own-Art/cute-bat-girl.png",
+    "name": "cute bat girl",
+    "deck": "My Own Art"
+  },
+  "/Users/cadenarmiger/Downloads/ART/flow field tip toe lady.png": {
+    "path": "My-Own-Art/flow-field-tip-toe-lady.png",
+    "name": "flow field tip toe lady",
+    "deck": "My Own Art"
+  },
+  "/Users/cadenarmiger/Downloads/ART/fully worked jester uta.png": {
+    "path": "My-Own-Art/fully-worked-jester-uta.png",
+    "name": "fully worked jester uta",
+    "deck": "My Own Art"
+  },
+  "/Users/cadenarmiger/Downloads/ART/glitchy flower lobby.png": {
+    "path": "My-Own-Art/glitchy-flower-lobby.png",
+    "name": "glitchy flower lobby",
+    "deck": "My Own Art"
+  },
+  "/Users/cadenarmiger/Downloads/ART/krishna cow w chant.png": {
+    "path": "My-Own-Art/krishna-cow-w-chant.png",
+    "name": "krishna cow w chant",
+    "deck": "My Own Art"
+  },
+  "/Users/cadenarmiger/Downloads/ART/simple radial FOL.png": {
+    "path": "My-Own-Art/simple-radial-FOL.png",
+    "name": "simple radial FOL",
+    "deck": "My Own Art"
+  },
+  "/Users/cadenarmiger/Downloads/ART/triface jester.png": {
+    "path": "My-Own-Art/triface-jester.png",
+    "name": "triface jester",
+    "deck": "My Own Art"
+  },
+  "/Users/cadenarmiger/Downloads/ART/La Femme Chauve-Souris.png": {
+    "path": "Zoraline/La-Femme-Chauve-Souris.png",
+    "name": "La Femme Chauve-Souris",
+    "deck": "Zoraline"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Zoraline, Cosmos Caller.png": {
     "path": "Zoraline/Zoraline-Cosmos-Caller.png",
     "name": "Zoraline, Cosmos Caller",
     "deck": "Zoraline"
+  },
+  "/Users/cadenarmiger/Downloads/ART/snoopy gaeas cradle.png": {
+    "path": "cards/snoopy-gaeas-cradle.png",
+    "name": "snoopy gaeas cradle",
+    "deck": ""
   },
   "wordly tutor bello.png": {
     "path": "Bello-Brambles/wordly-tutor.png",
@@ -202,11 +397,6 @@
   "Roaming Throne.bello.png": {
     "path": "Bello-Brambles/Roaming-Throne-2.png",
     "name": "Roaming Throne (2)",
-    "deck": "Bello Brambles"
-  },
-  "Three Visits.bello.png": {
-    "path": "Bello-Brambles/Three-Visits.png",
-    "name": "Three Visits",
     "deck": "Bello Brambles"
   },
   "Anointed Procession.borg.png": {

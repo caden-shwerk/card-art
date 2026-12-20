@@ -23,6 +23,7 @@ import struct
 import subprocess
 import sys
 import unicodedata
+from datetime import datetime
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent
@@ -34,13 +35,44 @@ OLD_DESKTOP_TXT = HOME / "Desktop" / "card-links.txt"
 USER = "caden-shwerk"
 REPO_NAME = "card-art"
 BRANCH = "main"
-RAW = f"https://raw.githubusercontent.com/{USER}/{REPO_NAME}/{BRANCH}"
+RAW_ROOT = f"https://raw.githubusercontent.com/{USER}/{REPO_NAME}"
+RAW = f"{RAW_ROOT}/{BRANCH}"
 GIT = "/usr/bin/git"
 MANIFEST = REPO / "manifest.json"      # source file -> path in the repo (keeps names stable)
 EXCLUDE = REPO / "exclude.txt"
 LINKS = REPO / "card-links.txt"
 CARD_SIZE = (900, 1260)
 SKIP_FOLDERS = {"for sheets", "tests"}   # library folders that aren't decks
+SETTINGS = HOME / "Library" / "Application Support" / "Cardwright" / "settings.json"
+
+
+def key_of(src: Path) -> str:
+    """Manifest key: the file name for pictures in SOURCE (as always), the full path for
+    pictures Cardwright saved somewhere else. SOURCE / key gives the file back either way."""
+    return src.name if src.parent == SOURCE else str(src)
+
+
+def linked_exports() -> dict[Path, str]:
+    """Every picture Cardwright keeps up to date for a saved card (settings "card_exports"),
+    wherever it was saved, with that card's deck folder ("" = not in a deck folder).
+    Cards in Tests, For sheets and the folders marked to stay off GitHub are left out."""
+    try:
+        st = json.loads(SETTINGS.read_text())
+    except (OSError, ValueError):
+        return {}
+    skip = SKIP_FOLDERS | {f.lower() for f in st.get("no_sync_folders", []) if isinstance(f, str)}
+    out: dict[Path, str] = {}
+    for card, png in (st.get("card_exports") or {}).items():
+        try:
+            rel = Path(card).relative_to(CARDWRIGHT_CARDS).parts
+        except ValueError:
+            continue
+        if not Path(card).is_file() or (len(rel) > 1 and rel[0].lower() in skip) or any(x.startswith(".") for x in rel):
+            continue
+        p = Path(png)
+        if p.is_file():
+            out[p] = rel[0] if len(rel) > 1 else ""
+    return out
 
 
 def say(msg: str = "") -> None:
@@ -199,6 +231,28 @@ def git(*args: str, check: bool = True) -> subprocess.CompletedProcess:
     return subprocess.run([GIT, *args], cwd=REPO, capture_output=True, text=True, check=check)
 
 
+def card_url(e: dict) -> str:
+    """Link for one version of a card. It carries the commit that last changed the image,
+    so a changed card gets a brand-new link (TCG Arena and browsers keep showing the old
+    picture for a link they already loaded). Old links keep showing the old version."""
+    v = e.get("version")
+    return f"{RAW_ROOT}/{v}/{e['path']}" if v else f"{RAW}/{e['path']}"
+
+
+def versions(paths: list[str]) -> dict[str, str]:
+    """path -> the commit that last changed that file (one git call for the whole history)."""
+    out: dict[str, str] = {}
+    want = set(paths)
+    r = git("log", "--format=@%H", "--name-only", "--no-renames", check=False)
+    commit = ""
+    for line in r.stdout.splitlines():
+        if line.startswith("@"):
+            commit = line[1:]
+        elif line in want and line not in out:
+            out[line] = commit
+    return out
+
+
 # ---------------------------------------------------------------- main
 def plan() -> dict:
     """Work out where every source card goes. Names already given stay the same."""
@@ -206,11 +260,15 @@ def plan() -> dict:
     decks = deck_folders()
     index = library_index(decks)
     ex = read_excludes()
-    sources = sorted((p for p in SOURCE.glob("*") if p.is_file()), key=lambda p: (p.stat().st_mtime, p.name))
+    linked = linked_exports()
+    found = {p for p in SOURCE.glob("*") if p.is_file()} | {p for p in linked if p.parent != SOURCE}
+    sources = sorted(found, key=lambda p: (p.stat().st_mtime, p.name))
     skipped, cards = [], []
     def where(src: Path) -> tuple[str, str | None]:
         name, deck = split_name(src.stem, decks)
         name = strip_tags(name)                       # style tags (".rakham", ".giger") aren't part of the name
+        if linked.get(src) in decks:                  # Cardwright knows which deck folder the card is in
+            deck = linked[src]
         if not deck:
             deck = deck_from_library(name, index)
         return name, deck
@@ -240,8 +298,8 @@ def plan() -> dict:
             skipped.append((src.name, "not a 900 × 1260 card"))
             continue
         excluded = is_excluded(src, ex) or is_personal(src)
-        if src.name in manifest:
-            entry = dict(manifest[src.name])
+        if key_of(src) in manifest:
+            entry = dict(manifest[key_of(src)])
         else:
             name, deck = where(src)
             old = replaceable.get((deck or "", name.lower())) if deck and not excluded else None
@@ -279,18 +337,22 @@ def rtf_text(t: str) -> str:
     return "".join(out)
 
 
-def links_rtf(groups: list[tuple[str, list[dict]]]) -> str:
+def links_rtf(groups: list[tuple[str, list[dict]]], fresh: list[dict], when: str | None = None) -> str:
     """Easy-to-read version: deck headings, underlined card names, blue clickable links, space between."""
     r = [r"{\rtf1\ansi\ansicpg1252\cocoartf2761",
          r"{\fonttbl\f0\fswiss\fcharset0 Helvetica;\f1\fswiss\fcharset0 Helvetica-Bold;}",
          r"{\colortbl;\red0\green0\blue0;\red0\green82\blue204;\red110\green110\blue110;}",
          r"\margl1080\margr1080\margt1080\margb1080\vieww14000\viewh16000",
          r"\pard\sa120\f1\fs40\cf0 My Card Links\par",
-         r"\pard\sa360\f0\fs22\cf3 Click a link to see the card, or copy it into TCG Arena. Made by Sync Cards; don't edit this file.\par"]
+         r"\pard\sa360\f0\fs22\cf3 Click a link to see the card, or copy it into TCG Arena. A card you change gets a NEW link: "
+         r"paste the new one into TCG Arena (old links keep showing the old picture). Made by Sync Cards; don't edit this file.\par"]
+    if fresh:
+        when = when or datetime.now().strftime("%b %-d, %-I:%M %p")
+        groups = [(f"Just updated ({when}): copy these new links into TCG Arena", fresh)] + groups
     for deck, cards in groups:
         r.append(r"\pard\sb240\sa200\f1\fs32\cf0 " + rtf_text(deck) + r"\par")
         for e in cards:
-            url = f"{RAW}/{e['path']}"
+            url = card_url(e)
             r.append(r"\pard\sa40\f1\fs26\cf0\ul " + rtf_text(e["name"]) + r"\ulnone\par")
             r.append(r"\pard\sa280\f0\fs22{\field{\*\fldinst{HYPERLINK \"" + url + r"\"}}{\fldrslt \cf2\ul "
                      + rtf_text(url) + r"\ulnone\cf0}}\par")
@@ -307,23 +369,24 @@ def with_labels(entries: list[dict]) -> list[dict]:
     return [{**e, "name": Path(e["file"]).stem if e.get("file") else e["name"]} for e in entries]
 
 
-def write_links(entries: list[dict]) -> str:
+def write_links(entries: list[dict], fresh_paths: set[str] = frozenset(), when: str | None = None) -> str:
     entries = with_labels(entries)
+    fresh = sorted((e for e in entries if e["path"] in fresh_paths), key=lambda e: e["name"].lower())
     by_deck: dict[str, list[dict]] = {}
     for e in entries:
         by_deck.setdefault(e["deck"] or "Other cards", []).append(e)
     groups = [(d, sorted(by_deck[d], key=lambda e: e["name"].lower()))
               for d in sorted(by_deck, key=lambda d: (d == "Other cards", d.lower()))]
     lines = []
-    for deck, cards in groups:
+    for deck, cards in ([(f"Just updated ({when or 'last sync'})", fresh)] if fresh else []) + groups:
         lines += [f"# {deck}", ""]
         for e in cards:
-            lines += [f"{e['name']}: {RAW}/{e['path']}", ""]
+            lines += [f"{e['name']}: {card_url(e)}", ""]
         lines.append("")
     text = "\n".join(lines).rstrip() + "\n"
     LINKS.write_text(text, encoding="utf-8")
     try:
-        DESKTOP_LINKS.write_text(links_rtf(groups), encoding="ascii")
+        DESKTOP_LINKS.write_text(links_rtf(groups, fresh, when), encoding="ascii")
         if OLD_DESKTOP_TXT.exists():          # replaced by the formatted .rtf copy
             OLD_DESKTOP_TXT.unlink()
     except OSError:
@@ -367,7 +430,7 @@ def main() -> int:
     # cards whose source file is gone stay online (their links keep working)
     gone = [{**v, "file": k} for k, v in manifest.items() if not (SOURCE / k).exists() and (REPO / v["path"]).exists()]
 
-    say(f"Cards folder: {SOURCE}")
+    say(f"Cards folder: {SOURCE} (plus every picture Cardwright keeps for a saved card)")
     for name, why in p["skipped"]:
         say(f"  skipped {name} ({why})")
     for title, lst in (("New", added), ("Changed", updated), ("Taken off GitHub (in exclude.txt)", removed)):
@@ -381,30 +444,50 @@ def main() -> int:
         say("Dry run: nothing was changed.")
         return 0
 
-    new_manifest = {c["src"].name: {"path": c["path"], "name": c["name"], "deck": c["deck"]} for c in p["cards"]}
+    new_manifest = {key_of(c["src"]): {"path": c["path"], "name": c["name"], "deck": c["deck"]} for c in p["cards"]}
     for k, v in manifest.items():                     # remember cards whose source was deleted
         if k not in new_manifest and (REPO / v["path"]).exists():
             new_manifest[k] = v
     MANIFEST.write_text(json.dumps(new_manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     online = [{**c, "file": c["src"].name} for c in keep] + gone
-    write_links(online)
     if not EXCLUDE.exists():
         EXCLUDE.write_text("# One file name per line. These cards are never put on GitHub.\n", encoding="utf-8")
 
-    git("add", "-A")
-    if git("diff", "--cached", "--quiet", check=False).returncode == 0:
-        say("Everything was already up to date on GitHub.")
+    # 1. the images (their commit becomes part of each changed card's new link)
+    git("add", "-A", "--", ".", ":!card-links.txt")
+    parts = [f"{len(added)} new" if added else "", f"{len(updated)} changed" if updated else "",
+             f"{len(removed)} removed" if removed else ""]
+    if git("diff", "--cached", "--quiet", check=False).returncode != 0:
+        git("commit", "-q", "-m", "Sync cards: " + (", ".join(x for x in parts if x) or "update"))
+    # 2. the links, each pointing at the exact version of its card
+    ver = versions([e["path"] for e in online])
+    online = [{**e, "version": ver.get(e["path"], "")} for e in online]
+    fresh = {c["path"] for c in added + updated}
+    last = REPO / "last-updated.json"                  # keeps "Just updated" until the next change
+    if fresh:
+        when = datetime.now().strftime("%b %-d, %-I:%M %p")
+        last.write_text(json.dumps({"when": when, "paths": sorted(fresh)}, indent=1) + "\n")
+        shown = fresh
     else:
-        parts = [f"{len(added)} new" if added else "", f"{len(updated)} changed" if updated else "",
-                 f"{len(removed)} removed" if removed else ""]
-        msg = "Sync cards: " + (", ".join(x for x in parts if x) or "update links")
-        git("commit", "-q", "-m", msg)
-        r = git("push", "-q", "origin", BRANCH, check=False)
-        if r.returncode != 0:
-            say("Couldn't upload to GitHub:\n" + (r.stderr or r.stdout).strip())
-            say("Check your internet connection, then run sync-cards again.")
-            return 2
-        say("Uploaded to GitHub.")
+        try:
+            d = json.loads(last.read_text()); shown, when = set(d["paths"]), d["when"]
+        except (OSError, ValueError, KeyError):
+            shown, when = set(), None
+    write_links(online, shown, when)
+    git("add", "-A")
+    if git("diff", "--cached", "--quiet", check=False).returncode != 0:
+        git("commit", "-q", "-m", "Update card links")
+    # 3. upload (also sends anything an earlier sync couldn't)
+    r = git("push", "--porcelain", "origin", BRANCH, check=False)
+    if r.returncode != 0:
+        say("Couldn't upload to GitHub:\n" + (r.stderr or r.stdout).strip())
+        say("Check your internet connection, then run sync-cards again.")
+        return 2
+    say("Uploaded to GitHub." if "[up to date]" not in r.stdout else "Everything was already up to date on GitHub.")
+    if added or updated:
+        say(f"{len(added) + len(updated)} card(s) have NEW links: see \"Just updated\" at the top of card-links.rtf.")
+        for e in with_labels([e for e in online if e["path"] in fresh]):
+            say(f"NEW LINK\t{e['name']}\t{card_url(e)}")
     say(f"Links: {DESKTOP_LINKS}  (plain copy: {LINKS})")
     say("New images can take a minute or two to appear at their links.")
     return 0
