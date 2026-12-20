@@ -389,6 +389,1226 @@
     "name": "snoopy gaeas cradle",
     "deck": ""
   },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Academy Ruins.png": {
+    "path": "Proxy-hearts/Academy-Ruins.png",
+    "name": "Academy Ruins",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Adaptive Omnitool.png": {
+    "path": "Proxy-hearts/Adaptive-Omnitool.png",
+    "name": "Adaptive Omnitool",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Aggravated Assault.png": {
+    "path": "Proxy-hearts/Aggravated-Assault.png",
+    "name": "Aggravated Assault",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Akiri, Fearless Voyager.png": {
+    "path": "Proxy-hearts/Akiri-Fearless-Voyager.png",
+    "name": "Akiri, Fearless Voyager",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/All That Glitters.png": {
+    "path": "Proxy-hearts/All-That-Glitters.png",
+    "name": "All That Glitters",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Andúril, Flame of the West.png": {
+    "path": "Proxy-hearts/Anduril-Flame-of-the-West.png",
+    "name": "Andúril, Flame of the West",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Approach of the Second Sun.png": {
+    "path": "Proxy-hearts/Approach-of-the-Second-Sun.png",
+    "name": "Approach of the Second Sun",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Aqueous Form.png": {
+    "path": "Proxy-hearts/Aqueous-Form.png",
+    "name": "Aqueous Form",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Aragorn, King of Gondor.png": {
+    "path": "Proxy-hearts/Aragorn-King-of-Gondor.png",
+    "name": "Aragorn, King of Gondor",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Arbaaz Mir.png": {
+    "path": "Proxy-hearts/Arbaaz-Mir.png",
+    "name": "Arbaaz Mir",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Arcane Signet.png": {
+    "path": "Proxy-hearts/Arcane-Signet.png",
+    "name": "Arcane Signet",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Ardenn, Intrepid Archaeologist.png": {
+    "path": "Proxy-hearts/Ardenn-Intrepid-Archaeologist.png",
+    "name": "Ardenn, Intrepid Archaeologist",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Arena of Glory.png": {
+    "path": "Proxy-hearts/Arena-of-Glory.png",
+    "name": "Arena of Glory",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Arena.png": {
+    "path": "Proxy-hearts/Arena.png",
+    "name": "Arena",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Argentum Armor.png": {
+    "path": "Proxy-hearts/Argentum-Armor.png",
+    "name": "Argentum Armor",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Arthur, Marigold Knight.png": {
+    "path": "Proxy-hearts/Arthur-Marigold-Knight.png",
+    "name": "Arthur, Marigold Knight",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Assassin Gauntlet.png": {
+    "path": "Proxy-hearts/Assassin-Gauntlet.png",
+    "name": "Assassin Gauntlet",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Astor, Bearer of Blades.png": {
+    "path": "Proxy-hearts/Astor-Bearer-of-Blades.png",
+    "name": "Astor, Bearer of Blades",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Austere Command.png": {
+    "path": "Proxy-hearts/Austere-Command.png",
+    "name": "Austere Command",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Azorius Chancery.png": {
+    "path": "Proxy-hearts/Azorius-Chancery.png",
+    "name": "Azorius Chancery",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Azorius Charm.png": {
+    "path": "Proxy-hearts/Azorius-Charm.png",
+    "name": "Azorius Charm",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Azorius Signet.png": {
+    "path": "Proxy-hearts/Azorius-Signet.png",
+    "name": "Azorius Signet",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Baldin, Century Herdmaster.png": {
+    "path": "Proxy-hearts/Baldin-Century-Herdmaster.png",
+    "name": "Baldin, Century Herdmaster",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Barrow-Blade.png": {
+    "path": "Proxy-hearts/Barrow-Blade.png",
+    "name": "Barrow-Blade",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Basilisk Collar.png": {
+    "path": "Proxy-hearts/Basilisk-Collar.png",
+    "name": "Basilisk Collar",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Beacon of Immortality.png": {
+    "path": "Proxy-hearts/Beacon-of-Immortality.png",
+    "name": "Beacon of Immortality",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Beacon of Tomorrows.png": {
+    "path": "Proxy-hearts/Beacon-of-Tomorrows.png",
+    "name": "Beacon of Tomorrows",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Bident of Thassa.png": {
+    "path": "Proxy-hearts/Bident-of-Thassa.png",
+    "name": "Bident of Thassa",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Bitterthorn, Nissa's Animus.png": {
+    "path": "Proxy-hearts/Bitterthorn-Nissas-Animus.png",
+    "name": "Bitterthorn, Nissa's Animus",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Blackblade Reforged.png": {
+    "path": "Proxy-hearts/Blackblade-Reforged.png",
+    "name": "Blackblade Reforged",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Blade of Selves.png": {
+    "path": "Proxy-hearts/Blade-of-Selves.png",
+    "name": "Blade of Selves",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Blasphemous Act.png": {
+    "path": "Proxy-hearts/Blasphemous-Act.png",
+    "name": "Blasphemous Act",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Boros Charm.png": {
+    "path": "Proxy-hearts/Boros-Charm.png",
+    "name": "Boros Charm",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Boros Garrison.png": {
+    "path": "Proxy-hearts/Boros-Garrison.png",
+    "name": "Boros Garrison",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Boros Signet.png": {
+    "path": "Proxy-hearts/Boros-Signet.png",
+    "name": "Boros Signet",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Brainstorm.png": {
+    "path": "Proxy-hearts/Brainstorm.png",
+    "name": "Brainstorm",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Brass's Bounty.png": {
+    "path": "Proxy-hearts/Brasss-Bounty.png",
+    "name": "Brass's Bounty",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Brotherhood Regalia.png": {
+    "path": "Proxy-hearts/Brotherhood-Regalia.png",
+    "name": "Brotherhood Regalia",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Caparocti Sunborn.png": {
+    "path": "Proxy-hearts/Caparocti-Sunborn.png",
+    "name": "Caparocti Sunborn",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Captain America, First Avenger.png": {
+    "path": "Proxy-hearts/Captain-America-First-Avenger.png",
+    "name": "Captain America, First Avenger",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Chandra's Ignition.png": {
+    "path": "Proxy-hearts/Chandras-Ignition.png",
+    "name": "Chandra's Ignition",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Clifftop Retreat.png": {
+    "path": "Proxy-hearts/Clifftop-Retreat.png",
+    "name": "Clifftop Retreat",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Cloud, Planet's Champion.png": {
+    "path": "Proxy-hearts/Cloud-Planets-Champion.png",
+    "name": "Cloud, Planet's Champion",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Codsworth, Handy Helper.png": {
+    "path": "Proxy-hearts/Codsworth-Handy-Helper.png",
+    "name": "Codsworth, Handy Helper",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Colossus Hammer.png": {
+    "path": "Proxy-hearts/Colossus-Hammer.png",
+    "name": "Colossus Hammer",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Command Tower.png": {
+    "path": "Proxy-hearts/Command-Tower.png",
+    "name": "Command Tower",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Commander's Sphere.png": {
+    "path": "Proxy-hearts/Commanders-Sphere.png",
+    "name": "Commander's Sphere",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Counterspell.png": {
+    "path": "Proxy-hearts/Counterspell.png",
+    "name": "Counterspell",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Dalakos, Crafter of Wonders.png": {
+    "path": "Proxy-hearts/Dalakos-Crafter-of-Wonders.png",
+    "name": "Dalakos, Crafter of Wonders",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Danitha Capashen, Paragon.png": {
+    "path": "Proxy-hearts/Danitha-Capashen-Paragon.png",
+    "name": "Danitha Capashen, Paragon",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Dark Depths.png": {
+    "path": "Proxy-hearts/Dark-Depths.png",
+    "name": "Dark Depths",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Deflecting Palm.png": {
+    "path": "Proxy-hearts/Deflecting-Palm.png",
+    "name": "Deflecting Palm",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Deflecting Swat.png": {
+    "path": "Proxy-hearts/Deflecting-Swat.png",
+    "name": "Deflecting Swat",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Dig Through Time.png": {
+    "path": "Proxy-hearts/Dig-Through-Time.png",
+    "name": "Dig Through Time",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Divine Reckoning.png": {
+    "path": "Proxy-hearts/Divine-Reckoning.png",
+    "name": "Divine Reckoning",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Dovin's Veto.png": {
+    "path": "Proxy-hearts/Dovins-Veto.png",
+    "name": "Dovin's Veto",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Dream Cache.png": {
+    "path": "Proxy-hearts/Dream-Cache.png",
+    "name": "Dream Cache",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Eiganjo, Seat of the Empire.png": {
+    "path": "Proxy-hearts/Eiganjo-Seat-of-the-Empire.png",
+    "name": "Eiganjo, Seat of the Empire",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Eivor, Battle-Ready.png": {
+    "path": "Proxy-hearts/Eivor-Battle-Ready.png",
+    "name": "Eivor, Battle-Ready",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Eldrazi Conscription.png": {
+    "path": "Proxy-hearts/Eldrazi-Conscription.png",
+    "name": "Eldrazi Conscription",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Elsha of the Infinite.png": {
+    "path": "Proxy-hearts/Elsha-of-the-Infinite.png",
+    "name": "Elsha of the Infinite",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Embercleave.png": {
+    "path": "Proxy-hearts/Embercleave.png",
+    "name": "Embercleave",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Emergency Powers.png": {
+    "path": "Proxy-hearts/Emergency-Powers.png",
+    "name": "Emergency Powers",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Enter the Infinite.png": {
+    "path": "Proxy-hearts/Enter-the-Infinite.png",
+    "name": "Enter the Infinite",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Esper Sentinel.png": {
+    "path": "Proxy-hearts/Esper-Sentinel.png",
+    "name": "Esper Sentinel",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Evolving Wilds.png": {
+    "path": "Proxy-hearts/Evolving-Wilds.png",
+    "name": "Evolving Wilds",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Excalibur, Sword of Eden.png": {
+    "path": "Proxy-hearts/Excalibur-Sword-of-Eden.png",
+    "name": "Excalibur, Sword of Eden",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Exotic Orchard.png": {
+    "path": "Proxy-hearts/Exotic-Orchard.png",
+    "name": "Exotic Orchard",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Forge Anew.png": {
+    "path": "Proxy-hearts/Forge-Anew.png",
+    "name": "Forge Anew",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Forging the Tyrite Sword.png": {
+    "path": "Proxy-hearts/Forging-the-Tyrite-Sword.png",
+    "name": "Forging the Tyrite Sword",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Frostboil Snarl.png": {
+    "path": "Proxy-hearts/Frostboil-Snarl.png",
+    "name": "Frostboil Snarl",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Full Throttle.png": {
+    "path": "Proxy-hearts/Full-Throttle.png",
+    "name": "Full Throttle",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Furycalm Snarl.png": {
+    "path": "Proxy-hearts/Furycalm-Snarl.png",
+    "name": "Furycalm Snarl",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Geier Reach Sanitarium.png": {
+    "path": "Proxy-hearts/Geier-Reach-Sanitarium.png",
+    "name": "Geier Reach Sanitarium",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Generous Gift.png": {
+    "path": "Proxy-hearts/Generous-Gift.png",
+    "name": "Generous Gift",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Grand Abolisher.png": {
+    "path": "Proxy-hearts/Grand-Abolisher.png",
+    "name": "Grand Abolisher",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Hall of Heliod's Generosity.png": {
+    "path": "Proxy-hearts/Hall-of-Heliods-Generosity.png",
+    "name": "Hall of Heliod's Generosity",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Hall of the Bandit Lord.png": {
+    "path": "Proxy-hearts/Hall-of-the-Bandit-Lord.png",
+    "name": "Hall of the Bandit Lord",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Halvar, God of Battle.png": {
+    "path": "Proxy-hearts/Halvar-God-of-Battle.png",
+    "name": "Halvar, God of Battle",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Haunted Cloak.png": {
+    "path": "Proxy-hearts/Haunted-Cloak.png",
+    "name": "Haunted Cloak",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Helm of the Host.png": {
+    "path": "Proxy-hearts/Helm-of-the-Host.png",
+    "name": "Helm of the Host",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Hit the Mother Lode.png": {
+    "path": "Proxy-hearts/Hit-the-Mother-Lode.png",
+    "name": "Hit the Mother Lode",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Holy Mantle.png": {
+    "path": "Proxy-hearts/Holy-Mantle.png",
+    "name": "Holy Mantle",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Inspired Ultimatum.png": {
+    "path": "Proxy-hearts/Inspired-Ultimatum.png",
+    "name": "Inspired Ultimatum",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Inventors' Fair.png": {
+    "path": "Proxy-hearts/Inventors-Fair.png",
+    "name": "Inventors' Fair",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Iraxxa, Empress of Mars.png": {
+    "path": "Proxy-hearts/Iraxxa-Empress-of-Mars.png",
+    "name": "Iraxxa, Empress of Mars",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Island 2.png": {
+    "path": "Proxy-hearts/Island-2.png",
+    "name": "Island 2",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Island 3.png": {
+    "path": "Proxy-hearts/Island-3.png",
+    "name": "Island 3",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Island 4.png": {
+    "path": "Proxy-hearts/Island-4.png",
+    "name": "Island 4",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Island.png": {
+    "path": "Proxy-hearts/Island.png",
+    "name": "Island",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Izzet Signet.png": {
+    "path": "Proxy-hearts/Izzet-Signet.png",
+    "name": "Izzet Signet",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Jace, Wielder of Mysteries.png": {
+    "path": "Proxy-hearts/Jace-Wielder-of-Mysteries.png",
+    "name": "Jace, Wielder of Mysteries",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Jeska's Will.png": {
+    "path": "Proxy-hearts/Jeskas-Will.png",
+    "name": "Jeska's Will",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Jeskai Ascendancy.png": {
+    "path": "Proxy-hearts/Jeskai-Ascendancy.png",
+    "name": "Jeskai Ascendancy",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Kaldra Compleat.png": {
+    "path": "Proxy-hearts/Kaldra-Compleat.png",
+    "name": "Kaldra Compleat",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Karakas.png": {
+    "path": "Proxy-hearts/Karakas.png",
+    "name": "Karakas",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Kazuul, Tyrant of the Cliffs.png": {
+    "path": "Proxy-hearts/Kazuul-Tyrant-of-the-Cliffs.png",
+    "name": "Kazuul, Tyrant of the Cliffs",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Kellan, the Fae-Blooded.png": {
+    "path": "Proxy-hearts/Kellan-the-Fae-Blooded.png",
+    "name": "Kellan, the Fae-Blooded",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/King Mickey's grasp.png": {
+    "path": "Proxy-hearts/King-Mickeys-grasp.png",
+    "name": "King Mickey's grasp",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Kykar, Wind's Fury.png": {
+    "path": "Proxy-hearts/Kykar-Winds-Fury.png",
+    "name": "Kykar, Wind's Fury",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Kykar, Zephyr Awakener.png": {
+    "path": "Proxy-hearts/Kykar-Zephyr-Awakener.png",
+    "name": "Kykar, Zephyr Awakener",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Leyline Axe.png": {
+    "path": "Proxy-hearts/Leyline-Axe.png",
+    "name": "Leyline Axe",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Leyline of Anticipation.png": {
+    "path": "Proxy-hearts/Leyline-of-Anticipation.png",
+    "name": "Leyline of Anticipation",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Loxodon Warhammer.png": {
+    "path": "Proxy-hearts/Loxodon-Warhammer.png",
+    "name": "Loxodon Warhammer",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Master'S Pupil token.png": {
+    "path": "Proxy-hearts/MasterS-Pupil-token.png",
+    "name": "Master'S Pupil token",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Maul of the Skyclaves.png": {
+    "path": "Proxy-hearts/Maul-of-the-Skyclaves.png",
+    "name": "Maul of the Skyclaves",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Maze of Ith.png": {
+    "path": "Proxy-hearts/Maze-of-Ith.png",
+    "name": "Maze of Ith",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Mikokoro, Center of the Sea.png": {
+    "path": "Proxy-hearts/Mikokoro-Center-of-the-Sea.png",
+    "name": "Mikokoro, Center of the Sea",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Minamo, School at Water's Edge.png": {
+    "path": "Proxy-hearts/Minamo-School-at-Waters-Edge.png",
+    "name": "Minamo, School at Water's Edge",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Mind Stone.png": {
+    "path": "Proxy-hearts/Mind-Stone.png",
+    "name": "Mind Stone",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Mithril Coat.png": {
+    "path": "Proxy-hearts/Mithril-Coat.png",
+    "name": "Mithril Coat",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Mnemonic Deluge.png": {
+    "path": "Proxy-hearts/Mnemonic-Deluge.png",
+    "name": "Mnemonic Deluge",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Mountain 2.png": {
+    "path": "Proxy-hearts/Mountain-2.png",
+    "name": "Mountain 2",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Mountain 3.png": {
+    "path": "Proxy-hearts/Mountain-3.png",
+    "name": "Mountain 3",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Mountain 4.png": {
+    "path": "Proxy-hearts/Mountain-4.png",
+    "name": "Mountain 4",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Mountain.png": {
+    "path": "Proxy-hearts/Mountain.png",
+    "name": "Mountain",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Mystic Monastery.png": {
+    "path": "Proxy-hearts/Mystic-Monastery.png",
+    "name": "Mystic Monastery",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Mystic Sanctuary.png": {
+    "path": "Proxy-hearts/Mystic-Sanctuary.png",
+    "name": "Mystic Sanctuary",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Mystical Tutor.vivi.png": {
+    "path": "Proxy-hearts/Mystical-Tutor.png",
+    "name": "Mystical Tutor",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Nahiri, Forged in Fury.png": {
+    "path": "Proxy-hearts/Nahiri-Forged-in-Fury.png",
+    "name": "Nahiri, Forged in Fury",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Narset Transcendent.png": {
+    "path": "Proxy-hearts/Narset-Transcendent.png",
+    "name": "Narset Transcendent",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Narset of the Ancient Way.png": {
+    "path": "Proxy-hearts/Narset-of-the-Ancient-Way.png",
+    "name": "Narset of the Ancient Way",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Narset, Enlightened Exile.png": {
+    "path": "Proxy-hearts/Narset-Enlightened-Exile.png",
+    "name": "Narset, Enlightened Exile",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Narset, Enlightened Master 2.png": {
+    "path": "Proxy-hearts/Narset-Enlightened-Master-2.png",
+    "name": "Narset, Enlightened Master 2",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Narset, Enlightened Master 3.png": {
+    "path": "Proxy-hearts/Narset-Enlightened-Master-3.png",
+    "name": "Narset, Enlightened Master 3",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Narset, Enlightened Master 4.png": {
+    "path": "Proxy-hearts/Narset-Enlightened-Master-4.png",
+    "name": "Narset, Enlightened Master 4",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Narset, Enlightened Master.png": {
+    "path": "Proxy-hearts/Narset-Enlightened-Master.png",
+    "name": "Narset, Enlightened Master",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Narset, Jeskai Waymaster.png": {
+    "path": "Proxy-hearts/Narset-Jeskai-Waymaster.png",
+    "name": "Narset, Jeskai Waymaster",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Negate 2.png": {
+    "path": "Proxy-hearts/Negate-2.png",
+    "name": "Negate 2",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Negate.png": {
+    "path": "Proxy-hearts/Negate.png",
+    "name": "Negate",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Nettlecyst.png": {
+    "path": "Proxy-hearts/Nettlecyst.png",
+    "name": "Nettlecyst",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Nexus of Fate.png": {
+    "path": "Proxy-hearts/Nexus-of-Fate.png",
+    "name": "Nexus of Fate",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Nobody token 2.png": {
+    "path": "Proxy-hearts/Nobody-token-2.png",
+    "name": "Nobody token 2",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Nobody token.png": {
+    "path": "Proxy-hearts/Nobody-token.png",
+    "name": "Nobody token",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Oboro, Palace in the Clouds.png": {
+    "path": "Proxy-hearts/Oboro-Palace-in-the-Clouds.png",
+    "name": "Oboro, Palace in the Clouds",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Omniscience.png": {
+    "path": "Proxy-hearts/Omniscience.png",
+    "name": "Omniscience",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/One with the Multiverse.png": {
+    "path": "Proxy-hearts/One-with-the-Multiverse.png",
+    "name": "One with the Multiverse",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Open the Armory.png": {
+    "path": "Proxy-hearts/Open-the-Armory.png",
+    "name": "Open the Armory",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Otawara, Soaring City.png": {
+    "path": "Proxy-hearts/Otawara-Soaring-City.png",
+    "name": "Otawara, Soaring City",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Path to Exile.png": {
+    "path": "Proxy-hearts/Path-to-Exile.png",
+    "name": "Path to Exile",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Plains 2.png": {
+    "path": "Proxy-hearts/Plains-2.png",
+    "name": "Plains 2",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Plains 3.png": {
+    "path": "Proxy-hearts/Plains-3.png",
+    "name": "Plains 3",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Plains 4.png": {
+    "path": "Proxy-hearts/Plains-4.png",
+    "name": "Plains 4",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Plains.png": {
+    "path": "Proxy-hearts/Plains.png",
+    "name": "Plains",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Plateau.png": {
+    "path": "Proxy-hearts/Plateau.png",
+    "name": "Plateau",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Prairie Stream.png": {
+    "path": "Proxy-hearts/Prairie-Stream.png",
+    "name": "Prairie Stream",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Preordain.png": {
+    "path": "Proxy-hearts/Preordain.png",
+    "name": "Preordain",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Puresteel Paladin.png": {
+    "path": "Proxy-hearts/Puresteel-Paladin.png",
+    "name": "Puresteel Paladin",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Ragavan, Nimble Pilferer.png": {
+    "path": "Proxy-hearts/Ragavan-Nimble-Pilferer.png",
+    "name": "Ragavan, Nimble Pilferer",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Raugrin Triome.png": {
+    "path": "Proxy-hearts/Raugrin-Triome.png",
+    "name": "Raugrin Triome",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Reconnaissance.png": {
+    "path": "Proxy-hearts/Reconnaissance.png",
+    "name": "Reconnaissance",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Relentless Assault.png": {
+    "path": "Proxy-hearts/Relentless-Assault.png",
+    "name": "Relentless Assault",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Reliquary Tower.png": {
+    "path": "Proxy-hearts/Reliquary-Tower.png",
+    "name": "Reliquary Tower",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Repeated Reverberation.png": {
+    "path": "Proxy-hearts/Repeated-Reverberation.png",
+    "name": "Repeated Reverberation",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Rhystic Study.png": {
+    "path": "Proxy-hearts/Rhystic-Study.png",
+    "name": "Rhystic Study",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Rivendell.png": {
+    "path": "Proxy-hearts/Rivendell.png",
+    "name": "Rivendell",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Robe of Stars.png": {
+    "path": "Proxy-hearts/Robe-of-Stars.png",
+    "name": "Robe of Stars",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Rogue's Passage.png": {
+    "path": "Proxy-hearts/Rogues-Passage.png",
+    "name": "Rogue's Passage",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Savage Beating.png": {
+    "path": "Proxy-hearts/Savage-Beating.png",
+    "name": "Savage Beating",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Seize the Day.png": {
+    "path": "Proxy-hearts/Seize-the-Day.png",
+    "name": "Seize the Day",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Sensei's Divining Top.png": {
+    "path": "Proxy-hearts/Senseis-Divining-Top.png",
+    "name": "Sensei's Divining Top",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Shiko and Narset, Unified.png": {
+    "path": "Proxy-hearts/Shiko-and-Narset-Unified.png",
+    "name": "Shiko and Narset, Unified",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Shiko, Paragon of the Way.png": {
+    "path": "Proxy-hearts/Shiko-Paragon-of-the-Way.png",
+    "name": "Shiko, Paragon of the Way",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Shinka, the Bloodsoaked Keep.png": {
+    "path": "Proxy-hearts/Shinka-the-Bloodsoaked-Keep.png",
+    "name": "Shinka, the Bloodsoaked Keep",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Shu Yun, the Silent Tempest.png": {
+    "path": "Proxy-hearts/Shu-Yun-the-Silent-Tempest.png",
+    "name": "Shu Yun, the Silent Tempest",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Sigarda's Aid.png": {
+    "path": "Proxy-hearts/Sigardas-Aid.png",
+    "name": "Sigarda's Aid",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Silent Arbiter.png": {
+    "path": "Proxy-hearts/Silent-Arbiter.png",
+    "name": "Silent Arbiter",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Single Combat.png": {
+    "path": "Proxy-hearts/Single-Combat.png",
+    "name": "Single Combat",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Skullclamp.png": {
+    "path": "Proxy-hearts/Skullclamp.png",
+    "name": "Skullclamp",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Slash the Ranks.png": {
+    "path": "Proxy-hearts/Slash-the-Ranks.png",
+    "name": "Slash the Ranks",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Slayers' Stronghold.png": {
+    "path": "Proxy-hearts/Slayers-Stronghold.png",
+    "name": "Slayers' Stronghold",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Smothering Tithe.png": {
+    "path": "Proxy-hearts/Smothering-Tithe.png",
+    "name": "Smothering Tithe",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Sol Ring.png": {
+    "path": "Proxy-hearts/Sol-Ring.png",
+    "name": "Sol Ring",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Solaflora, Intergalactic Icon.png": {
+    "path": "Proxy-hearts/Solaflora-Intergalactic-Icon.png",
+    "name": "Solaflora, Intergalactic Icon",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Sram, Senior Edificer.png": {
+    "path": "Proxy-hearts/Sram-Senior-Edificer.png",
+    "name": "Sram, Senior Edificer",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Steelshaper's Gift.png": {
+    "path": "Proxy-hearts/Steelshapers-Gift.png",
+    "name": "Steelshaper's Gift",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Stoneforge Mystic.png": {
+    "path": "Proxy-hearts/Stoneforge-Mystic.png",
+    "name": "Stoneforge Mystic",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Stonehewer Giant.png": {
+    "path": "Proxy-hearts/Stonehewer-Giant.png",
+    "name": "Stonehewer Giant",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Storm Herd.png": {
+    "path": "Proxy-hearts/Storm-Herd.png",
+    "name": "Storm Herd",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Storm of Saruman Ward.png": {
+    "path": "Proxy-hearts/Storm-of-Saruman-Ward.png",
+    "name": "Storm of Saruman Ward",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Storm the Vault.png": {
+    "path": "Proxy-hearts/Storm-the-Vault.png",
+    "name": "Storm the Vault",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Strionic Resonator.png": {
+    "path": "Proxy-hearts/Strionic-Resonator.png",
+    "name": "Strionic Resonator",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Supreme Verdict.png": {
+    "path": "Proxy-hearts/Supreme-Verdict.png",
+    "name": "Supreme Verdict",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Swiftfoot Boots.png": {
+    "path": "Proxy-hearts/Swiftfoot-Boots.png",
+    "name": "Swiftfoot Boots",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Sword of Body and Mind.png": {
+    "path": "Proxy-hearts/Sword-of-Body-and-Mind.png",
+    "name": "Sword of Body and Mind",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Sword of Feast and Famine.png": {
+    "path": "Proxy-hearts/Sword-of-Feast-and-Famine.png",
+    "name": "Sword of Feast and Famine",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Sword of Fire and Ice.png": {
+    "path": "Proxy-hearts/Sword-of-Fire-and-Ice.png",
+    "name": "Sword of Fire and Ice",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Sword of Forge and Frontier.png": {
+    "path": "Proxy-hearts/Sword-of-Forge-and-Frontier.png",
+    "name": "Sword of Forge and Frontier",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Sword of Hearth and Home.png": {
+    "path": "Proxy-hearts/Sword-of-Hearth-and-Home.png",
+    "name": "Sword of Hearth and Home",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Sword of Light and Shadow.png": {
+    "path": "Proxy-hearts/Sword-of-Light-and-Shadow.png",
+    "name": "Sword of Light and Shadow",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Sword of Once and Future.png": {
+    "path": "Proxy-hearts/Sword-of-Once-and-Future.png",
+    "name": "Sword of Once and Future",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Sword of Sinew and Steel.png": {
+    "path": "Proxy-hearts/Sword-of-Sinew-and-Steel.png",
+    "name": "Sword of Sinew and Steel",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Sword of Wealth and Power.png": {
+    "path": "Proxy-hearts/Sword-of-Wealth-and-Power.png",
+    "name": "Sword of Wealth and Power",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Sword of the Animist 2.png": {
+    "path": "Proxy-hearts/Sword-of-the-Animist-2.png",
+    "name": "Sword of the Animist 2",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Sword of the Animist.png": {
+    "path": "Proxy-hearts/Sword-of-the-Animist.png",
+    "name": "Sword of the Animist",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Swords to Plowshares.png": {
+    "path": "Proxy-hearts/Swords-to-Plowshares.png",
+    "name": "Swords to Plowshares",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Teferi's Protection 2.png": {
+    "path": "Proxy-hearts/Teferis-Protection-2.png",
+    "name": "Teferi's Protection 2",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Teferi's Protection.png": {
+    "path": "Proxy-hearts/Teferis-Protection.png",
+    "name": "Teferi's Protection",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Temple of Enlightenment.png": {
+    "path": "Proxy-hearts/Temple-of-Enlightenment.png",
+    "name": "Temple of Enlightenment",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Temple of Epiphany.png": {
+    "path": "Proxy-hearts/Temple-of-Epiphany.png",
+    "name": "Temple of Epiphany",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Temple of Triumph.png": {
+    "path": "Proxy-hearts/Temple-of-Triumph.png",
+    "name": "Temple of Triumph",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Temple of the False God.png": {
+    "path": "Proxy-hearts/Temple-of-the-False-God.png",
+    "name": "Temple of the False God",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Terramorphic Expanse.png": {
+    "path": "Proxy-hearts/Terramorphic-Expanse.png",
+    "name": "Terramorphic Expanse",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/The Reality Chip.png": {
+    "path": "Proxy-hearts/The-Reality-Chip.png",
+    "name": "The Reality Chip",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Thought Vessel.png": {
+    "path": "Proxy-hearts/Thought-Vessel.png",
+    "name": "Thought Vessel",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Thran Dynamo.png": {
+    "path": "Proxy-hearts/Thran-Dynamo.png",
+    "name": "Thran Dynamo",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Thran Power Suit.png": {
+    "path": "Proxy-hearts/Thran-Power-Suit.png",
+    "name": "Thran Power Suit",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Time Stretch.png": {
+    "path": "Proxy-hearts/Time-Stretch.png",
+    "name": "Time Stretch",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Time Wipe.png": {
+    "path": "Proxy-hearts/Time-Wipe.png",
+    "name": "Time Wipe",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Treasure token.png": {
+    "path": "Proxy-hearts/Treasure-token.png",
+    "name": "Treasure token",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Tundra.png": {
+    "path": "Proxy-hearts/Tundra.png",
+    "name": "Tundra",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Ugin, the Spirit Dragon.png": {
+    "path": "Proxy-hearts/Ugin-the-Spirit-Dragon.png",
+    "name": "Ugin, the Spirit Dragon",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Unstoppable Plan 2.png": {
+    "path": "Proxy-hearts/Unstoppable-Plan-2.png",
+    "name": "Unstoppable Plan 2",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Unstoppable Plan.png": {
+    "path": "Proxy-hearts/Unstoppable-Plan.png",
+    "name": "Unstoppable Plan",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Vandalblast.png": {
+    "path": "Proxy-hearts/Vandalblast.png",
+    "name": "Vandalblast",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Vivi Ornitier.png": {
+    "path": "Proxy-hearts/Vivi-Ornitier.png",
+    "name": "Vivi Ornitier",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Volcanic Island.png": {
+    "path": "Proxy-hearts/Volcanic-Island.png",
+    "name": "Volcanic Island",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Waves of Aggression.png": {
+    "path": "Proxy-hearts/Waves-of-Aggression.png",
+    "name": "Waves of Aggression",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Whirlwind of Thought.png": {
+    "path": "Proxy-hearts/Whirlwind-of-Thought.png",
+    "name": "Whirlwind of Thought",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Whispersilk Cloak.png": {
+    "path": "Proxy-hearts/Whispersilk-Cloak.png",
+    "name": "Whispersilk Cloak",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Wind-Scarred Crag.png": {
+    "path": "Proxy-hearts/Wind-Scarred-Crag.png",
+    "name": "Wind-Scarred Crag",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/Wош token.png": {
+    "path": "Proxy-hearts/W-token.png",
+    "name": "Wош token",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/buster sword.png": {
+    "path": "Proxy-hearts/buster-sword.png",
+    "name": "buster sword",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/island 2 2.png": {
+    "path": "Proxy-hearts/island-2-2.png",
+    "name": "island 2 2",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/island 3 2.png": {
+    "path": "Proxy-hearts/island-3-2.png",
+    "name": "island 3 2",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/island 4 2.png": {
+    "path": "Proxy-hearts/island-4-2.png",
+    "name": "island 4 2",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/island 5.png": {
+    "path": "Proxy-hearts/island-5.png",
+    "name": "island 5",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/mountain 2 2.png": {
+    "path": "Proxy-hearts/mountain-2-2.png",
+    "name": "mountain 2 2",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/mountain 3 2.png": {
+    "path": "Proxy-hearts/mountain-3-2.png",
+    "name": "mountain 3 2",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/mountain 4 2.png": {
+    "path": "Proxy-hearts/mountain-4-2.png",
+    "name": "mountain 4 2",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/mountain 5.png": {
+    "path": "Proxy-hearts/mountain-5.png",
+    "name": "mountain 5",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/plains 2 2.png": {
+    "path": "Proxy-hearts/plains-2-2.png",
+    "name": "plains 2 2",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/plains 3 2.png": {
+    "path": "Proxy-hearts/plains-3-2.png",
+    "name": "plains 3 2",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/plains 4 2.png": {
+    "path": "Proxy-hearts/plains-4-2.png",
+    "name": "plains 4 2",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/plains 5.png": {
+    "path": "Proxy-hearts/plains-5.png",
+    "name": "plains 5",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/token 2.png": {
+    "path": "Proxy-hearts/token-2.png",
+    "name": "token 2",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/token 3.png": {
+    "path": "Proxy-hearts/token-3.png",
+    "name": "token 3",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/token 4.png": {
+    "path": "Proxy-hearts/token-4.png",
+    "name": "token 4",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/token 5.png": {
+    "path": "Proxy-hearts/token-5.png",
+    "name": "token 5",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/token 6.png": {
+    "path": "Proxy-hearts/token-6.png",
+    "name": "token 6",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/token 7.png": {
+    "path": "Proxy-hearts/token-7.png",
+    "name": "token 7",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/token 8.png": {
+    "path": "Proxy-hearts/token-8.png",
+    "name": "token 8",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/token 9.png": {
+    "path": "Proxy-hearts/token-9.png",
+    "name": "token 9",
+    "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Proxy Hearts/token.png": {
+    "path": "Proxy-hearts/token.png",
+    "name": "token",
+    "deck": "Proxy hearts"
+  },
   "wordly tutor bello.png": {
     "path": "Bello-Brambles/wordly-tutor.png",
     "name": "wordly tutor",

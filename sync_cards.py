@@ -43,6 +43,9 @@ EXCLUDE = REPO / "exclude.txt"
 LINKS = REPO / "card-links.txt"
 CARD_SIZE = (900, 1260)
 SKIP_FOLDERS = {"for sheets", "tests"}   # library folders that aren't decks
+# Deck folders listed as "Card Name | URL" (exact file name, one line) for automated
+# image replacement in TCG Arena. Other decks keep their usual layout.
+PIPE_DECKS = {"proxy hearts"}
 SETTINGS = HOME / "Library" / "Application Support" / "Cardwright" / "settings.json"
 
 
@@ -353,11 +356,19 @@ def links_rtf(groups: list[tuple[str, list[dict]]], fresh: list[dict], when: str
         r.append(r"\pard\sb240\sa200\f1\fs32\cf0 " + rtf_text(deck) + r"\par")
         for e in cards:
             url = card_url(e)
+            if piped(e):
+                r.append(r"\pard\sa120\f1\fs26\cf0 " + rtf_text(e["name"]) + r"\f0  | {\field{\*\fldinst{HYPERLINK \"" + url
+                         + r"\"}}{\fldrslt \cf2\ul " + rtf_text(url) + r"\ulnone\cf0}}\par")
+                continue
             r.append(r"\pard\sa40\f1\fs26\cf0\ul " + rtf_text(e["name"]) + r"\ulnone\par")
             r.append(r"\pard\sa280\f0\fs22{\field{\*\fldinst{HYPERLINK \"" + url + r"\"}}{\fldrslt \cf2\ul "
                      + rtf_text(url) + r"\ulnone\cf0}}\par")
     r.append("}")
     return "\n".join(r) + "\n"
+
+
+def piped(e: dict) -> bool:
+    return (e.get("deck") or "").lower() in PIPE_DECKS
 
 
 def base_name(name: str) -> str:
@@ -381,7 +392,7 @@ def write_links(entries: list[dict], fresh_paths: set[str] = frozenset(), when: 
     for deck, cards in ([(f"Just updated ({when or 'last sync'})", fresh)] if fresh else []) + groups:
         lines += [f"# {deck}", ""]
         for e in cards:
-            lines += [f"{e['name']}: {card_url(e)}", ""]
+            lines += [f"{e['name']} | {card_url(e)}" if piped(e) else f"{e['name']}: {card_url(e)}", ""]
         lines.append("")
     text = "\n".join(lines).rstrip() + "\n"
     LINKS.write_text(text, encoding="utf-8")
