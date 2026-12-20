@@ -54,11 +54,6 @@
     "name": "Pilot in Cockpit",
     "deck": "Borg"
   },
-  "Roaming Throne.rakham.png": {
-    "path": "Bello-Brambles/Roaming-Throne.png",
-    "name": "Roaming Throne",
-    "deck": "Bello Brambles"
-  },
   "Swamp.giger.png": {
     "path": "Borg/Swamp.png",
     "name": "Swamp",
@@ -72,21 +67,6 @@
   "Cultivate.arkham.png": {
     "path": "Bello-Brambles/Cultivate-2.png",
     "name": "Cultivate (2)",
-    "deck": "Bello Brambles"
-  },
-  "Kodama of the East Tree.rakham.png": {
-    "path": "Bello-Brambles/Kodama-of-the-East-Tree.png",
-    "name": "Kodama of the East Tree",
-    "deck": "Bello Brambles"
-  },
-  "Wildsear, Scouring Maw.png": {
-    "path": "Bello-Brambles/Wildsear-Scouring-Maw.png",
-    "name": "Wildsear, Scouring Maw",
-    "deck": "Bello Brambles"
-  },
-  "Bello, Bard of the Brambles.storybook.png": {
-    "path": "Bello-Brambles/Bello-Bard-of-the-Brambles.png",
-    "name": "Bello, Bard of the Brambles",
     "deck": "Bello Brambles"
   },
   "krishna cow blank.png": {
@@ -178,6 +158,36 @@
     "path": "Borg/Underground-Sea.png",
     "name": "Underground Sea",
     "deck": "Borg"
+  },
+  "Jester Uta 3D white bg.png": {
+    "path": "cards/Jester-Uta-3D-white-bg.png",
+    "name": "Jester Uta 3D white bg",
+    "deck": ""
+  },
+  "Kodama of the East Tree.rakham.png": {
+    "path": "Bello-Brambles/Kodama-of-the-East-Tree.png",
+    "name": "Kodama of the East Tree",
+    "deck": "Bello Brambles"
+  },
+  "Wildsear, Scouring Maw.png": {
+    "path": "Bello-Brambles/Wildsear-Scouring-Maw.png",
+    "name": "Wildsear, Scouring Maw",
+    "deck": "Bello Brambles"
+  },
+  "Roaming Throne.rakham.png": {
+    "path": "Bello-Brambles/Roaming-Throne.png",
+    "name": "Roaming Throne",
+    "deck": "Bello Brambles"
+  },
+  "Hesh Freddies Art Cards.png": {
+    "path": "My-Own-Art/Hesh-Freddies-Art-Cards.png",
+    "name": "Hesh Freddies Art Cards",
+    "deck": "My Own Art"
+  },
+  "Bello, Bard of the Brambles.storybook.png": {
+    "path": "Bello-Brambles/Bello-Bard-of-the-Brambles.png",
+    "name": "Bello, Bard of the Brambles",
+    "deck": "Bello Brambles"
   },
   "Zoraline, Cosmos Caller.png": {
     "path": "Zoraline/Zoraline-Cosmos-Caller.png",

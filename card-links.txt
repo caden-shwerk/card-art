@@ -1,37 +1,37 @@
 # Atarka
 
-Atarka, World Render: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Atarka/Atarka-World-Render.png
+Atarka, World Render.ripley: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Atarka/Atarka-World-Render.png
 
 
 # Bello Brambles
 
 Advice from a Caterpillar: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Advice-from-a-Caterpillar.png
 
-Bello, Bard of the Brambles: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Bello-Bard-of-the-Brambles.png
+Bello, Bard of the Brambles.storybook: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Bello-Bard-of-the-Brambles.png
 
 Cultivate.arkham: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Cultivate-2.png
 
 Cultivate.Rakham: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Cultivate.png
 
-Fanatic of Rhonas: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Fanatic-of-Rhonas.png
+Fanatic of Rhonas.baur: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Fanatic-of-Rhonas.png
 
-Gaea's Cradle: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Gaeas-Cradle.png
+Gaea's Cradle.Rakham: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Gaeas-Cradle.png
 
-Kodama of the East Tree: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Kodama-of-the-East-Tree.png
+Kodama of the East Tree.rakham: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Kodama-of-the-East-Tree.png
 
 Roaming Throne.bello: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Roaming-Throne-2.png
 
 Roaming Throne.rakham: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Roaming-Throne.png
 
-Sol Ring: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Sol-Ring.png
+Sol Ring.rakham: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Sol-Ring.png
 
-Three Visits: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Three-Visits.png
+Three Visits.bello: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Three-Visits.png
 
 Wildsear, Scouring Maw: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Wildsear-Scouring-Maw.png
 
-Wooded Foothills: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Wooded-Foothills.png
+Wooded Foothills.rakham: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/Wooded-Foothills.png
 
-wordly tutor: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/wordly-tutor.png
+wordly tutor bello: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Bello-Brambles/wordly-tutor.png
 
 
 # Borg
@@ -46,13 +46,13 @@ Anointed Procession.borg: https://raw.githubusercontent.com/caden-shwerk/card-ar
 
 Anointed Procession.giger: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Anointed-Procession.png
 
-Dark Ritual: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Dark-Ritual.png
+Dark Ritual.gric: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Dark-Ritual.png
 
-Demonic Tutor: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Demonic-Tutor.png
+Demonic Tutor.gric: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Demonic-Tutor.png
 
-Island: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Island.png
+Island.giger: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Island.png
 
-Locutus of: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Locutus-of.png
+Locutus of Borg: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Locutus-of.png
 
 Mondrak, Glory Dominus: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Mondrak-Glory-Dominus.png
 
@@ -60,7 +60,7 @@ necro swamp: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/n
 
 Pilot in Cockpit: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Pilot-in-Cockpit.png
 
-Plains: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Plains.png
+Plains.Giger: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Plains.png
 
 Retrofitter Foundry: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Retrofitter-Foundry.png
 
@@ -68,17 +68,17 @@ Sai, Master Thopterist: https://raw.githubusercontent.com/caden-shwerk/card-art/
 
 Scrubland: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Scrubland.png
 
-Swamp: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Swamp.png
+Swamp.giger: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Swamp.png
 
-Teferi's Protection: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Teferis-Protection.png
+Teferi's Protection.giger: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Teferis-Protection.png
 
 The Borg Queen: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/The-Borg-Queen.png
 
 Tundra: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Tundra.png
 
-Underground Sea: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Underground-Sea.png
+Underground Sea.killianEng: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Underground-Sea.png
 
-Watery Grave: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Watery-Grave.png
+Watery Grave.Gric: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Borg/Watery-Grave.png
 
 
 # Commission Singles
@@ -90,9 +90,16 @@ Captain N'ghathrod.nero: https://raw.githubusercontent.com/caden-shwerk/card-art
 
 # My Own Art
 
+Hesh Freddies Art Cards: https://raw.githubusercontent.com/caden-shwerk/card-art/main/My-Own-Art/Hesh-Freddies-Art-Cards.png
+
 krishna cow blank: https://raw.githubusercontent.com/caden-shwerk/card-art/main/My-Own-Art/krishna-cow-blank.png
 
 
 # Zoraline
 
 Zoraline, Cosmos Caller: https://raw.githubusercontent.com/caden-shwerk/card-art/main/Zoraline/Zoraline-Cosmos-Caller.png
+
+
+# Other cards
+
+Jester Uta 3D white bg: https://raw.githubusercontent.com/caden-shwerk/card-art/main/cards/Jester-Uta-3D-white-bg.png
