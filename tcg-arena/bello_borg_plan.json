@@ -1,0 +1,286 @@
+[
+ {
+  "deck": "Bello, Bard of the Brambles",
+  "card": "Worldly Tutor",
+  "file": "Advice from a Caterpillar",
+  "cardId": "p-8d3569de-ff5e-44a2-94a2-86e994d2a0f1",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/071fe498db0bd8718b40700897764b104de116f0/Bello-Brambles/Advice-from-a-Caterpillar.png",
+  "current": [
+   "B",
+   "m"
+  ]
+ },
+ {
+  "deck": "Bello, Bard of the Brambles",
+  "card": "Cultivate",
+  "file": "Cultivate.bello",
+  "cardId": "p-2b7f7699-caf5-4fc8-a4e5-13a3d992639d",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/97d03909531b9ad4665906685bfb34926c3e698b/Bello-Brambles/Cultivate-2.png",
+  "current": null
+ },
+ {
+  "deck": "Bello, Bard of the Brambles",
+  "card": "Fanatic of Rhonas",
+  "file": "Fanatic of Rhonas",
+  "cardId": "7973820b-fdaf-46ec-9e3e-d4c0e77b5067",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/97d03909531b9ad4665906685bfb34926c3e698b/Bello-Brambles/Fanatic-of-Rhonas.png",
+  "current": null
+ },
+ {
+  "deck": "Bello, Bard of the Brambles",
+  "card": "Gaea's Cradle",
+  "file": "Gaea's Cradle",
+  "cardId": "7c427c3d-ecd8-45ef-bebd-8f10f4a311db",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/97d03909531b9ad4665906685bfb34926c3e698b/Bello-Brambles/Gaeas-Cradle.png",
+  "current": [
+   "B",
+   "m"
+  ]
+ },
+ {
+  "deck": "Bello, Bard of the Brambles",
+  "card": "Kodama of the East Tree",
+  "file": "Kodama of the East Tree",
+  "cardId": "cb1afab6-b9c8-4b9c-840b-24106523a783",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/b6badb40f97e461e900f9b07fe4028719d0bab27/Bello-Brambles/Kodama-of-the-East-Tree.png",
+  "current": [
+   "B",
+   "m"
+  ]
+ },
+ {
+  "deck": "Bello, Bard of the Brambles",
+  "card": "Roaming Throne",
+  "file": "Roaming Throne.Bello",
+  "cardId": "3640c29b-1534-4952-b297-619ade948431",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/b6badb40f97e461e900f9b07fe4028719d0bab27/Bello-Brambles/Roaming-Throne.png",
+  "current": [
+   "B",
+   "m"
+  ]
+ },
+ {
+  "deck": "Bello, Bard of the Brambles",
+  "card": "Sol Ring",
+  "file": "Sol Ring spider and the fly ",
+  "cardId": "p-04002706-2236-4b79-bdea-4f263e43cb9c",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/97d03909531b9ad4665906685bfb34926c3e698b/Bello-Brambles/Sol-Ring.png",
+  "current": [
+   "B",
+   "m"
+  ]
+ },
+ {
+  "deck": "Bello, Bard of the Brambles",
+  "card": "Wildsear, Scouring Maw",
+  "file": "Wildsear, Scouring Maw",
+  "cardId": "p-817ab66e-8e64-47db-832a-2cf9a28dbd17",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/b6badb40f97e461e900f9b07fe4028719d0bab27/Bello-Brambles/Wildsear-Scouring-Maw.png",
+  "current": [
+   "B",
+   "m"
+  ]
+ },
+ {
+  "deck": "Bello, Bard of the Brambles",
+  "card": "Wooded Foothills",
+  "file": "Wooded Foothills",
+  "cardId": "p-2e9c0d02-aeab-4972-b348-20c17361aa25",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/97d03909531b9ad4665906685bfb34926c3e698b/Bello-Brambles/Wooded-Foothills.png",
+  "current": [
+   "B",
+   "m"
+  ]
+ },
+ {
+  "deck": "Bello, Bard of the Brambles",
+  "card": "Bello, Bard of the Brambles",
+  "file": "likkle Bello, Bard of the Brambles",
+  "cardId": "fb773114-6161-46a3-ab30-1853958fbcb0",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/b6badb40f97e461e900f9b07fe4028719d0bab27/Bello-Brambles/Bello-Bard-of-the-Brambles.png",
+  "current": null
+ },
+ {
+  "deck": "We Are the Borg",
+  "card": "Akroma's Will",
+  "file": "Akroma's Will copy copy",
+  "cardId": "p-674e08ef-5291-4465-99c0-7313698f7a93",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/e0f1de571b730ecfc3cefd0ada1949df16d5bf07/Borg/Akromas-Will.png",
+  "current": null
+ },
+ {
+  "deck": "We Are the Borg",
+  "card": "Anointed Procession",
+  "file": "Anointed Procession",
+  "cardId": "7246d45b-2185-4cdd-981b-5419b7d52bce",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/97d03909531b9ad4665906685bfb34926c3e698b/Borg/Anointed-Procession.png",
+  "current": [
+   "G",
+   "m"
+  ]
+ },
+ {
+  "deck": "We Are the Borg",
+  "card": "Dark Ritual",
+  "file": "Dark Ritual.Gric",
+  "cardId": "53f7c868-b03e-4fc2-8dcf-a75bbfa3272b",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/e0f1de571b730ecfc3cefd0ada1949df16d5bf07/Borg/Dark-Ritual.png",
+  "current": [
+   "G",
+   "m"
+  ]
+ },
+ {
+  "deck": "We Are the Borg",
+  "card": "Godless Shrine",
+  "file": "Godless Shrine.borg",
+  "cardId": "73864fcc-1bde-4bc0-831e-2b93e546e417",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/b6f57c7f2dc8611ce1b9c3594e2390958f4a72e4/Borg/Godless-Shrine.png",
+  "current": null
+ },
+ {
+  "deck": "We Are the Borg",
+  "card": "Island",
+  "file": "Island",
+  "cardId": "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/8787bbf7b64016ff79a7c2f91f109895835edddb/Borg/Island.png",
+  "current": [
+   "G",
+   "m"
+  ]
+ },
+ {
+  "deck": "We Are the Borg",
+  "card": "Locutus of Borg",
+  "file": "Locutus of Borg",
+  "cardId": "d0cff43a-2a22-4e05-9f71-983cb297989f",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/f74455195e4d9eb2cd9e7b863c3a0c977fad04e6/Borg/Locutus-of.png",
+  "current": null
+ },
+ {
+  "deck": "We Are the Borg",
+  "card": "Mondrak, Glory Dominus",
+  "file": "Mondrak, Glory Dominus",
+  "cardId": "fe83087d-c6c1-40be-9295-baaa1c6b2db1",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/97d03909531b9ad4665906685bfb34926c3e698b/Borg/Mondrak-Glory-Dominus.png",
+  "current": [
+   "G",
+   "m"
+  ]
+ },
+ {
+  "deck": "We Are the Borg",
+  "card": "Organic Extinction",
+  "file": "Organic Extinction",
+  "cardId": "d9e24d7c-0907-45c1-b5d3-9fb16a929868",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/b6f57c7f2dc8611ce1b9c3594e2390958f4a72e4/Borg/Organic-Extinction.png",
+  "current": null
+ },
+ {
+  "deck": "We Are the Borg",
+  "card": "Roaming Throne",
+  "file": "Pilot in Cockpit",
+  "cardId": "p-31cdb88d-1470-4f75-965d-64eab555b7dd",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/071fe498db0bd8718b40700897764b104de116f0/Borg/Pilot-in-Cockpit.png",
+  "current": [
+   "G",
+   "m"
+  ]
+ },
+ {
+  "deck": "We Are the Borg",
+  "card": "Plains",
+  "file": "Plains.giger",
+  "cardId": "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/e0f1de571b730ecfc3cefd0ada1949df16d5bf07/Borg/Plains.png",
+  "current": [
+   "G",
+   "m"
+  ]
+ },
+ {
+  "deck": "We Are the Borg",
+  "card": "Retrofitter Foundry",
+  "file": "Retrofitter Foundry.borg",
+  "cardId": "aaadfe41-b2be-4183-b45e-a70e53a59d2e",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/071fe498db0bd8718b40700897764b104de116f0/Borg/Retrofitter-Foundry.png",
+  "current": [
+   "G",
+   "m"
+  ]
+ },
+ {
+  "deck": "We Are the Borg",
+  "card": "Sai, Master Thopterist",
+  "file": "Sai, Master Thopterist.borg",
+  "cardId": "52241b9c-7a69-4176-9234-8bdab09d8e64",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/97d03909531b9ad4665906685bfb34926c3e698b/Borg/Sai-Master-Thopterist.png",
+  "current": [
+   "G",
+   "m"
+  ]
+ },
+ {
+  "deck": "We Are the Borg",
+  "card": "Scrubland",
+  "file": "Scrubland - Gric",
+  "cardId": "c8d95ca8-7d12-4072-aeaf-e20f248c7e39",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/8b358edbd5dd8d5d5937e9267376493fa925507c/Borg/Scrubland.png",
+  "current": [
+   "G",
+   "m"
+  ]
+ },
+ {
+  "deck": "We Are the Borg",
+  "card": "Teferi's Protection",
+  "file": "Teferi's Protection copy",
+  "cardId": "p-2271862c-b1df-45f8-bb19-ae4b8ab0739e",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/e0f1de571b730ecfc3cefd0ada1949df16d5bf07/Borg/Teferis-Protection.png",
+  "current": null
+ },
+ {
+  "deck": "We Are the Borg",
+  "card": "The Borg Queen",
+  "file": "The Borg Queen",
+  "cardId": "b03d6bc2-d9f1-4d03-b1b3-77993bec6547",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/08b9e23a5a299b2ba3788f1b026f52caec2cf5fa/Borg/The-Borg-Queen.png",
+  "current": [
+   "G",
+   "m"
+  ]
+ },
+ {
+  "deck": "We Are the Borg",
+  "card": "Tundra",
+  "file": "Tundra - Gric copy",
+  "cardId": "02418479-9455-417f-a6a1-004356faff37",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/e0f1de571b730ecfc3cefd0ada1949df16d5bf07/Borg/Tundra.png",
+  "current": [
+   "G",
+   "m"
+  ]
+ },
+ {
+  "deck": "We Are the Borg",
+  "card": "Underground Sea",
+  "file": "Underground Sea",
+  "cardId": "4b22be3a-8ce1-47d1-b82e-6c3ccfb0548b",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/2e03420e77dabaac274d5e4c7515c1df09c39ed6/Borg/Underground-Sea.png",
+  "current": [
+   "G",
+   "m"
+  ]
+ },
+ {
+  "deck": "We Are the Borg",
+  "card": "Watery Grave",
+  "file": "Watery Grave.gric",
+  "cardId": "fc9ec820-4245-4a96-b009-5308a818ca58",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/2e03420e77dabaac274d5e4c7515c1df09c39ed6/Borg/Watery-Grave.png",
+  "current": [
+   "G",
+   "m"
+  ]
+ }
+]

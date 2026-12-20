@@ -1,0 +1,839 @@
+[
+ {
+  "sec": "C",
+  "printing": false,
+  "uuid": "48848570-00c4-4a89-a84c-e3df47a8b0d2",
+  "tcga_id": "48848570-00c4-4a89-a84c-e3df47a8b0d2",
+  "count": 1,
+  "maybe": false,
+  "name": "Assimilation Assessor"
+ },
+ {
+  "sec": "C",
+  "printing": false,
+  "uuid": "caafecc0-adfa-478c-8a9d-234d4069300b",
+  "tcga_id": "caafecc0-adfa-478c-8a9d-234d4069300b",
+  "count": 1,
+  "maybe": false,
+  "name": "Co-Option Adjutant"
+ },
+ {
+  "sec": "C",
+  "printing": false,
+  "uuid": "85b67121-340f-4cff-a26d-2160aa923ec3",
+  "tcga_id": "85b67121-340f-4cff-a26d-2160aa923ec3",
+  "count": 1,
+  "maybe": false,
+  "name": "Command Subadjunct"
+ },
+ {
+  "sec": "C",
+  "printing": false,
+  "uuid": "24964ce8-1eec-49b3-9db1-b895bc686ec5",
+  "tcga_id": "24964ce8-1eec-49b3-9db1-b895bc686ec5",
+  "count": 1,
+  "maybe": false,
+  "name": "Extraction Integrant"
+ },
+ {
+  "sec": "C",
+  "printing": false,
+  "uuid": "9964f2fe-b7f4-40f5-8e71-948756d27f0a",
+  "tcga_id": "9964f2fe-b7f4-40f5-8e71-948756d27f0a",
+  "count": 1,
+  "maybe": false,
+  "name": "Hugh, First of Many"
+ },
+ {
+  "sec": "C",
+  "printing": false,
+  "uuid": "4dc4c8a3-17d6-4c2d-bcbf-9cebf261eda6",
+  "tcga_id": "4dc4c8a3-17d6-4c2d-bcbf-9cebf261eda6",
+  "count": 1,
+  "maybe": false,
+  "name": "Jurati, Cordial Queen"
+ },
+ {
+  "sec": "C",
+  "printing": false,
+  "uuid": "d0cff43a-2a22-4e05-9f71-983cb297989f",
+  "tcga_id": "d0cff43a-2a22-4e05-9f71-983cb297989f",
+  "count": 1,
+  "maybe": false,
+  "name": "Locutus of Borg"
+ },
+ {
+  "sec": "C",
+  "printing": false,
+  "uuid": "46ba09a7-42e4-42cd-911c-71d0ade01180",
+  "tcga_id": "46ba09a7-42e4-42cd-911c-71d0ade01180",
+  "count": 1,
+  "maybe": false,
+  "name": "Locutus, the One Who Speaks"
+ },
+ {
+  "sec": "C",
+  "printing": false,
+  "uuid": "eecdf18b-7a85-4b29-9a8a-26ee40da9e7a",
+  "tcga_id": "eecdf18b-7a85-4b29-9a8a-26ee40da9e7a",
+  "count": 1,
+  "maybe": false,
+  "name": "One, Borg Evolved"
+ },
+ {
+  "sec": "C",
+  "printing": false,
+  "uuid": "726cd303-f034-4dbe-8139-550feb59f8f3",
+  "tcga_id": "726cd303-f034-4dbe-8139-550feb59f8f3",
+  "count": 1,
+  "maybe": false,
+  "name": "Stratagem Emulator"
+ },
+ {
+  "sec": "C",
+  "printing": false,
+  "uuid": "24296042-2963-405b-88d7-28808280ac00",
+  "tcga_id": "24296042-2963-405b-88d7-28808280ac00",
+  "count": 1,
+  "maybe": false,
+  "name": "Supplementation Node"
+ },
+ {
+  "sec": "C",
+  "printing": false,
+  "uuid": "7e58ea13-4041-4ef4-bc09-1e4bf79a842a",
+  "tcga_id": "7e58ea13-4041-4ef4-bc09-1e4bf79a842a",
+  "count": 1,
+  "maybe": false,
+  "name": "V\u00f5x, Child of the Collective"
+ },
+ {
+  "sec": "C",
+  "printing": true,
+  "uuid": "98294441-b5a1-4b59-9325-80d0ff913ebd",
+  "tcga_id": "p-98294441-b5a1-4b59-9325-80d0ff913ebd",
+  "count": 1,
+  "maybe": false,
+  "name": "Urza, Lord High Artificer"
+ },
+ {
+  "sec": "C",
+  "printing": false,
+  "uuid": "5def9f38-0a0b-4e8d-9f9d-29dcb46520b4",
+  "tcga_id": "5def9f38-0a0b-4e8d-9f9d-29dcb46520b4",
+  "count": 1,
+  "maybe": false,
+  "name": "Esper Sentinel"
+ },
+ {
+  "sec": "C",
+  "printing": true,
+  "uuid": "31cdb88d-1470-4f75-965d-64eab555b7dd",
+  "tcga_id": "p-31cdb88d-1470-4f75-965d-64eab555b7dd",
+  "count": 1,
+  "maybe": false,
+  "name": "Roaming Throne"
+ },
+ {
+  "sec": "C",
+  "printing": false,
+  "uuid": "52241b9c-7a69-4176-9234-8bdab09d8e64",
+  "tcga_id": "52241b9c-7a69-4176-9234-8bdab09d8e64",
+  "count": 1,
+  "maybe": false,
+  "name": "Sai, Master Thopterist"
+ },
+ {
+  "sec": "C",
+  "printing": false,
+  "uuid": "fe83087d-c6c1-40be-9295-baaa1c6b2db1",
+  "tcga_id": "fe83087d-c6c1-40be-9295-baaa1c6b2db1",
+  "count": 1,
+  "maybe": false,
+  "name": "Mondrak, Glory Dominus"
+ },
+ {
+  "sec": "C",
+  "printing": false,
+  "uuid": "b03d6bc2-d9f1-4d03-b1b3-77993bec6547",
+  "tcga_id": "b03d6bc2-d9f1-4d03-b1b3-77993bec6547",
+  "count": 1,
+  "maybe": false,
+  "name": "The Borg Queen"
+ },
+ {
+  "sec": "E",
+  "printing": true,
+  "uuid": "c7e90849-ca7a-4f66-871e-1cb4b59aefcf",
+  "tcga_id": "p-c7e90849-ca7a-4f66-871e-1cb4b59aefcf",
+  "count": 1,
+  "maybe": false,
+  "name": "Control Magic"
+ },
+ {
+  "sec": "S",
+  "printing": false,
+  "uuid": "bb203cf5-1545-43c7-8278-3720616c22f4",
+  "tcga_id": "bb203cf5-1545-43c7-8278-3720616c22f4",
+  "count": 1,
+  "maybe": false,
+  "name": "Battle of Wolf 359"
+ },
+ {
+  "sec": "S",
+  "printing": false,
+  "uuid": "11e637b4-6ce0-4514-98d6-02a2d073f73b",
+  "tcga_id": "11e637b4-6ce0-4514-98d6-02a2d073f73b",
+  "count": 1,
+  "maybe": false,
+  "name": "Blue Sun's Twilight"
+ },
+ {
+  "sec": "S",
+  "printing": false,
+  "uuid": "fb60739e-1dc3-481d-a056-ad72e665c680",
+  "tcga_id": "fb60739e-1dc3-481d-a056-ad72e665c680",
+  "count": 1,
+  "maybe": false,
+  "name": "Rite of Replication"
+ },
+ {
+  "sec": "S",
+  "printing": false,
+  "uuid": "afaef788-34d1-460b-b884-9d7ae6ddeb18",
+  "tcga_id": "afaef788-34d1-460b-b884-9d7ae6ddeb18",
+  "count": 1,
+  "maybe": false,
+  "name": "Toxic Deluge"
+ },
+ {
+  "sec": "S",
+  "printing": false,
+  "uuid": "d9e24d7c-0907-45c1-b5d3-9fb16a929868",
+  "tcga_id": "d9e24d7c-0907-45c1-b5d3-9fb16a929868",
+  "count": 1,
+  "maybe": false,
+  "name": "Organic Extinction"
+ },
+ {
+  "sec": "S",
+  "printing": false,
+  "uuid": "82004860-e589-4e38-8d61-8c0210e4ea39",
+  "tcga_id": "82004860-e589-4e38-8d61-8c0210e4ea39",
+  "count": 1,
+  "maybe": false,
+  "name": "Demonic Tutor"
+ },
+ {
+  "sec": "S",
+  "printing": false,
+  "uuid": "3029df1d-d02a-4fed-8ab4-000a2096f823",
+  "tcga_id": "3029df1d-d02a-4fed-8ab4-000a2096f823",
+  "count": 1,
+  "maybe": false,
+  "name": "Return to Dust"
+ },
+ {
+  "sec": "S",
+  "printing": false,
+  "uuid": "b44026ae-eaf1-4daf-99c6-2663db674ff7",
+  "tcga_id": "b44026ae-eaf1-4daf-99c6-2663db674ff7",
+  "count": 1,
+  "maybe": false,
+  "name": "Gift of Perfection"
+ },
+ {
+  "sec": "S",
+  "printing": true,
+  "uuid": "1ff96224-d6cd-492b-ab2f-3ec15b3230cb",
+  "tcga_id": "p-1ff96224-d6cd-492b-ab2f-3ec15b3230cb",
+  "count": 1,
+  "maybe": false,
+  "name": "Unsummon"
+ },
+ {
+  "sec": "S",
+  "printing": false,
+  "uuid": "44837c9b-971a-44b6-8e55-301cebc3a361",
+  "tcga_id": "44837c9b-971a-44b6-8e55-301cebc3a361",
+  "count": 1,
+  "maybe": false,
+  "name": "Queen's Diamond"
+ },
+ {
+  "sec": "_",
+  "printing": false,
+  "uuid": "aaadfe41-b2be-4183-b45e-a70e53a59d2e",
+  "tcga_id": "aaadfe41-b2be-4183-b45e-a70e53a59d2e",
+  "count": 1,
+  "maybe": true,
+  "name": "Retrofitter Foundry"
+ },
+ {
+  "sec": "E",
+  "printing": false,
+  "uuid": "35906166-71d1-4089-bbe4-4055edb81fb0",
+  "tcga_id": "35906166-71d1-4089-bbe4-4055edb81fb0",
+  "count": 1,
+  "maybe": false,
+  "name": "Conquest Mission"
+ },
+ {
+  "sec": "E",
+  "printing": false,
+  "uuid": "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
+  "tcga_id": "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
+  "count": 1,
+  "maybe": false,
+  "name": "Tempered Steel"
+ },
+ {
+  "sec": "E",
+  "printing": false,
+  "uuid": "53236dd7-845a-444c-96d5-f41ed7325d8f",
+  "tcga_id": "53236dd7-845a-444c-96d5-f41ed7325d8f",
+  "count": 1,
+  "maybe": false,
+  "name": "Rhystic Study"
+ },
+ {
+  "sec": "E",
+  "printing": false,
+  "uuid": "153376c9-dffd-458c-8ce3-a4c8269bc4e9",
+  "tcga_id": "153376c9-dffd-458c-8ce3-a4c8269bc4e9",
+  "count": 1,
+  "maybe": false,
+  "name": "Smothering Tithe"
+ },
+ {
+  "sec": "E",
+  "printing": false,
+  "uuid": "7246d45b-2185-4cdd-981b-5419b7d52bce",
+  "tcga_id": "7246d45b-2185-4cdd-981b-5419b7d52bce",
+  "count": 1,
+  "maybe": false,
+  "name": "Anointed Procession"
+ },
+ {
+  "sec": "A",
+  "printing": false,
+  "uuid": "0bc7f093-bef0-4f1a-852c-4b75ebf54838",
+  "tcga_id": "0bc7f093-bef0-4f1a-852c-4b75ebf54838",
+  "count": 1,
+  "maybe": false,
+  "name": "Arcane Signet"
+ },
+ {
+  "sec": "A",
+  "printing": false,
+  "uuid": "4cfb6f06-137c-4b41-97ef-6710e899473b",
+  "tcga_id": "4cfb6f06-137c-4b41-97ef-6710e899473b",
+  "count": 1,
+  "maybe": false,
+  "name": "Borg Scout Sphere"
+ },
+ {
+  "sec": "A",
+  "printing": false,
+  "uuid": "52232aad-e4ca-4551-8c8d-c69a3b6b49c7",
+  "tcga_id": "52232aad-e4ca-4551-8c8d-c69a3b6b49c7",
+  "count": 1,
+  "maybe": false,
+  "name": "The Immortal Sun"
+ },
+ {
+  "sec": "A",
+  "printing": false,
+  "uuid": "9c14e21b-a733-4882-8e09-6dbfc85ac3aa",
+  "tcga_id": "9c14e21b-a733-4882-8e09-6dbfc85ac3aa",
+  "count": 1,
+  "maybe": false,
+  "name": "Class-4 Tactical Cube"
+ },
+ {
+  "sec": "A",
+  "printing": false,
+  "uuid": "b5b4cf54-ed5e-42d0-9d98-5fec76b0b0b8",
+  "tcga_id": "b5b4cf54-ed5e-42d0-9d98-5fec76b0b0b8",
+  "count": 1,
+  "maybe": false,
+  "name": "Darksteel Plate"
+ },
+ {
+  "sec": "A",
+  "printing": false,
+  "uuid": "9b6d3dcf-aa5a-4516-bd48-a0723e86bfd1",
+  "tcga_id": "9b6d3dcf-aa5a-4516-bd48-a0723e86bfd1",
+  "count": 1,
+  "maybe": false,
+  "name": "Door of Destinies"
+ },
+ {
+  "sec": "A",
+  "printing": false,
+  "uuid": "7777fab1-df3f-467f-b9e2-46dd2bd2166e",
+  "tcga_id": "7777fab1-df3f-467f-b9e2-46dd2bd2166e",
+  "count": 1,
+  "maybe": false,
+  "name": "Forsaken Monument"
+ },
+ {
+  "sec": "A",
+  "printing": false,
+  "uuid": "585511e1-4cca-4e70-963d-56f98ae49c29",
+  "tcga_id": "585511e1-4cca-4e70-963d-56f98ae49c29",
+  "count": 1,
+  "maybe": false,
+  "name": "Maturation Chamber"
+ },
+ {
+  "sec": "A",
+  "printing": false,
+  "uuid": "65986c1b-8e51-4604-b685-d82fa7d1263a",
+  "tcga_id": "65986c1b-8e51-4604-b685-d82fa7d1263a",
+  "count": 1,
+  "maybe": false,
+  "name": "Skullclamp"
+ },
+ {
+  "sec": "A",
+  "printing": false,
+  "uuid": "6ad8011d-3471-4369-9d68-b264cc027487",
+  "tcga_id": "6ad8011d-3471-4369-9d68-b264cc027487",
+  "count": 1,
+  "maybe": false,
+  "name": "Sol Ring"
+ },
+ {
+  "sec": "A",
+  "printing": false,
+  "uuid": "c8b143ad-43ec-4e0d-a440-e348daa31391",
+  "tcga_id": "c8b143ad-43ec-4e0d-a440-e348daa31391",
+  "count": 1,
+  "maybe": false,
+  "name": "Swiftfoot Boots"
+ },
+ {
+  "sec": "A",
+  "printing": false,
+  "uuid": "b693c3de-2eaf-4850-b405-e79d00adefda",
+  "tcga_id": "b693c3de-2eaf-4850-b405-e79d00adefda",
+  "count": 1,
+  "maybe": false,
+  "name": "Talisman of Hierarchy"
+ },
+ {
+  "sec": "A",
+  "printing": false,
+  "uuid": "00e35322-1a9a-41e3-9ce1-359c8eaa3bc7",
+  "tcga_id": "00e35322-1a9a-41e3-9ce1-359c8eaa3bc7",
+  "count": 1,
+  "maybe": false,
+  "name": "Talisman of Progress"
+ },
+ {
+  "sec": "A",
+  "printing": false,
+  "uuid": "ff2ab17e-185b-4782-a4e2-e8ace40ef1bb",
+  "tcga_id": "ff2ab17e-185b-4782-a4e2-e8ace40ef1bb",
+  "count": 1,
+  "maybe": false,
+  "name": "Type-03 Borg Vessel"
+ },
+ {
+  "sec": "A",
+  "printing": false,
+  "uuid": "153fac93-5d2b-4348-a468-a5eef6a12da3",
+  "tcga_id": "153fac93-5d2b-4348-a468-a5eef6a12da3",
+  "count": 1,
+  "maybe": false,
+  "name": "Unwinding Clock"
+ },
+ {
+  "sec": "A",
+  "printing": false,
+  "uuid": "4ccc91f2-4d6e-4d64-b438-3d8b4361040a",
+  "tcga_id": "4ccc91f2-4d6e-4d64-b438-3d8b4361040a",
+  "count": 1,
+  "maybe": false,
+  "name": "Class-F Shuttlecraft"
+ },
+ {
+  "sec": "A",
+  "printing": true,
+  "uuid": "bdf96c2c-b3d6-4d84-9572-fb115a795bed",
+  "tcga_id": "p-bdf96c2c-b3d6-4d84-9572-fb115a795bed",
+  "count": 1,
+  "maybe": false,
+  "name": "Urza's Incubator"
+ },
+ {
+  "sec": "A",
+  "printing": false,
+  "uuid": "9965d9c5-2ebf-4a6c-930e-55c5890979be",
+  "tcga_id": "9965d9c5-2ebf-4a6c-930e-55c5890979be",
+  "count": 1,
+  "maybe": false,
+  "name": "Thought Vessel"
+ },
+ {
+  "sec": "A",
+  "printing": false,
+  "uuid": "8cf38025-5821-45a0-9483-266353b7e82d",
+  "tcga_id": "8cf38025-5821-45a0-9483-266353b7e82d",
+  "count": 1,
+  "maybe": false,
+  "name": "Vanquisher's Banner"
+ },
+ {
+  "sec": "A",
+  "printing": false,
+  "uuid": "97024e8e-dfde-4769-bc27-c3d6fad19e7c",
+  "tcga_id": "97024e8e-dfde-4769-bc27-c3d6fad19e7c",
+  "count": 1,
+  "maybe": false,
+  "name": "Proteus Staff"
+ },
+ {
+  "sec": "L",
+  "printing": false,
+  "uuid": "a3da7d5b-2c2b-45fe-b9c5-413b8c8fc0a2",
+  "tcga_id": "a3da7d5b-2c2b-45fe-b9c5-413b8c8fc0a2",
+  "count": 1,
+  "maybe": false,
+  "name": "Academy Ruins"
+ },
+ {
+  "sec": "L",
+  "printing": false,
+  "uuid": "0895c9b7-ae7d-4bb3-af17-3b75deb50a25",
+  "tcga_id": "0895c9b7-ae7d-4bb3-af17-3b75deb50a25",
+  "count": 1,
+  "maybe": false,
+  "name": "Command Tower"
+ },
+ {
+  "sec": "L",
+  "printing": false,
+  "uuid": "819fc966-434e-470f-91e9-a38df974ad17",
+  "tcga_id": "819fc966-434e-470f-91e9-a38df974ad17",
+  "count": 1,
+  "maybe": false,
+  "name": "Drowned Catacomb"
+ },
+ {
+  "sec": "L",
+  "printing": false,
+  "uuid": "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+  "tcga_id": "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+  "count": 1,
+  "maybe": false,
+  "name": "Glacial Fortress"
+ },
+ {
+  "sec": "L",
+  "printing": false,
+  "uuid": "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+  "tcga_id": "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+  "count": 5,
+  "maybe": false,
+  "name": "Island"
+ },
+ {
+  "sec": "L",
+  "printing": false,
+  "uuid": "7e5d9efe-48a9-434b-bb09-056e0e09cc9a",
+  "tcga_id": "7e5d9efe-48a9-434b-bb09-056e0e09cc9a",
+  "count": 1,
+  "maybe": false,
+  "name": "Isolated Chapel"
+ },
+ {
+  "sec": "L",
+  "printing": false,
+  "uuid": "b473e293-59e3-4e04-acf2-622604aeb25f",
+  "tcga_id": "b473e293-59e3-4e04-acf2-622604aeb25f",
+  "count": 1,
+  "maybe": false,
+  "name": "Path of Ancestry"
+ },
+ {
+  "sec": "L",
+  "printing": false,
+  "uuid": "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+  "tcga_id": "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+  "count": 5,
+  "maybe": false,
+  "name": "Plains"
+ },
+ {
+  "sec": "L",
+  "printing": false,
+  "uuid": "458d2b12-f578-4392-98d3-c3bc83f316c4",
+  "tcga_id": "458d2b12-f578-4392-98d3-c3bc83f316c4",
+  "count": 1,
+  "maybe": false,
+  "name": "Port Town"
+ },
+ {
+  "sec": "L",
+  "printing": false,
+  "uuid": "5330e24a-8568-446e-840a-594cd08bd1bc",
+  "tcga_id": "5330e24a-8568-446e-840a-594cd08bd1bc",
+  "count": 1,
+  "maybe": false,
+  "name": "Prairie Stream"
+ },
+ {
+  "sec": "L",
+  "printing": false,
+  "uuid": "f29dc596-2121-4421-8463-15f6c2e8b9b3",
+  "tcga_id": "f29dc596-2121-4421-8463-15f6c2e8b9b3",
+  "count": 1,
+  "maybe": false,
+  "name": "Rogue's Passage"
+ },
+ {
+  "sec": "L",
+  "printing": false,
+  "uuid": "c9fc13d6-bd10-47bc-b2b6-7f67a1f3371e",
+  "tcga_id": "c9fc13d6-bd10-47bc-b2b6-7f67a1f3371e",
+  "count": 1,
+  "maybe": false,
+  "name": "Shineshadow Snarl"
+ },
+ {
+  "sec": "L",
+  "printing": false,
+  "uuid": "b5f50ad0-a9b3-4bfc-aaf4-55199e489265",
+  "tcga_id": "b5f50ad0-a9b3-4bfc-aaf4-55199e489265",
+  "count": 1,
+  "maybe": false,
+  "name": "Shore Leave Planet"
+ },
+ {
+  "sec": "L",
+  "printing": false,
+  "uuid": "55a519b4-61cb-448a-875b-4d6dbe00580f",
+  "tcga_id": "55a519b4-61cb-448a-875b-4d6dbe00580f",
+  "count": 1,
+  "maybe": false,
+  "name": "Spire of Industry"
+ },
+ {
+  "sec": "L",
+  "printing": true,
+  "uuid": "02dc1392-7701-4f3e-b5af-d8756bef6d07",
+  "tcga_id": "p-02dc1392-7701-4f3e-b5af-d8756bef6d07",
+  "count": 5,
+  "maybe": false,
+  "name": "Swamp"
+ },
+ {
+  "sec": "L",
+  "printing": false,
+  "uuid": "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+  "tcga_id": "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+  "count": 1,
+  "maybe": false,
+  "name": "Underground River"
+ },
+ {
+  "sec": "L",
+  "printing": false,
+  "uuid": "4c6a0c30-b547-4eff-8ff4-0ca25803c076",
+  "tcga_id": "4c6a0c30-b547-4eff-8ff4-0ca25803c076",
+  "count": 1,
+  "maybe": false,
+  "name": "Urza's Saga"
+ },
+ {
+  "sec": "L",
+  "printing": false,
+  "uuid": "bd004c9d-771e-4e63-a97d-a2259c096af8",
+  "tcga_id": "bd004c9d-771e-4e63-a97d-a2259c096af8",
+  "count": 1,
+  "maybe": false,
+  "name": "Morphic Pool"
+ },
+ {
+  "sec": "L",
+  "printing": false,
+  "uuid": "144119bc-7fd1-45c5-9e29-f742e7c255ac",
+  "tcga_id": "144119bc-7fd1-45c5-9e29-f742e7c255ac",
+  "count": 1,
+  "maybe": false,
+  "name": "Clearwater Pathway // Murkwater Pathway"
+ },
+ {
+  "sec": "L",
+  "printing": true,
+  "uuid": "2189b1cb-94c4-4477-a5ef-17a1ae2c6708",
+  "tcga_id": "p-2189b1cb-94c4-4477-a5ef-17a1ae2c6708",
+  "count": 1,
+  "maybe": false,
+  "name": "Ancient Tomb"
+ },
+ {
+  "sec": "L",
+  "printing": false,
+  "uuid": "73864fcc-1bde-4bc0-831e-2b93e546e417",
+  "tcga_id": "73864fcc-1bde-4bc0-831e-2b93e546e417",
+  "count": 1,
+  "maybe": false,
+  "name": "Godless Shrine"
+ },
+ {
+  "sec": "L",
+  "printing": false,
+  "uuid": "c8d95ca8-7d12-4072-aeaf-e20f248c7e39",
+  "tcga_id": "c8d95ca8-7d12-4072-aeaf-e20f248c7e39",
+  "count": 1,
+  "maybe": false,
+  "name": "Scrubland"
+ },
+ {
+  "sec": "L",
+  "printing": false,
+  "uuid": "02418479-9455-417f-a6a1-004356faff37",
+  "tcga_id": "02418479-9455-417f-a6a1-004356faff37",
+  "count": 1,
+  "maybe": false,
+  "name": "Tundra"
+ },
+ {
+  "sec": "L",
+  "printing": false,
+  "uuid": "fc9ec820-4245-4a96-b009-5308a818ca58",
+  "tcga_id": "fc9ec820-4245-4a96-b009-5308a818ca58",
+  "count": 1,
+  "maybe": false,
+  "name": "Watery Grave"
+ },
+ {
+  "sec": "L",
+  "printing": false,
+  "uuid": "4b22be3a-8ce1-47d1-b82e-6c3ccfb0548b",
+  "tcga_id": "4b22be3a-8ce1-47d1-b82e-6c3ccfb0548b",
+  "count": 1,
+  "maybe": false,
+  "name": "Underground Sea"
+ },
+ {
+  "sec": "I",
+  "printing": false,
+  "uuid": "ad09b3c3-c8e7-481c-8c45-e7f234935117",
+  "tcga_id": "ad09b3c3-c8e7-481c-8c45-e7f234935117",
+  "count": 1,
+  "maybe": false,
+  "name": "Anguished Unmaking"
+ },
+ {
+  "sec": "I",
+  "printing": false,
+  "uuid": "776341cb-d2ec-423f-9250-92dc8bd8d503",
+  "tcga_id": "776341cb-d2ec-423f-9250-92dc8bd8d503",
+  "count": 1,
+  "maybe": false,
+  "name": "Bitter Triumph"
+ },
+ {
+  "sec": "I",
+  "printing": false,
+  "uuid": "f00dfc16-c253-4483-94fb-3c2beabd5820",
+  "tcga_id": "f00dfc16-c253-4483-94fb-3c2beabd5820",
+  "count": 1,
+  "maybe": false,
+  "name": "Borg Incursion"
+ },
+ {
+  "sec": "I",
+  "printing": false,
+  "uuid": "75af4154-d873-45d0-9ff2-c977169012a3",
+  "tcga_id": "75af4154-d873-45d0-9ff2-c977169012a3",
+  "count": 1,
+  "maybe": false,
+  "name": "Collective Override"
+ },
+ {
+  "sec": "I",
+  "printing": false,
+  "uuid": "edea104c-b563-4fae-9e74-82164a8e090b",
+  "tcga_id": "edea104c-b563-4fae-9e74-82164a8e090b",
+  "count": 1,
+  "maybe": false,
+  "name": "Deliver from Chaos"
+ },
+ {
+  "sec": "I",
+  "printing": false,
+  "uuid": "88b51e15-6630-4e14-a6b8-db0aa12e34ef",
+  "tcga_id": "88b51e15-6630-4e14-a6b8-db0aa12e34ef",
+  "count": 1,
+  "maybe": false,
+  "name": "Disallow"
+ },
+ {
+  "sec": "I",
+  "printing": false,
+  "uuid": "133c99c0-3652-410f-8100-68015a47af9f",
+  "tcga_id": "133c99c0-3652-410f-8100-68015a47af9f",
+  "count": 1,
+  "maybe": false,
+  "name": "Dispatch"
+ },
+ {
+  "sec": "I",
+  "printing": false,
+  "uuid": "58e9f5db-c369-42c6-a26d-fc31e25d5f83",
+  "tcga_id": "58e9f5db-c369-42c6-a26d-fc31e25d5f83",
+  "count": 1,
+  "maybe": false,
+  "name": "Emergency Regeneration"
+ },
+ {
+  "sec": "I",
+  "printing": true,
+  "uuid": "674e08ef-5291-4465-99c0-7313698f7a93",
+  "tcga_id": "p-674e08ef-5291-4465-99c0-7313698f7a93",
+  "count": 1,
+  "maybe": false,
+  "name": "Akroma's Will"
+ },
+ {
+  "sec": "I",
+  "printing": true,
+  "uuid": "06d67c87-ae38-4b84-98da-818e451a727f",
+  "tcga_id": "p-06d67c87-ae38-4b84-98da-818e451a727f",
+  "count": 1,
+  "maybe": false,
+  "name": "Swords to Plowshares"
+ },
+ {
+  "sec": "I",
+  "printing": false,
+  "uuid": "3029df1d-d02a-4fed-8ab4-000a2096f823",
+  "tcga_id": "3029df1d-d02a-4fed-8ab4-000a2096f823",
+  "count": 1,
+  "maybe": false,
+  "name": "Return to Dust"
+ },
+ {
+  "sec": "I",
+  "printing": false,
+  "uuid": "0d4ecdb1-ec90-497f-a7a4-1c68092b8757",
+  "tcga_id": "0d4ecdb1-ec90-497f-a7a4-1c68092b8757",
+  "count": 1,
+  "maybe": false,
+  "name": "Teferi's Protection"
+ },
+ {
+  "sec": "I",
+  "printing": false,
+  "uuid": "53f7c868-b03e-4fc2-8dcf-a75bbfa3272b",
+  "tcga_id": "53f7c868-b03e-4fc2-8dcf-a75bbfa3272b",
+  "count": 1,
+  "maybe": false,
+  "name": "Dark Ritual"
+ }
+]

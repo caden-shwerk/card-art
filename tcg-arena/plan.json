@@ -1,0 +1,524 @@
+[
+ {
+  "card": "Aggravated Assault",
+  "cardId": "20129459-a386-41eb-899d-1aede3427300",
+  "image_file": "Aggravated Assault",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Aggravated-Assault.png"
+ },
+ {
+  "card": "Sigarda's Aid",
+  "cardId": "4f5f2792-0cc4-4caa-b798-2ee9597f2524",
+  "image_file": "Sigarda's Aid",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Sigardas-Aid.png"
+ },
+ {
+  "card": "Forge Anew",
+  "cardId": "4df579df-fdbb-418a-af2d-709e140ee569",
+  "image_file": "Forge Anew",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Forge-Anew.png"
+ },
+ {
+  "card": "Smothering Tithe",
+  "cardId": "153376c9-dffd-458c-8ce3-a4c8269bc4e9",
+  "image_file": "Smothering Tithe",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Smothering-Tithe.png"
+ },
+ {
+  "card": "Rhystic Study",
+  "cardId": "53236dd7-845a-444c-96d5-f41ed7325d8f",
+  "image_file": "Rhystic Study",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Rhystic-Study.png"
+ },
+ {
+  "card": "Eldrazi Conscription",
+  "cardId": "3635e4e5-e655-45f4-a444-39756f55129a",
+  "image_file": "Eldrazi Conscription",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Eldrazi-Conscription.png"
+ },
+ {
+  "card": "Savage Beating",
+  "cardId": "89d1cd45-8148-4396-a9b8-e0f495e94b5b",
+  "image_file": "Savage Beating",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Savage-Beating.png"
+ },
+ {
+  "card": "Teferi's Protection",
+  "cardId": "0d4ecdb1-ec90-497f-a7a4-1c68092b8757",
+  "image_file": "Teferi's Protection",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Teferis-Protection.png"
+ },
+ {
+  "card": "Deflecting Swat",
+  "cardId": "ae120613-97d6-4393-b39d-c3e6c076f5d6",
+  "image_file": "Deflecting Swat",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Deflecting-Swat.png"
+ },
+ {
+  "card": "Counterspell",
+  "cardId": "cc187110-1148-4090-bbb8-e205694a39f5",
+  "image_file": "Counterspell",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Counterspell.png"
+ },
+ {
+  "card": "Swords to Plowshares",
+  "cardId": "p-12401907-17c5-47cc-8e10-fa917a5f14ea",
+  "image_file": "Swords to Plowshares",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Swords-to-Plowshares.png"
+ },
+ {
+  "card": "Path to Exile",
+  "cardId": "p-47d284a9-e63e-4e56-bc7d-116e18fd7710",
+  "image_file": "Path to Exile",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Path-to-Exile.png"
+ },
+ {
+  "card": "Generous Gift",
+  "cardId": "p-4562e4aa-b181-42dd-8c09-4178a1fd85ee",
+  "image_file": "Generous Gift",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Generous-Gift.png"
+ },
+ {
+  "card": "Mystical Tutor",
+  "cardId": "p-000a5154-90ba-459e-b122-d6893dfdb56f",
+  "image_file": "Mystical Tutor.vivi",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Mystical-Tutor.png"
+ },
+ {
+  "card": "Boros Charm",
+  "cardId": "p-ac8cd7a1-3f79-405b-8930-2206f32c2035",
+  "image_file": "Boros Charm",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Boros-Charm.png"
+ },
+ {
+  "card": "Ugin, the Spirit Dragon",
+  "cardId": "eecb3047-a563-441a-9175-200421981ac3",
+  "image_file": "Ugin, the Spirit Dragon",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Ugin-the-Spirit-Dragon.png"
+ },
+ {
+  "card": "Sol Ring",
+  "cardId": "p-193a5688-9e9b-48f4-9904-53134ec73c97",
+  "image_file": "Sol Ring",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Sol-Ring.png"
+ },
+ {
+  "card": "Arcane Signet",
+  "cardId": "p-0cc0a61c-3d60-4d9d-b15a-b8c52f77f310",
+  "image_file": "Arcane Signet",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Arcane-Signet.png"
+ },
+ {
+  "card": "Azorius Signet",
+  "cardId": "p-e7e4da73-2faa-4992-8f61-e668ce82ba17",
+  "image_file": "Azorius Signet",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Azorius-Signet.png"
+ },
+ {
+  "card": "Mind Stone",
+  "cardId": "p-4e9b288a-47dd-4587-87af-6aeb35939ccc",
+  "image_file": "Mind Stone",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Mind-Stone.png"
+ },
+ {
+  "card": "Thran Dynamo",
+  "cardId": "p-428fe419-358d-4a36-89d8-bde0622beb74",
+  "image_file": "Thran Dynamo",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Thran-Dynamo.png"
+ },
+ {
+  "card": "Strionic Resonator",
+  "cardId": "p-01cb04a6-d185-4e1e-a33b-032793247365",
+  "image_file": "Strionic Resonator",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Strionic-Resonator.png"
+ },
+ {
+  "card": "Sensei's Divining Top",
+  "cardId": "p-2c71926c-678a-491a-9929-c5b77f2a3de9",
+  "image_file": "Sensei's Divining Top",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Senseis-Divining-Top.png"
+ },
+ {
+  "card": "Helm of the Host",
+  "cardId": "p-1a0fd50b-ccde-4098-bd37-feb6038c53a7",
+  "image_file": "Helm of the Host",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Helm-of-the-Host.png"
+ },
+ {
+  "card": "Swiftfoot Boots",
+  "cardId": "p-47803242-f744-445b-b645-e6e72b741589",
+  "image_file": "Swiftfoot Boots",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Swiftfoot-Boots.png"
+ },
+ {
+  "card": "Whispersilk Cloak",
+  "cardId": "p-6f6cdd9d-98ca-4949-bf19-43e770f4658e",
+  "image_file": "Whispersilk Cloak",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Whispersilk-Cloak.png"
+ },
+ {
+  "card": "Andúril, Flame of the West",
+  "cardId": "e6521404-8474-4727-b2d0-537d15d8a63f",
+  "image_file": "Andúril, Flame of the West",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Anduril-Flame-of-the-West.png"
+ },
+ {
+  "card": "Maul of the Skyclaves",
+  "cardId": "088a1f56-198c-41a1-b244-ec1c7a771041",
+  "image_file": "Maul of the Skyclaves",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Maul-of-the-Skyclaves.png"
+ },
+ {
+  "card": "Leyline Axe",
+  "cardId": "4f597675-0f6d-438c-990c-337171927a5e",
+  "image_file": "Leyline Axe",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Leyline-Axe.png"
+ },
+ {
+  "card": "Excalibur, Sword of Eden",
+  "cardId": "9fb6bd72-031b-40a1-83c5-8a1c82f84e12",
+  "image_file": "Excalibur, Sword of Eden",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Excalibur-Sword-of-Eden.png"
+ },
+ {
+  "card": "Blackblade Reforged",
+  "cardId": "dca51281-fb21-45b6-beb4-1f13397caee2",
+  "image_file": "Blackblade Reforged",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Blackblade-Reforged.png"
+ },
+ {
+  "card": "Kaldra Compleat",
+  "cardId": "7359e82b-db79-488d-a1d4-75a00f12a4cf",
+  "image_file": "Kaldra Compleat",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Kaldra-Compleat.png"
+ },
+ {
+  "card": "Sword of Fire and Ice",
+  "cardId": "2ccdc60a-49a9-44b9-a7af-0ebf18b26785",
+  "image_file": "Sword of Fire and Ice",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Sword-of-Fire-and-Ice.png"
+ },
+ {
+  "card": "Sword of Feast and Famine",
+  "cardId": "d0901053-6de0-46d0-9ee3-8d40510236c1",
+  "image_file": "Sword of Feast and Famine",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Sword-of-Feast-and-Famine.png"
+ },
+ {
+  "card": "Sword of Wealth and Power",
+  "cardId": "b3a80545-9a8a-46b2-9d8c-b0d66fb68a5d",
+  "image_file": "Sword of Wealth and Power",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Sword-of-Wealth-and-Power.png"
+ },
+ {
+  "card": "Sword of Forge and Frontier",
+  "cardId": "c6331ce3-21f7-4784-80fe-df1f541a4c46",
+  "image_file": "Sword of Forge and Frontier",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Sword-of-Forge-and-Frontier.png"
+ },
+ {
+  "card": "Thought Vessel",
+  "cardId": "p-226c386a-3382-451b-abe8-682f49f637ec",
+  "image_file": "Thought Vessel",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Thought-Vessel.png"
+ },
+ {
+  "card": "Stoneforge Mystic",
+  "cardId": "p-11130547-391b-4fe7-8821-ef9514f6073f",
+  "image_file": "Stoneforge Mystic",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Stoneforge-Mystic.png"
+ },
+ {
+  "card": "Puresteel Paladin",
+  "cardId": "p-9a89d111-1a7c-4446-9a53-99d5d68099cf",
+  "image_file": "Puresteel Paladin",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Puresteel-Paladin.png"
+ },
+ {
+  "card": "Sram, Senior Edificer",
+  "cardId": "p-084d7a61-ef18-42e3-8485-76ae9a36ef7b",
+  "image_file": "Sram, Senior Edificer",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Sram-Senior-Edificer.png"
+ },
+ {
+  "card": "Danitha Capashen, Paragon",
+  "cardId": "p-210ff924-215e-4ae8-8706-5af3891c6605",
+  "image_file": "Danitha Capashen, Paragon",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Danitha-Capashen-Paragon.png"
+ },
+ {
+  "card": "Ardenn, Intrepid Archaeologist",
+  "cardId": "p-6eb712a0-b648-460b-8d3d-7d920ed11a8c",
+  "image_file": "Ardenn, Intrepid Archaeologist",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Ardenn-Intrepid-Archaeologist.png"
+ },
+ {
+  "card": "Astor, Bearer of Blades",
+  "cardId": "p-87ab2cad-ac4c-4b04-8724-c824b45db4d0",
+  "image_file": "Astor, Bearer of Blades",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Astor-Bearer-of-Blades.png"
+ },
+ {
+  "card": "Esper Sentinel",
+  "cardId": "p-f8b6c532-b837-42b6-9ed2-0231d0779626",
+  "image_file": "Esper Sentinel",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Esper-Sentinel.png"
+ },
+ {
+  "card": "Codsworth, Handy Helper",
+  "cardId": "p-48e8f8c9-7e59-43a3-b8e7-c8515fd4b3eb",
+  "image_file": "Codsworth, Handy Helper",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Codsworth-Handy-Helper.png"
+ },
+ {
+  "card": "Vivi Ornitier",
+  "cardId": "p-ada6aeb6-8c9f-4498-9326-b4da0fcb19a3",
+  "image_file": "Vivi Ornitier",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Vivi-Ornitier.png"
+ },
+ {
+  "card": "Kykar, Wind's Fury",
+  "cardId": "p-013fdf2d-8fa5-4d84-9a4d-e39dbed1c31b",
+  "image_file": "Kykar, Wind's Fury",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Kykar-Winds-Fury.png"
+ },
+ {
+  "card": "Kykar, Zephyr Awakener",
+  "cardId": "p-a1763648-802f-4178-a46a-a0c19142fd67",
+  "image_file": "Kykar, Zephyr Awakener",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Kykar-Zephyr-Awakener.png"
+ },
+ {
+  "card": "Grand Abolisher",
+  "cardId": "p-b3d28118-eddb-4ee3-a425-eadb1a1649a8",
+  "image_file": "Grand Abolisher",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Grand-Abolisher.png"
+ },
+ {
+  "card": "Dalakos, Crafter of Wonders",
+  "cardId": "p-7dadfb33-7082-47b8-a498-f3bb963a8d78",
+  "image_file": "Dalakos, Crafter of Wonders",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Dalakos-Crafter-of-Wonders.png"
+ },
+ {
+  "card": "Waves of Aggression",
+  "cardId": "10991b1a-7dd3-4fbf-a4c8-200dc62fc605",
+  "image_file": "Waves of Aggression",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Waves-of-Aggression.png"
+ },
+ {
+  "card": "Time Stretch",
+  "cardId": "72e56963-a9dd-44dc-a4d3-992b4d89dd28",
+  "image_file": "Time Stretch",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Time-Stretch.png"
+ },
+ {
+  "card": "Seize the Day",
+  "cardId": "2a6abd59-e448-46f1-9af8-bb9040645971",
+  "image_file": "Seize the Day",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Seize-the-Day.png"
+ },
+ {
+  "card": "Vandalblast",
+  "cardId": "3567c3c8-b3c7-45b7-935b-b1fdbc973720",
+  "image_file": "Vandalblast",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Vandalblast.png"
+ },
+ {
+  "card": "Blasphemous Act",
+  "cardId": "7a2484a9-04fd-41a0-8224-610c1c07ed10",
+  "image_file": "Blasphemous Act",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Blasphemous-Act.png"
+ },
+ {
+  "card": "Steelshaper's Gift",
+  "cardId": "d9abda7e-6ca2-42ea-ab24-c542e57014f1",
+  "image_file": "Steelshaper's Gift",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Steelshapers-Gift.png"
+ },
+ {
+  "card": "Open the Armory",
+  "cardId": "2ecf7771-8061-4710-ad2e-80b092ae0b4b",
+  "image_file": "Open the Armory",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Open-the-Armory.png"
+ },
+ {
+  "card": "Jeska's Will",
+  "cardId": "0fd114c4-092b-4e28-b0dc-ef529f3bc73e",
+  "image_file": "Jeska's Will",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Jeskas-Will.png"
+ },
+ {
+  "card": "Beacon of Tomorrows",
+  "cardId": "85909caa-d2ad-4487-b9b7-6ac60a14b833",
+  "image_file": "Beacon of Tomorrows",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Beacon-of-Tomorrows.png"
+ },
+ {
+  "card": "Hit the Mother Lode",
+  "cardId": "a49900b3-cc34-428f-806d-71861dc8059d",
+  "image_file": "Hit the Mother Lode",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Hit-the-Mother-Lode.png"
+ },
+ {
+  "card": "Chandra's Ignition",
+  "cardId": "p-d6c144f5-37ec-41d7-8acd-6e7b94f12701",
+  "image_file": "Chandra's Ignition",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Chandras-Ignition.png"
+ },
+ {
+  "card": "Command Tower",
+  "cardId": "0895c9b7-ae7d-4bb3-af17-3b75deb50a25",
+  "image_file": "Command Tower",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Command-Tower.png"
+ },
+ {
+  "card": "Exotic Orchard",
+  "cardId": "27b047e3-0d41-45e2-98e9-9391d7923a1e",
+  "image_file": "Exotic Orchard",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Exotic-Orchard.png"
+ },
+ {
+  "card": "Plateau",
+  "cardId": "c7a15ca4-085f-4d92-8387-c3711c04c8fa",
+  "image_file": "Plateau",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Plateau.png"
+ },
+ {
+  "card": "Volcanic Island",
+  "cardId": "c718911c-c955-4eb9-9e16-be4bd49a4e4e",
+  "image_file": "Volcanic Island",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Volcanic-Island.png"
+ },
+ {
+  "card": "Raugrin Triome",
+  "cardId": "c7fa1dda-9312-4ec8-82cd-a1ba7bc33497",
+  "image_file": "Raugrin Triome",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Raugrin-Triome.png"
+ },
+ {
+  "card": "Mystic Monastery",
+  "cardId": "834b8f71-9a45-42ae-9e99-e749fa6fb45e",
+  "image_file": "Mystic Monastery",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Mystic-Monastery.png"
+ },
+ {
+  "card": "Clifftop Retreat",
+  "cardId": "d7faa3c8-46cf-46b2-bfa4-89000307cf18",
+  "image_file": "Clifftop Retreat",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Clifftop-Retreat.png"
+ },
+ {
+  "card": "Prairie Stream",
+  "cardId": "5330e24a-8568-446e-840a-594cd08bd1bc",
+  "image_file": "Prairie Stream",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Prairie-Stream.png"
+ },
+ {
+  "card": "Frostboil Snarl",
+  "cardId": "7137aae6-260d-41de-8b4e-42a8cf752697",
+  "image_file": "Frostboil Snarl",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Frostboil-Snarl.png"
+ },
+ {
+  "card": "Furycalm Snarl",
+  "cardId": "651dea9c-2375-4e44-8e65-ba8e40f0c0ef",
+  "image_file": "Furycalm Snarl",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Furycalm-Snarl.png"
+ },
+ {
+  "card": "Temple of Enlightenment",
+  "cardId": "89f43e27-790b-4ca1-8ba7-0882b31e0783",
+  "image_file": "Temple of Enlightenment",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Temple-of-Enlightenment.png"
+ },
+ {
+  "card": "Temple of Epiphany",
+  "cardId": "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+  "image_file": "Temple of Epiphany",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Temple-of-Epiphany.png"
+ },
+ {
+  "card": "Temple of Triumph",
+  "cardId": "6f0d94d9-64bb-4175-83bc-301e8f79f54f",
+  "image_file": "Temple of Triumph",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Temple-of-Triumph.png"
+ },
+ {
+  "card": "Evolving Wilds",
+  "cardId": "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+  "image_file": "Evolving Wilds",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Evolving-Wilds.png"
+ },
+ {
+  "card": "Inventors' Fair",
+  "cardId": "91d4a5fe-fd6d-4b14-a63f-61b4d0ecd9c4",
+  "image_file": "Inventors' Fair",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Inventors-Fair.png"
+ },
+ {
+  "card": "Academy Ruins",
+  "cardId": "a3da7d5b-2c2b-45fe-b9c5-413b8c8fc0a2",
+  "image_file": "Academy Ruins",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Academy-Ruins.png"
+ },
+ {
+  "card": "Rogue's Passage",
+  "cardId": "f29dc596-2121-4421-8463-15f6c2e8b9b3",
+  "image_file": "Rogue's Passage",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Rogues-Passage.png"
+ },
+ {
+  "card": "Slayers' Stronghold",
+  "cardId": "2de7367b-a5a4-43f4-8f8f-b931ea28150d",
+  "image_file": "Slayers' Stronghold",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Slayers-Stronghold.png"
+ },
+ {
+  "card": "Geier Reach Sanitarium",
+  "cardId": "7b9fafe7-d26a-4ed5-b4c4-ce13763770b5",
+  "image_file": "Geier Reach Sanitarium",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Geier-Reach-Sanitarium.png"
+ },
+ {
+  "card": "Mystic Sanctuary",
+  "cardId": "17b60106-a4c7-410a-8ac3-ec8e74e29a7c",
+  "image_file": "Mystic Sanctuary",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Mystic-Sanctuary.png"
+ },
+ {
+  "card": "Eiganjo, Seat of the Empire",
+  "cardId": "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+  "image_file": "Eiganjo, Seat of the Empire",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Eiganjo-Seat-of-the-Empire.png"
+ },
+ {
+  "card": "Otawara, Soaring City",
+  "cardId": "e9b6a394-691c-425a-9307-76d8edc7375e",
+  "image_file": "Otawara, Soaring City",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Otawara-Soaring-City.png"
+ },
+ {
+  "card": "Maze of Ith",
+  "cardId": "38a12bd7-4394-44a8-91a0-6a4ff7fa4f71",
+  "image_file": "Maze of Ith",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Maze-of-Ith.png"
+ },
+ {
+  "card": "Arena of Glory",
+  "cardId": "63dfe794-5f56-41ec-9883-5523b41cc3e0",
+  "image_file": "Arena of Glory",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Arena-of-Glory.png"
+ },
+ {
+  "card": "Mountain",
+  "cardId": "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+  "image_file": "Mountain",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Mountain.png"
+ },
+ {
+  "card": "Narset, Enlightened Master",
+  "cardId": "p-32c187ac-6b33-4cf6-b407-1dfa265780e6",
+  "image_file": "Narset, Enlightened Master",
+  "url": "https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Narset-Enlightened-Master.png"
+ }
+]

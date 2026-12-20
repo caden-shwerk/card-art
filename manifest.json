@@ -249,11 +249,6 @@
     "name": "Three Visits",
     "deck": "Bello Brambles"
   },
-  "/Users/cadenarmiger/Downloads/ART/likkle Bello, Bard of the Brambles copy.png": {
-    "path": "Bello-Brambles/likkle-Bello-Bard-of-the-Brambles-copy.png",
-    "name": "likkle Bello, Bard of the Brambles copy",
-    "deck": "Bello Brambles"
-  },
   "/Users/cadenarmiger/Downloads/ART/Demonic Tutor.png": {
     "path": "Borg/Demonic-Tutor-2.png",
     "name": "Demonic Tutor (2)",
@@ -1608,6 +1603,16 @@
     "path": "Proxy-hearts/token.png",
     "name": "token",
     "deck": "Proxy hearts"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Delighted Halfling.png": {
+    "path": "Bello-Brambles/Delighted-Halfling.png",
+    "name": "Delighted Halfling",
+    "deck": "Bello Brambles"
+  },
+  "/Users/cadenarmiger/Downloads/ART/likkle Bello, Bard of the Brambles copy.png": {
+    "path": "Bello-Brambles/likkle-Bello-Bard-of-the-Brambles-copy.png",
+    "name": "likkle Bello, Bard of the Brambles copy",
+    "deck": "Bello Brambles"
   },
   "wordly tutor bello.png": {
     "path": "Bello-Brambles/wordly-tutor.png",
