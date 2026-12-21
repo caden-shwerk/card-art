@@ -1,6 +1,6 @@
-# Just updated (Dec 20, 7:04 PM)
+# Just updated (Dec 20, 7:22 PM)
 
-delighted halfling.tree spirits: https://raw.githubusercontent.com/caden-shwerk/card-art/77e2ab2ed5251aa75617e554bd9cf6448ae2dd35/Bello-Brambles/delighted-halfling-tree-spirits.png
+Mana Vault | https://raw.githubusercontent.com/caden-shwerk/card-art/ba7ac752d8973e08b818f1f55b909b167dd02210/Proxy-hearts/Mana-Vault.png
 
 
 # Atarka
@@ -390,6 +390,8 @@ Leyline Axe | https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe9
 Leyline of Anticipation | https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Leyline-of-Anticipation.png
 
 Loxodon Warhammer | https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Loxodon-Warhammer.png
+
+Mana Vault | https://raw.githubusercontent.com/caden-shwerk/card-art/ba7ac752d8973e08b818f1f55b909b167dd02210/Proxy-hearts/Mana-Vault.png
 
 Maul of the Skyclaves | https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Maul-of-the-Skyclaves.png
 
