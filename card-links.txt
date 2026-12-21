@@ -1,6 +1,6 @@
-# Just updated (Dec 21, 12:04 PM)
+# Just updated (Dec 21, 12:06 PM)
 
-Locutus of Borg: https://raw.githubusercontent.com/caden-shwerk/card-art/21b048a33ea7c43f0918a38c93ed5f1e61a6c459/Borg/Locutus-of.png
+Teferi's Protection.giger: https://raw.githubusercontent.com/caden-shwerk/card-art/fda56d6f0edc7dde09d1725de69d3184cd3eb280/Borg/Teferis-Protection.png
 
 
 # Atarka
@@ -107,7 +107,7 @@ Scrubland: https://raw.githubusercontent.com/caden-shwerk/card-art/8b358edbd5dd8
 
 Swamp.giger: https://raw.githubusercontent.com/caden-shwerk/card-art/e69a70dcab7bc278995079c8932d5e8742aa45ec/Borg/Swamp.png
 
-Teferi's Protection.giger: https://raw.githubusercontent.com/caden-shwerk/card-art/e0f1de571b730ecfc3cefd0ada1949df16d5bf07/Borg/Teferis-Protection.png
+Teferi's Protection.giger: https://raw.githubusercontent.com/caden-shwerk/card-art/fda56d6f0edc7dde09d1725de69d3184cd3eb280/Borg/Teferis-Protection.png
 
 The Borg Queen: https://raw.githubusercontent.com/caden-shwerk/card-art/08b9e23a5a299b2ba3788f1b026f52caec2cf5fa/Borg/The-Borg-Queen.png
 
