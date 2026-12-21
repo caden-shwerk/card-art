@@ -1,6 +1,6 @@
-# Just updated (Dec 21, 12:06 PM)
+# Just updated (Dec 21, 12:46 PM)
 
-Teferi's Protection.giger: https://raw.githubusercontent.com/caden-shwerk/card-art/fda56d6f0edc7dde09d1725de69d3184cd3eb280/Borg/Teferis-Protection.png
+Advice from a Caterpillar: https://raw.githubusercontent.com/caden-shwerk/card-art/c1334dbe5a9708d04f58c4607133646f9ea631fe/Bello-Brambles/Advice-from-a-Caterpillar.png
 
 
 # Atarka
@@ -32,7 +32,7 @@ DLA proxy v5: https://raw.githubusercontent.com/caden-shwerk/card-art/b6f57c7f2d
 
 # Bello Brambles
 
-Advice from a Caterpillar: https://raw.githubusercontent.com/caden-shwerk/card-art/071fe498db0bd8718b40700897764b104de116f0/Bello-Brambles/Advice-from-a-Caterpillar.png
+Advice from a Caterpillar: https://raw.githubusercontent.com/caden-shwerk/card-art/c1334dbe5a9708d04f58c4607133646f9ea631fe/Bello-Brambles/Advice-from-a-Caterpillar.png
 
 Bello, Bard of the Brambles.storybook: https://raw.githubusercontent.com/caden-shwerk/card-art/b6badb40f97e461e900f9b07fe4028719d0bab27/Bello-Brambles/Bello-Bard-of-the-Brambles.png
 
