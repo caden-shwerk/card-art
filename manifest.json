@@ -1,9 +1,4 @@
 {
-  "Advice from a Caterpillar.png": {
-    "path": "Bello-Brambles/Advice-from-a-Caterpillar.png",
-    "name": "Advice from a Caterpillar",
-    "deck": "Bello Brambles"
-  },
   "Ancient Tomb.F.Marinus.png": {
     "path": "Borg/Ancient-Tomb.png",
     "name": "Ancient Tomb",
@@ -1638,6 +1633,11 @@
     "path": "Borg/Teferis-Protection.png",
     "name": "Teferi's Protection",
     "deck": "Borg"
+  },
+  "Advice from a Caterpillar.png": {
+    "path": "Bello-Brambles/Advice-from-a-Caterpillar.png",
+    "name": "Advice from a Caterpillar",
+    "deck": "Bello Brambles"
   },
   "/Users/cadenarmiger/Downloads/ART/likkle Bello, Bard of the Brambles copy.png": {
     "path": "Bello-Brambles/likkle-Bello-Bard-of-the-Brambles-copy.png",
