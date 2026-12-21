@@ -1,6 +1,6 @@
-# Just updated (Dec 20, 7:30 PM)
+# Just updated (Dec 20, 7:39 PM)
 
-Mana Vault | https://raw.githubusercontent.com/caden-shwerk/card-art/ac728447bd56e58d43cb275a133d733be3e6c9bc/Proxy-hearts/Mana-Vault.png
+Generator Servant | https://raw.githubusercontent.com/caden-shwerk/card-art/a3e2073fa4fba71f2bbf0d2894eb3da67460127d/Proxy-hearts/Generator-Servant.png
 
 
 # Atarka
@@ -330,6 +330,8 @@ Full Throttle | https://raw.githubusercontent.com/caden-shwerk/card-art/73da257f
 Furycalm Snarl | https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Furycalm-Snarl.png
 
 Geier Reach Sanitarium | https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Geier-Reach-Sanitarium.png
+
+Generator Servant | https://raw.githubusercontent.com/caden-shwerk/card-art/a3e2073fa4fba71f2bbf0d2894eb3da67460127d/Proxy-hearts/Generator-Servant.png
 
 Generous Gift | https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Generous-Gift.png
 
