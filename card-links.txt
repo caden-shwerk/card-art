@@ -1,6 +1,6 @@
-# Just updated (Dec 21, 11:13 AM)
+# Just updated (Dec 21, 12:03 PM)
 
-Ancient Tomb | https://raw.githubusercontent.com/caden-shwerk/card-art/7bfa6d91a62243637f93170f1038e219d52b38c1/Proxy-hearts/Ancient-Tomb.png
+Locutus of Borg: https://raw.githubusercontent.com/caden-shwerk/card-art/e8b936217336ad23fca70bbfe510c3229abbbf86/Borg/Locutus-of.png
 
 
 # Atarka
@@ -87,7 +87,7 @@ Godless Shrine.borg: https://raw.githubusercontent.com/caden-shwerk/card-art/b6f
 
 Island.giger: https://raw.githubusercontent.com/caden-shwerk/card-art/8787bbf7b64016ff79a7c2f91f109895835edddb/Borg/Island.png
 
-Locutus of Borg: https://raw.githubusercontent.com/caden-shwerk/card-art/f74455195e4d9eb2cd9e7b863c3a0c977fad04e6/Borg/Locutus-of.png
+Locutus of Borg: https://raw.githubusercontent.com/caden-shwerk/card-art/e8b936217336ad23fca70bbfe510c3229abbbf86/Borg/Locutus-of.png
 
 Mondrak, Glory Dominus: https://raw.githubusercontent.com/caden-shwerk/card-art/97d03909531b9ad4665906685bfb34926c3e698b/Borg/Mondrak-Glory-Dominus.png
 
