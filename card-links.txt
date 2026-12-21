@@ -1,6 +1,6 @@
-# Just updated (Dec 20, 6:56 PM)
+# Just updated (Dec 20, 7:03 PM)
 
-Delighted Halfling: https://raw.githubusercontent.com/caden-shwerk/card-art/55747c784181e4d08c5a9a0b22b2781b14ab2eae/Bello-Brambles/Delighted-Halfling.png
+Chrome Mox | https://raw.githubusercontent.com/caden-shwerk/card-art/04b8dc9c9de47c714de4d35b3cc2749a78049821/Proxy-hearts/Chrome-Mox.png
 
 
 # Atarka
@@ -260,6 +260,8 @@ Caparocti Sunborn | https://raw.githubusercontent.com/caden-shwerk/card-art/73da
 Captain America, First Avenger | https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Captain-America-First-Avenger.png
 
 Chandra's Ignition | https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Chandras-Ignition.png
+
+Chrome Mox | https://raw.githubusercontent.com/caden-shwerk/card-art/04b8dc9c9de47c714de4d35b3cc2749a78049821/Proxy-hearts/Chrome-Mox.png
 
 Clifftop Retreat | https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Clifftop-Retreat.png
 
