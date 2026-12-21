@@ -119,11 +119,6 @@
     "name": "necro swamp",
     "deck": "Borg"
   },
-  "Teferi's Protection.giger.png": {
-    "path": "Borg/Teferis-Protection.png",
-    "name": "Teferi's Protection",
-    "deck": "Borg"
-  },
   "Akroma's Will.png": {
     "path": "Borg/Akromas-Will.png",
     "name": "Akroma's Will",
@@ -1637,6 +1632,11 @@
   "Locutus of Borg.png": {
     "path": "Borg/Locutus-of.png",
     "name": "Locutus of",
+    "deck": "Borg"
+  },
+  "Teferi's Protection.giger.png": {
+    "path": "Borg/Teferis-Protection.png",
+    "name": "Teferi's Protection",
     "deck": "Borg"
   },
   "/Users/cadenarmiger/Downloads/ART/likkle Bello, Bard of the Brambles copy.png": {
