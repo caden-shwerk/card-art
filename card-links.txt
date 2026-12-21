@@ -1,6 +1,6 @@
-# Just updated (Dec 21, 12:03 PM)
+# Just updated (Dec 21, 12:04 PM)
 
-Locutus of Borg: https://raw.githubusercontent.com/caden-shwerk/card-art/e8b936217336ad23fca70bbfe510c3229abbbf86/Borg/Locutus-of.png
+Locutus of Borg: https://raw.githubusercontent.com/caden-shwerk/card-art/21b048a33ea7c43f0918a38c93ed5f1e61a6c459/Borg/Locutus-of.png
 
 
 # Atarka
@@ -87,7 +87,7 @@ Godless Shrine.borg: https://raw.githubusercontent.com/caden-shwerk/card-art/b6f
 
 Island.giger: https://raw.githubusercontent.com/caden-shwerk/card-art/8787bbf7b64016ff79a7c2f91f109895835edddb/Borg/Island.png
 
-Locutus of Borg: https://raw.githubusercontent.com/caden-shwerk/card-art/e8b936217336ad23fca70bbfe510c3229abbbf86/Borg/Locutus-of.png
+Locutus of Borg: https://raw.githubusercontent.com/caden-shwerk/card-art/21b048a33ea7c43f0918a38c93ed5f1e61a6c459/Borg/Locutus-of.png
 
 Mondrak, Glory Dominus: https://raw.githubusercontent.com/caden-shwerk/card-art/97d03909531b9ad4665906685bfb34926c3e698b/Borg/Mondrak-Glory-Dominus.png
 
