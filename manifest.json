@@ -1529,6 +1529,26 @@
     "name": "DLA proxy v5",
     "deck": "Atarka"
   },
+  "/Users/cadenarmiger/Downloads/ART/Three Visits.png": {
+    "path": "Bello-Brambles/Three-Visits-2.png",
+    "name": "Three Visits (2)",
+    "deck": "Bello Brambles"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Demonic Tutor.png": {
+    "path": "Borg/Demonic-Tutor-3.png",
+    "name": "Demonic Tutor (3)",
+    "deck": "Borg"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Godless Shrine.borg.png": {
+    "path": "Borg/Godless-Shrine-2.png",
+    "name": "Godless Shrine (2)",
+    "deck": "Borg"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Organic Extinction.png": {
+    "path": "Borg/Organic-Extinction-2.png",
+    "name": "Organic Extinction (2)",
+    "deck": "Borg"
+  },
   "/Users/cadenarmiger/Downloads/ART/eldrazi horror token.png": {
     "path": "Commission-Singles/eldrazi-horror-token.png",
     "name": "eldrazi horror token",
@@ -1628,6 +1648,21 @@
     "path": "My-Own-Art/triface-jester.png",
     "name": "triface jester",
     "deck": "My Own Art"
+  },
+  "/Users/cadenarmiger/Downloads/ART/La Femme Chauve-Souris.png": {
+    "path": "Zoraline/La-Femme-Chauve-Souris-2.png",
+    "name": "La Femme Chauve-Souris (2)",
+    "deck": "Zoraline"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Zoraline, Cosmos Caller.png": {
+    "path": "Zoraline/Zoraline-Cosmos-Caller-2.png",
+    "name": "Zoraline, Cosmos Caller (2)",
+    "deck": "Zoraline"
+  },
+  "/Users/cadenarmiger/Downloads/ART/Delighted Halfling.png": {
+    "path": "Bello-Brambles/Delighted-Halfling-2.png",
+    "name": "Delighted Halfling (2)",
+    "deck": "Bello Brambles"
   },
   "/Users/cadenarmiger/Downloads/ART/Chrome Mox.png": {
     "path": "Proxy-hearts/Chrome-Mox.png",
