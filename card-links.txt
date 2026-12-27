@@ -1,6 +1,6 @@
-# Just updated (Dec 27, 12:12 PM)
+# Just updated (Dec 27, 12:13 PM)
 
-hangarback walker: https://raw.githubusercontent.com/caden-shwerk/card-art/f0dc9fede357c93aff08d5a3054d54820fc2b1eb/Miku/hangarback-walker.png
+roaming throne.wizards of barge: https://raw.githubusercontent.com/caden-shwerk/card-art/6832d2887ab49f37f8e9c90c2b8179c6e7764e32/Miku/roaming-throne-wizards-of-barge.png
 
 
 # Atarka
@@ -161,6 +161,8 @@ eladamri's call: https://raw.githubusercontent.com/caden-shwerk/card-art/6daffef
 hangarback walker: https://raw.githubusercontent.com/caden-shwerk/card-art/f0dc9fede357c93aff08d5a3054d54820fc2b1eb/Miku/hangarback-walker.png
 
 Heliod, sun crowned: https://raw.githubusercontent.com/caden-shwerk/card-art/61d4e7a5b70034e43cdc110dedf4da9cd9b04fdb/Miku/Heliod-sun-crowned.png
+
+roaming throne.wizards of barge: https://raw.githubusercontent.com/caden-shwerk/card-art/6832d2887ab49f37f8e9c90c2b8179c6e7764e32/Miku/roaming-throne-wizards-of-barge.png
 
 scurry oak: https://raw.githubusercontent.com/caden-shwerk/card-art/42d6eb4731741455cf102b9e316970835d9372da/Miku/scurry-oak.png
 
