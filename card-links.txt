@@ -1,6 +1,6 @@
 # Just updated (Dec 27, 11:34 AM)
 
-spike feeder: https://raw.githubusercontent.com/caden-shwerk/card-art/3e61d86287d2a9f52cf6f5dabce481779fcaed16/Miku/spike-feeder.png
+eladamri's call: https://raw.githubusercontent.com/caden-shwerk/card-art/6daffef8cc956ef31ac75e28e445b465be949f4a/Miku/eladamris-call.png
 
 
 # Atarka
@@ -145,6 +145,8 @@ krenko.wizard of barge: https://raw.githubusercontent.com/caden-shwerk/card-art/
 
 
 # Miku
+
+eladamri's call: https://raw.githubusercontent.com/caden-shwerk/card-art/6daffef8cc956ef31ac75e28e445b465be949f4a/Miku/eladamris-call.png
 
 spike feeder: https://raw.githubusercontent.com/caden-shwerk/card-art/3e61d86287d2a9f52cf6f5dabce481779fcaed16/Miku/spike-feeder.png
 
