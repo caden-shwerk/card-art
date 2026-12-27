@@ -1,6 +1,30 @@
-# Just updated (Dec 27, 11:36 AM)
+# Just updated (Dec 27, 11:38 AM)
 
-Heliod, sun crowned: https://raw.githubusercontent.com/caden-shwerk/card-art/61d4e7a5b70034e43cdc110dedf4da9cd9b04fdb/Miku/Heliod-sun-crowned.png
+Ancient Tomb | https://raw.githubusercontent.com/caden-shwerk/card-art/382e83cb79a2654a24b8e9911ca54f0cf198ac0e/Proxy-hearts/Ancient-Tomb.png
+
+Chrome Mox | https://raw.githubusercontent.com/caden-shwerk/card-art/382e83cb79a2654a24b8e9911ca54f0cf198ac0e/Proxy-hearts/Chrome-Mox.png
+
+Delighted Halfling: https://raw.githubusercontent.com/caden-shwerk/card-art/382e83cb79a2654a24b8e9911ca54f0cf198ac0e/Bello-Brambles/Delighted-Halfling-2.png
+
+Demonic Tutor: https://raw.githubusercontent.com/caden-shwerk/card-art/382e83cb79a2654a24b8e9911ca54f0cf198ac0e/Borg/Demonic-Tutor-3.png
+
+Generator Servant | https://raw.githubusercontent.com/caden-shwerk/card-art/382e83cb79a2654a24b8e9911ca54f0cf198ac0e/Proxy-hearts/Generator-Servant.png
+
+Godless Shrine.borg: https://raw.githubusercontent.com/caden-shwerk/card-art/382e83cb79a2654a24b8e9911ca54f0cf198ac0e/Borg/Godless-Shrine-2.png
+
+Jesyer Uta full color no BG copy: https://raw.githubusercontent.com/caden-shwerk/card-art/382e83cb79a2654a24b8e9911ca54f0cf198ac0e/My-Own-Art/Jesyer-Uta-full-color-no-BG-copy.png
+
+La Femme Chauve-Souris: https://raw.githubusercontent.com/caden-shwerk/card-art/382e83cb79a2654a24b8e9911ca54f0cf198ac0e/Zoraline/La-Femme-Chauve-Souris-2.png
+
+Lotus Petal | https://raw.githubusercontent.com/caden-shwerk/card-art/382e83cb79a2654a24b8e9911ca54f0cf198ac0e/Proxy-hearts/Lotus-Petal.png
+
+Mana Vault | https://raw.githubusercontent.com/caden-shwerk/card-art/382e83cb79a2654a24b8e9911ca54f0cf198ac0e/Proxy-hearts/Mana-Vault.png
+
+Organic Extinction: https://raw.githubusercontent.com/caden-shwerk/card-art/382e83cb79a2654a24b8e9911ca54f0cf198ac0e/Borg/Organic-Extinction-2.png
+
+Three Visits: https://raw.githubusercontent.com/caden-shwerk/card-art/382e83cb79a2654a24b8e9911ca54f0cf198ac0e/Bello-Brambles/Three-Visits-2.png
+
+Zoraline, Cosmos Caller: https://raw.githubusercontent.com/caden-shwerk/card-art/382e83cb79a2654a24b8e9911ca54f0cf198ac0e/Zoraline/Zoraline-Cosmos-Caller-2.png
 
 
 # Atarka
@@ -42,6 +66,8 @@ Cultivate.Rakham: https://raw.githubusercontent.com/caden-shwerk/card-art/97d039
 
 Delighted Halfling: https://raw.githubusercontent.com/caden-shwerk/card-art/55747c784181e4d08c5a9a0b22b2781b14ab2eae/Bello-Brambles/Delighted-Halfling.png
 
+Delighted Halfling: https://raw.githubusercontent.com/caden-shwerk/card-art/382e83cb79a2654a24b8e9911ca54f0cf198ac0e/Bello-Brambles/Delighted-Halfling-2.png
+
 delighted halfling.tree spirits: https://raw.githubusercontent.com/caden-shwerk/card-art/77e2ab2ed5251aa75617e554bd9cf6448ae2dd35/Bello-Brambles/delighted-halfling-tree-spirits.png
 
 Fanatic of Rhonas.baur: https://raw.githubusercontent.com/caden-shwerk/card-art/97d03909531b9ad4665906685bfb34926c3e698b/Bello-Brambles/Fanatic-of-Rhonas.png
@@ -59,6 +85,8 @@ Roaming Throne.rakham: https://raw.githubusercontent.com/caden-shwerk/card-art/b
 Sol Ring.rakham: https://raw.githubusercontent.com/caden-shwerk/card-art/97d03909531b9ad4665906685bfb34926c3e698b/Bello-Brambles/Sol-Ring.png
 
 Three Visits: https://raw.githubusercontent.com/caden-shwerk/card-art/b6f57c7f2dc8611ce1b9c3594e2390958f4a72e4/Bello-Brambles/Three-Visits.png
+
+Three Visits: https://raw.githubusercontent.com/caden-shwerk/card-art/382e83cb79a2654a24b8e9911ca54f0cf198ac0e/Bello-Brambles/Three-Visits-2.png
 
 Wildsear, Scouring Maw: https://raw.githubusercontent.com/caden-shwerk/card-art/b6badb40f97e461e900f9b07fe4028719d0bab27/Bello-Brambles/Wildsear-Scouring-Maw.png
 
@@ -83,9 +111,13 @@ Dark Ritual.gric: https://raw.githubusercontent.com/caden-shwerk/card-art/e0f1de
 
 Demonic Tutor: https://raw.githubusercontent.com/caden-shwerk/card-art/b6f57c7f2dc8611ce1b9c3594e2390958f4a72e4/Borg/Demonic-Tutor-2.png
 
+Demonic Tutor: https://raw.githubusercontent.com/caden-shwerk/card-art/382e83cb79a2654a24b8e9911ca54f0cf198ac0e/Borg/Demonic-Tutor-3.png
+
 Demonic Tutor.gric: https://raw.githubusercontent.com/caden-shwerk/card-art/f74455195e4d9eb2cd9e7b863c3a0c977fad04e6/Borg/Demonic-Tutor.png
 
 Godless Shrine.borg: https://raw.githubusercontent.com/caden-shwerk/card-art/b6f57c7f2dc8611ce1b9c3594e2390958f4a72e4/Borg/Godless-Shrine.png
+
+Godless Shrine.borg: https://raw.githubusercontent.com/caden-shwerk/card-art/382e83cb79a2654a24b8e9911ca54f0cf198ac0e/Borg/Godless-Shrine-2.png
 
 Island.giger: https://raw.githubusercontent.com/caden-shwerk/card-art/8787bbf7b64016ff79a7c2f91f109895835edddb/Borg/Island.png
 
@@ -96,6 +128,8 @@ Mondrak, Glory Dominus: https://raw.githubusercontent.com/caden-shwerk/card-art/
 necro swamp: https://raw.githubusercontent.com/caden-shwerk/card-art/e0f1de571b730ecfc3cefd0ada1949df16d5bf07/Borg/necro-swamp.png
 
 Organic Extinction: https://raw.githubusercontent.com/caden-shwerk/card-art/b6f57c7f2dc8611ce1b9c3594e2390958f4a72e4/Borg/Organic-Extinction.png
+
+Organic Extinction: https://raw.githubusercontent.com/caden-shwerk/card-art/382e83cb79a2654a24b8e9911ca54f0cf198ac0e/Borg/Organic-Extinction-2.png
 
 Pilot in Cockpit: https://raw.githubusercontent.com/caden-shwerk/card-art/071fe498db0bd8718b40700897764b104de116f0/Borg/Pilot-in-Cockpit.png
 
@@ -169,7 +203,7 @@ Hesh Freddies Art Cards: https://raw.githubusercontent.com/caden-shwerk/card-art
 
 Jester Uta 3D white bg: https://raw.githubusercontent.com/caden-shwerk/card-art/b6f57c7f2dc8611ce1b9c3594e2390958f4a72e4/My-Own-Art/Jester-Uta-3D-white-bg.png
 
-Jesyer Uta full color no BG copy: https://raw.githubusercontent.com/caden-shwerk/card-art/b6f57c7f2dc8611ce1b9c3594e2390958f4a72e4/My-Own-Art/Jesyer-Uta-full-color-no-BG-copy.png
+Jesyer Uta full color no BG copy: https://raw.githubusercontent.com/caden-shwerk/card-art/382e83cb79a2654a24b8e9911ca54f0cf198ac0e/My-Own-Art/Jesyer-Uta-full-color-no-BG-copy.png
 
 Kali's Doorbell: https://raw.githubusercontent.com/caden-shwerk/card-art/b6f57c7f2dc8611ce1b9c3594e2390958f4a72e4/My-Own-Art/Kalis-Doorbell.png
 
@@ -202,7 +236,7 @@ Akiri, Fearless Voyager | https://raw.githubusercontent.com/caden-shwerk/card-ar
 
 All That Glitters | https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/All-That-Glitters.png
 
-Ancient Tomb | https://raw.githubusercontent.com/caden-shwerk/card-art/7bfa6d91a62243637f93170f1038e219d52b38c1/Proxy-hearts/Ancient-Tomb.png
+Ancient Tomb | https://raw.githubusercontent.com/caden-shwerk/card-art/382e83cb79a2654a24b8e9911ca54f0cf198ac0e/Proxy-hearts/Ancient-Tomb.png
 
 Andúril, Flame of the West | https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Anduril-Flame-of-the-West.png
 
@@ -278,7 +312,7 @@ Captain America, First Avenger | https://raw.githubusercontent.com/caden-shwerk/
 
 Chandra's Ignition | https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Chandras-Ignition.png
 
-Chrome Mox | https://raw.githubusercontent.com/caden-shwerk/card-art/04b8dc9c9de47c714de4d35b3cc2749a78049821/Proxy-hearts/Chrome-Mox.png
+Chrome Mox | https://raw.githubusercontent.com/caden-shwerk/card-art/382e83cb79a2654a24b8e9911ca54f0cf198ac0e/Proxy-hearts/Chrome-Mox.png
 
 Clifftop Retreat | https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Clifftop-Retreat.png
 
@@ -346,7 +380,7 @@ Furycalm Snarl | https://raw.githubusercontent.com/caden-shwerk/card-art/73da257
 
 Geier Reach Sanitarium | https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Geier-Reach-Sanitarium.png
 
-Generator Servant | https://raw.githubusercontent.com/caden-shwerk/card-art/a3e2073fa4fba71f2bbf0d2894eb3da67460127d/Proxy-hearts/Generator-Servant.png
+Generator Servant | https://raw.githubusercontent.com/caden-shwerk/card-art/382e83cb79a2654a24b8e9911ca54f0cf198ac0e/Proxy-hearts/Generator-Servant.png
 
 Generous Gift | https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Generous-Gift.png
 
@@ -406,11 +440,11 @@ Leyline Axe | https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe9
 
 Leyline of Anticipation | https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Leyline-of-Anticipation.png
 
-Lotus Petal | https://raw.githubusercontent.com/caden-shwerk/card-art/9561c3120856bfd93fd49c4afdc370fdd7b2fde8/Proxy-hearts/Lotus-Petal.png
+Lotus Petal | https://raw.githubusercontent.com/caden-shwerk/card-art/382e83cb79a2654a24b8e9911ca54f0cf198ac0e/Proxy-hearts/Lotus-Petal.png
 
 Loxodon Warhammer | https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Loxodon-Warhammer.png
 
-Mana Vault | https://raw.githubusercontent.com/caden-shwerk/card-art/ac728447bd56e58d43cb275a133d733be3e6c9bc/Proxy-hearts/Mana-Vault.png
+Mana Vault | https://raw.githubusercontent.com/caden-shwerk/card-art/382e83cb79a2654a24b8e9911ca54f0cf198ac0e/Proxy-hearts/Mana-Vault.png
 
 Maul of the Skyclaves | https://raw.githubusercontent.com/caden-shwerk/card-art/73da257fe95c0851a78e4ed7fabfe3fa5f8413c9/Proxy-hearts/Maul-of-the-Skyclaves.png
 
@@ -643,7 +677,11 @@ Wind-Scarred Crag | https://raw.githubusercontent.com/caden-shwerk/card-art/73da
 
 La Femme Chauve-Souris: https://raw.githubusercontent.com/caden-shwerk/card-art/b6f57c7f2dc8611ce1b9c3594e2390958f4a72e4/Zoraline/La-Femme-Chauve-Souris.png
 
+La Femme Chauve-Souris: https://raw.githubusercontent.com/caden-shwerk/card-art/382e83cb79a2654a24b8e9911ca54f0cf198ac0e/Zoraline/La-Femme-Chauve-Souris-2.png
+
 Zoraline, Cosmos Caller: https://raw.githubusercontent.com/caden-shwerk/card-art/b6f57c7f2dc8611ce1b9c3594e2390958f4a72e4/Zoraline/Zoraline-Cosmos-Caller.png
+
+Zoraline, Cosmos Caller: https://raw.githubusercontent.com/caden-shwerk/card-art/382e83cb79a2654a24b8e9911ca54f0cf198ac0e/Zoraline/Zoraline-Cosmos-Caller-2.png
 
 
 # Other cards
